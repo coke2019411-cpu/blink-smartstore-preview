@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="커피플랫폼 블링크로스터스" />
+  <meta property="og:description" content="쉽고 담백하게 이야기 하는 커피와 원두. 보편과 고급의 사이." />
+  <meta property="og:image" content="https://coke2019411-cpu.github.io/blink-smartstore-preview/upload-store/main-daily-canvas-1kg.jpg" />
+  <meta property="og:url" content="https://coke2019411-cpu.github.io/blink-smartstore-preview/" />
+  <title>커피플랫폼 블링크로스터스</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      background: #ffffff;
+      color: #222222;
+      color-scheme: light;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+      margin: 0;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, select, input { font-family: inherit; }
+
+    :root {
+      --theme-bar: #dbd4c9;
+      --theme-btn: #b9836b;
+      --naver-green: #03c75a;
+      --ink: #222222;
+      --sub: #666666;
+      --muted: #8f8f8f;
+      --line: #ededed;
+      --line-strong: #dedede;
+    }
+
+    .inner-wide { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 28px; }
+    .inner-prod { width: 100%; max-width: 1020px; margin: 0 auto; padding: 0 16px; }
+
+    /* === Authentic SmartStore Header === */
+    .ss-top-band { width: 100%; background: var(--theme-bar); }
+    .ss-util-wrap { border-bottom: 1px solid rgba(47,42,38,0.08); }
+    .ss-util {
+      height: 35px; display: flex; align-items: center; justify-content: space-between;
+      font-size: 11.5px; color: #4a433d;
+    }
+    .ss-util-left { display: flex; align-items: center; gap: 10px; }
+    .brand-naver { font-weight: 900; font-size: 13px; letter-spacing: -0.03em; color: #2f2a26; cursor: pointer; }
+    .brand-nstore { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; color: #2f2a26; cursor: pointer; }
+    .brand-nstore b { background: #2f2a26; color: #fff; font-size: 9px; padding: 1px 4px; border-radius: 2px; line-height: 1.25; }
+    .ss-util-right { display: flex; align-items: center; gap: 14px; }
+    .ss-util-right button { background: none; border: none; color: inherit; font-size: inherit; cursor: pointer; padding: 0; }
+    .ss-grid-ico { width: 14px; height: 14px; color: #4a433d; display: block; }
+
+    .ss-profile {
+      height: 54px; display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .ss-profile-l { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .ss-avatar {
+      width: 34px; height: 34px; border-radius: 50%; background: #f5f2ed;
+      border: 1px solid rgba(47,42,38,0.12); display: flex; align-items: center; justify-content: center;
+      color: #7d7369; flex-shrink: 0;
+    }
+    .ss-bio { font-size: 12px; color: #2f2a26; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ss-bio .sep { color: rgba(47,42,38,0.28); margin: 0 8px; }
+    .ss-bio .cnt { color: #5b534c; }
+    .ss-search {
+      width: 224px; height: 32px; border-radius: 999px; background: #fff;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 12px; flex-shrink: 0;
+    }
+    .ss-search input { border: none; outline: none; font-size: 12px; color: #222; width: 100%; background: transparent; }
+    .ss-search input::placeholder { color: #999; }
+    .ss-search svg { color: #888; flex-shrink: 0; }
+
+    .ss-logo-row {
+      height: 110px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
+      background: #fff;
+    }
+    .btn-alarm {
+      justify-self: start; display: inline-flex; align-items: center; gap: 6px;
+      height: 34px; padding: 0 22px; border-radius: 2px; border: none;
+      background: var(--theme-btn); color: #fff; font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .btn-alarm:hover { filter: brightness(0.96); }
+    .logo-link { display: inline-flex; align-items: center; cursor: pointer; background: none; border: none; }
+    .logo-link img { height: 50px; width: auto; display: block; }
+    .visit-pill { justify-self: end; background: #f6f6f6; color: #666; font-size: 11.5px; padding: 4px 12px; border-radius: 999px; }
+    .visit-pill b { color: #222; font-weight: 600; }
+
+    .ss-cat-band { width: 100%; border-top: 1px solid #ededed; border-bottom: 1px solid #e5e5e5; background: #fff; }
+    .ss-cats { height: 49px; display: flex; align-items: center; gap: 28px; overflow-x: auto; scrollbar-width: none; }
+    .ss-cats::-webkit-scrollbar { display: none; }
+    .ss-cats button, .ss-cats span {
+      height: 100%; display: inline-flex; align-items: center; position: relative;
+      white-space: nowrap; flex-shrink: 0; font-size: 13.5px; background: none; border: none;
+    }
+    .ss-cats button { color: #333; cursor: pointer; font-weight: 400; padding: 0; }
+    .ss-cats button:hover { color: #111; }
+    .ss-cats button.on { color: #111; font-weight: 700; }
+    .ss-cats button.on::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: #222;
+    }
+    .ss-cats span { color: #555; cursor: default; }
+
+    /* === Storefront Home === */
+    #view-home { display: block; }
+    #view-product { display: none; }
+    body.is-product #view-home { display: none; }
+    body.is-product #view-product { display: block; }
+
+    .ss-banner {
+      width: 100%; height: 300px;
+      background: linear-gradient(90deg, #b4b3b1 0%, #aeadaa 48%, #b2b2b0 72%, #b8b8b6 100%);
+      overflow: hidden;
+    }
+    .banner-in {
+      width: 100%; max-width: 1280px; height: 300px; margin: 0 auto; padding: 0 36px;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .b-copy { flex: 1; min-width: 300px; max-width: 540px; }
+    .b-kick { font-size: 11px; letter-spacing: .22em; color: rgba(255,255,255,.92); margin-bottom: 10px; font-weight: 500; }
+    .b-title { font-size: 34px; font-weight: 600; letter-spacing: -.02em; color: #fff; line-height: 1.25; margin-bottom: 10px; }
+    .b-sub { font-size: 13.5px; color: rgba(255,255,255,.92); }
+    .b-img { flex: 0 0 533px; width: 533px; height: 300px; overflow: hidden; }
+    .b-img img {
+      width: 533px; height: 300px; display: block; object-fit: cover; object-position: right center;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 16%, #000 44%, #000 92%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, transparent 16%, #000 44%, #000 92%, transparent 100%);
+    }
+
+    .ss-catalog { padding: 48px 0 72px; background: #fff; }
+    .cat-title { text-align: center; font-size: 21px; font-weight: 700; color: #111; margin-bottom: 14px; letter-spacing: -.02em; }
+    .cat-sort { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; font-size: 12px; color: #888; padding-bottom: 30px; }
+    .cat-sort .on { color: #111; font-weight: 700; }
+    .cat-sort .sep { color: #e4e4e4; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px 20px; }
+    .p-card { display: flex; flex-direction: column; text-align: left; background: none; border: none; padding: 0; }
+    .p-card.link { cursor: pointer; }
+    .p-card.link:hover .p-name { text-decoration: underline; }
+    .p-card.link:hover .p-thumb img { transform: scale(1.025); }
+    .p-thumb { aspect-ratio: 1 / 1; background: #b9b9b7; overflow: hidden; margin-bottom: 10px; border-radius: 2px; }
+    .p-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .22s ease; }
+    .p-name { font-size: 13px; color: #222; line-height: 1.42; margin-bottom: 4px; word-break: keep-all; }
+    .p-price { font-size: 15px; font-weight: 700; color: #111; }
+    .p-price small { font-size: 11px; font-weight: 400; color: #888; margin-left: 5px; }
+    .p-meta { font-size: 11.5px; color: #888; margin-top: 2px; line-height: 1.38; }
+
+    /* === Product Detail View (Authentic SmartStore) === */
+    .crumb { padding: 18px 0 14px; font-size: 12px; color: #767676; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .crumb button { background: none; border: none; font-size: inherit; color: inherit; cursor: pointer; padding: 0; }
+    .crumb button:hover { text-decoration: underline; }
+    .crumb .cur { color: #222; font-weight: 500; }
+
+    .buy-box {
+      display: grid; grid-template-columns: 500px 1fr;
+      border: 1px solid #ededed; background: #fff;
+    }
+    .bb-left { display: flex; flex-direction: column; }
+    .main-img-wrap { aspect-ratio: 1 / 1; background: #b9b9b7; overflow: hidden; }
+    .main-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb-strip { display: flex; gap: 8px; padding: 14px 16px 6px; background: #fff; }
+    .thumb-strip button {
+      width: 56px; height: 56px; border: 2px solid transparent; padding: 0; background: #b9b9b7;
+      cursor: pointer; overflow: hidden;
+    }
+    .thumb-strip button.on { border-color: #222; }
+    .thumb-strip button img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .rev-summary {
+      padding: 12px 16px 16px; display: flex; align-items: center; gap: 10px;
+      font-size: 12px; color: #666;
+    }
+    .rev-summary b { color: #111; font-weight: 700; }
+
+    .bb-right {
+      padding: 28px 34px 30px; border-left: 1px solid #ededed;
+      display: flex; flex-direction: column;
+    }
+    .pd-title { font-size: 20px; font-weight: 500; color: #222; line-height: 1.42; letter-spacing: -.02em; word-break: keep-all; }
+    .pd-origin-tag { font-size: 13px; color: #767676; font-weight: 400; margin-left: 2px; }
+    .pd-rate { margin-top: 8px; font-size: 12px; color: #666; display: flex; gap: 10px; }
+    .pd-price-row {
+      margin-top: 14px; padding-bottom: 18px; border-bottom: 1px solid #ededed;
+      display: flex; align-items: baseline; justify-content: space-between;
+    }
+    .pd-price { font-size: 26px; font-weight: 700; color: #111; letter-spacing: -.02em; }
+    .pd-price span { font-size: 18px; font-weight: 600; margin-left: 1px; }
+
+    .pt-box {
+      margin-top: 16px; border: 1px solid #e5e5e5; padding: 13px 15px; background: #fff;
+    }
+    .pt-head { font-size: 12.5px; font-weight: 700; color: #222; margin-bottom: 6px; }
+    .pt-row { display: flex; justify-content: space-between; font-size: 12px; color: #555; padding: 2px 0; }
+    .pt-row b { color: #03a94d; font-weight: 700; }
+    .pt-sub { margin-top: 8px; padding-top: 8px; border-top: 1px solid #f0f0f0; font-size: 11.5px; color: #666; line-height: 1.45; }
+
+    .ship-rows { padding: 15px 0; border-bottom: 1px solid #ededed; display: grid; grid-template-columns: 76px 1fr; gap: 7px 10px; font-size: 12.5px; color: #444; }
+    .ship-rows dt { color: #888; }
+    .ship-rows dd b { color: #222; font-weight: 600; }
+
+    .opt-area { padding-top: 16px; }
+    .opt-label { font-size: 12px; color: #555; margin-bottom: 6px; display: block; }
+    .opt-select {
+      width: 100%; height: 38px; border: 1px solid #d5d5d5; background: #fff;
+      padding: 0 12px; font-size: 13px; color: #222; border-radius: 2px; cursor: pointer;
+    }
+    .opt-select:focus { outline: 1px solid #222; border-color: #222; }
+
+    .sel-item {
+      margin-top: 10px; padding: 12px 14px; background: #fafafa; border: 1px solid #e8e8e8;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .sel-top { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; color: #222; }
+    .sel-del { background: none; border: none; color: #999; font-size: 16px; cursor: pointer; line-height: 1; padding: 0 2px; }
+    .sel-bot { display: flex; justify-content: space-between; align-items: center; }
+    .qty-box { display: inline-flex; border: 1px solid #d5d5d5; background: #fff; }
+    .qty-box button { width: 28px; height: 28px; border: none; background: #f8f8f8; font-size: 15px; cursor: pointer; color: #333; }
+    .qty-box span { min-width: 34px; height: 28px; display: inline-flex; align-items: center; justify-content: center; font-size: 12.5px; border-left: 1px solid #d5d5d5; border-right: 1px solid #d5d5d5; }
+    .sel-price { font-size: 13.5px; font-weight: 700; color: #111; }
+
+    .sum-row {
+      margin-top: 18px; padding: 14px 0 12px; border-top: 1px solid #ededed;
+      display: flex; align-items: baseline; justify-content: space-between;
+    }
+    .sum-row > span { font-size: 13px; font-weight: 700; color: #222; }
+    .sum-right { display: flex; align-items: baseline; gap: 8px; }
+    .sum-right small { font-size: 12px; color: #666; }
+    .sum-right b { font-size: 21px; font-weight: 700; color: #222; }
+
+    .btn-npay {
+      width: 100%; height: 48px; border: none; border-radius: 2px;
+      background: var(--naver-green); color: #fff; font-size: 15px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer;
+    }
+    .btn-npay:hover { filter: brightness(0.95); }
+    .npay-n { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; background: #fff; color: #03c75a; font-weight: 900; font-size: 11px; }
+    .btn-sub-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
+    .btn-sub-row button {
+      height: 40px; border: 1px solid #d8d8d8; border-radius: 2px; background: #fff;
+      font-size: 12.5px; color: #333; cursor: pointer; font-weight: 500;
+    }
+    .btn-sub-row button:hover { background: #fafafa; }
+
+    /* Safe-trade notice & 4-col SmartStore metadata table */
+    .safe-note { margin: 22px 0 12px; font-size: 11.5px; color: #767676; }
+    .sec-h { font-size: 16px; font-weight: 700; color: #111; margin: 28px 0 10px; }
+    .meta-tbl { width: 100%; border-collapse: collapse; border-top: 1px solid #d8d8d8; font-size: 12.5px; }
+    .meta-tbl th, .meta-tbl td { border-bottom: 1px solid #ececec; padding: 10px 14px; text-align: left; vertical-align: middle; line-height: 1.45; }
+    .meta-tbl th { width: 16%; background: #fafafa; color: #555; font-weight: 500; }
+    .meta-tbl td { width: 34%; color: #222; }
+
+    /* Sticky 4-Tab Bar */
+    .pd-tabs-wrap { position: sticky; top: 0; z-index: 30; background: #fff; margin-top: 32px; border-top: 1px solid #e5e5e5; border-bottom: 1px solid #e5e5e5; }
+    .pd-tabs { display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; height: 48px; }
+    .pd-tabs button {
+      background: #fafafa; border: none; border-bottom: 2px solid transparent;
+      font-size: 13px; color: #555; cursor: pointer; font-weight: 500;
+    }
+    .pd-tabs button + button { border-left: 1px solid #ededed; }
+    .pd-tabs button.on { background: #fff; color: #111; font-weight: 700; border-bottom-color: #222; }
+
+    /* Detail 860px Slices */
+    .detail-stream { width: 100%; max-width: 860px; margin: 38px auto 52px; }
+    .detail-stream img { display: block; width: 100%; height: auto; }
+
+    /* Related Products */
+    .rel-sec { padding: 36px 0 28px; border-top: 1px solid #ededed; }
+    .rel-sec h3 { font-size: 16px; font-weight: 700; color: #111; margin-bottom: 16px; }
+
+    /* Placeholder info blocks (Review / Q&A / Return / Disclosure) */
+    .info-sec { padding: 32px 0; border-top: 1px solid #ededed; }
+    .info-sec h3 { font-size: 16px; font-weight: 700; color: #111; margin-bottom: 12px; }
+    .empty-box { border: 1px solid #ececec; background: #fafafa; padding: 30px 20px; text-align: center; font-size: 13px; color: #767676; }
+
+    /* Footer */
+    .ss-footer { margin-top: 44px; background: #fafafa; border-top: 1px solid #e5e5e5; padding: 28px 0 44px; font-size: 11.5px; color: #767676; line-height: 1.68; }
+    .ft-escrow { padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid #e8e8e8; }
+    .ft-escrow b { color: #444; font-weight: 600; }
+    .ft-links { display: flex; flex-wrap: wrap; gap: 6px 14px; color: #555; margin-bottom: 12px; }
+    .ft-copy { margin-top: 10px; font-size: 11px; color: #999; }
+
+    /* Mobile Sticky Buy Bar */
+    .mob-buy-bar { display: none; }
+
+    /* Toast */
+    .toast {
+      position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(16px);
+      background: rgba(34,34,34,.92); color: #fff; font-size: 12.5px; padding: 10px 18px;
+      border-radius: 99px; opacity: 0; pointer-events: none; transition: all .2s ease; z-index: 90;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* === Responsive Mobile (<= 768px) === */
+    @media (max-width: 768px) {
+      .inner-wide { padding: 0 14px; }
+      .inner-prod { padding: 0; }
+      .ss-util { height: 32px; font-size: 11px; }
+      .ss-util-right .hide-mo { display: none; }
+      .ss-profile { height: auto; padding: 8px 0 10px; flex-direction: column; align-items: stretch; gap: 8px; }
+      .ss-bio { white-space: normal; font-size: 11.5px; }
+      .ss-bio .sep, .ss-bio .cnt { display: none; }
+      .ss-search { width: 100%; height: 34px; }
+      .ss-logo-row { height: auto; padding: 14px 0; grid-template-columns: 1fr; justify-items: center; gap: 10px; }
+      .logo-link { order: 1; }
+      .logo-link img { height: 38px; }
+      .btn-alarm { order: 2; justify-self: center; height: 32px; padding: 0 18px; }
+      .visit-pill { display: none; }
+      .ss-cats { height: 42px; gap: 18px; }
+      .ss-cats button, .ss-cats span { font-size: 13px; }
+
+      .ss-banner { height: auto; }
+      .banner-in { height: auto; flex-direction: column; align-items: center; text-align: center; padding: 24px 16px 0; gap: 10px; }
+      .b-copy { min-width: 0; }
+      .b-title { font-size: 24px; }
+      .b-sub { font-size: 12.5px; }
+      .b-img { flex: none; width: 100%; height: 210px; }
+      .b-img img {
+        width: 100%; height: 100%; object-position: 86% 62%;
+        -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 18%, #000 100%);
+        mask-image: linear-gradient(180deg, transparent 0%, #000 18%, #000 100%);
+      }
+
+      .ss-catalog { padding: 28px 0 48px; }
+      .cat-title { font-size: 17px; margin-bottom: 10px; }
+      .cat-sort { font-size: 11px; gap: 8px; padding-bottom: 18px; }
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
+      .p-name { font-size: 12px; }
+      .p-price { font-size: 14px; }
+      .p-meta { font-size: 10.5px; }
+
+      .crumb { padding: 12px 14px 10px; font-size: 11.5px; }
+      .buy-box { grid-template-columns: 1fr; border-left: none; border-right: none; border-top: none; }
+      .bb-right { border-left: none; padding: 18px 16px 24px; }
+      .pd-title { font-size: 18px; }
+      .pd-price { font-size: 23px; }
+      .thumb-strip { padding: 10px 14px 4px; }
+      .rev-summary { padding: 8px 14px 14px; border-bottom: 1px solid #ededed; }
+      .safe-note, .sec-h, .rel-sec, .info-sec { padding-left: 16px; padding-right: 16px; }
+      .meta-tbl { font-size: 12px; }
+      .meta-tbl th { width: 28%; padding: 9px 12px; }
+      .meta-tbl td { width: auto; padding: 9px 12px; }
+      .meta-tbl tr { display: flex; flex-wrap: wrap; }
+      .meta-tbl th, .meta-tbl td { box-sizing: border-box; }
+      .meta-tbl th { flex: 0 0 34%; word-break: keep-all; }
+      .meta-tbl td { flex: 0 0 66%; word-break: keep-all; }
+      .pd-tabs-wrap { margin-top: 20px; }
+      .pd-tabs { height: 44px; }
+      .pd-tabs button { font-size: 12.5px; }
+      .detail-stream { margin: 0 auto 28px; }
+      .ss-footer { padding: 22px 16px 86px; }
+
+      body.is-product .mob-buy-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+        display: grid; grid-template-columns: 52px 52px 1fr; gap: 6px;
+        padding: 8px 12px; background: #fff; border-top: 1px solid #e0e0e0;
+      }
+      .mob-buy-bar button { height: 42px; border-radius: 2px; font-size: 13px; cursor: pointer; }
+      .mob-buy-bar .mb-ico { background: #fff; border: 1px solid #d5d5d5; color: #333; font-size: 11px; }
+      .mob-buy-bar .mb-pay { background: var(--naver-green); border: none; color: #fff; font-weight: 700; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Shared Authentic SmartStore Header -->
+  <header>
+    <div class="ss-top-band">
+      <div class="ss-util-wrap">
+        <div class="inner-wide ss-util">
+          <div class="ss-util-left">
+            <span class="brand-naver" data-nav="all">NAVER</span>
+            <span class="brand-nstore" data-nav="all"><b>N+</b> 스토어</span>
+          </div>
+          <div class="ss-util-right">
+            <button type="button" class="hide-mo" data-toast="미리보기 화면에서는 지원하지 않는 메뉴입니다.">관심 스토어</button>
+            <button type="button" class="hide-mo" data-toast="미리보기 화면에서는 지원하지 않는 메뉴입니다.">마이페이지</button>
+            <button type="button" data-toast="장바구니 화면은 실제 스토어에서 열립니다.">장바구니</button>
+            <button type="button" data-toast="미리보기 화면에서는 로그인할 수 없습니다.">로그인</button>
+            <svg class="ss-grid-ico hide-mo" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <rect x="1" y="1" width="3" height="3" rx=".5"/><rect x="6.5" y="1" width="3" height="3" rx=".5"/><rect x="12" y="1" width="3" height="3" rx=".5"/>
+              <rect x="1" y="6.5" width="3" height="3" rx=".5"/><rect x="6.5" y="6.5" width="3" height="3" rx=".5"/><rect x="12" y="6.5" width="3" height="3" rx=".5"/>
+              <rect x="1" y="12" width="3" height="3" rx=".5"/><rect x="6.5" y="12" width="3" height="3" rx=".5"/><rect x="12" y="12" width="3" height="3" rx=".5"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="inner-wide ss-profile">
+        <div class="ss-profile-l">
+          <div class="ss-avatar" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="9" r="3.4"/><path d="M6 19c1.3-3 3.5-4.3 6-4.3s4.7 1.3 6 4.3"/></svg>
+          </div>
+          <div class="ss-bio">쉽고 담백하게 이야기 하는 커피와 원두. 보편과 고급의 사이.<span class="sep">|</span><span class="cnt">관심고객수 0</span></div>
+        </div>
+        <form class="ss-search" onsubmit="event.preventDefault();showToast('스토어 내 검색은 실제 오픈 후 이용 가능합니다.');">
+          <input type="text" placeholder="검색어를 입력해주세요" aria-label="스토어 상품 검색" />
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+        </form>
+      </div>
+    </div>
+
+    <div class="inner-wide ss-logo-row">
+      <button type="button" class="btn-alarm" data-toast="알림받기는 실제 스마트스토어에서 등록됩니다.">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+        알림받기
+      </button>
+      <button type="button" class="logo-link" data-nav="all" aria-label="커피플랫폼 블링크로스터스 홈">
+        <img src="blink-logo.png" alt="BLINK ROASTERS" />
+      </button>
+      <div class="visit-pill">오늘 <b>4</b> · 전체 <b>154</b></div>
+    </div>
+
+    <div class="ss-cat-band">
+      <nav class="inner-wide ss-cats" aria-label="스토어 카테고리">
+        <button type="button" data-nav="all" class="on">전체상품</button>
+        <button type="button" data-nav="blend">블렌딩</button>
+        <button type="button" data-nav="single">싱글 오리진</button>
+        <span>FOR YOU</span>
+        <span>공지사항</span>
+        <span>리뷰이벤트</span>
+        <span>묻고 답하기</span>
+        <span>판매자 정보</span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- STORE HOME VIEW -->
+  <main id="view-home">
+    <section class="ss-banner">
+      <div class="banner-in">
+        <div class="b-copy">
+          <div class="b-kick">BLINK ROASTERS · SPECIALTY COFFEE</div>
+          <h1 class="b-title">블링크 로스터스 커피</h1>
+          <p class="b-sub">쉽고 담백하게 이야기 하는 커피와 원두. 보편과 고급의 사이.</p>
+        </div>
+        <div class="b-img"><img src="banner-wide-1kg.jpg" alt="BLINK ROASTERS 블렌딩 3종 1kg 원두" /></div>
+      </div>
+    </section>
+
+    <section class="ss-catalog">
+      <div class="inner-wide">
+        <h2 class="cat-title" id="cat-heading">전체상품</h2>
+        <div class="cat-sort">
+          <span class="on">✓ 인기도순</span><span class="sep">|</span><span>최신 등록순</span><span class="sep">|</span><span>낮은 가격순</span><span class="sep">|</span><span>높은 가격순</span><span class="sep">|</span><span>누적 판매순</span><span class="sep">|</span><span>리뷰 많은순</span>
+        </div>
+        <div class="grid-4" id="catalog-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PRODUCT DETAIL VIEW -->
+  <main id="view-product">
+    <div class="inner-prod">
+      <div class="crumb">
+        <button type="button" data-nav="all">홈</button><span>&gt;</span>
+        <button type="button" data-nav="blend">블렌딩</button><span>&gt;</span>
+        <span class="cur" id="pd-crumb-name">상품명</span>
+      </div>
+
+      <section class="buy-box">
+        <div class="bb-left">
+          <div class="main-img-wrap"><img id="pd-main-img" src="upload-store/main-daily-canvas-1kg.jpg" alt="상품 대표이미지" /></div>
+          <div class="thumb-strip">
+            <button type="button" id="th-1" class="on"><img id="th-1-img" src="upload-store/main-daily-canvas-1kg.jpg" alt="1kg 봉투" /></button>
+            <button type="button" id="th-2"><img src="banner-wide-1kg.jpg" alt="블렌드 3종 라인업" /></button>
+          </div>
+          <div class="rev-summary">
+            <span>리뷰수 <b>0</b></span><span>·</span><span>사용자 총 평점 <b>0.0</b> / 5</span>
+          </div>
+        </div>
+
+        <div class="bb-right">
+          <h1 class="pd-title"><span id="pd-title-txt"></span> <span class="pd-origin-tag">[원산지:상세설명에 표시]</span></h1>
+          <div class="pd-rate"><span>평점 0.0</span><span>|</span><span>0건 리뷰</span></div>
+          <div class="pd-price-row">
+            <div class="pd-price" id="pd-price-txt">28,900<span>원</span></div>
+          </div>
+
+          <div class="pt-box">
+            <div class="pt-head">블링크로스터스 고객을 위한 혜택</div>
+            <div class="pt-row"><span>최대 적립 포인트 (멤버십)</span><b id="pd-pts-max">최대 4,770원</b></div>
+            <div class="pt-row"><span>기본 적립</span><span id="pd-pts-base">최대 1,301원</span></div>
+            <div class="pt-sub">네이버 현대카드 Ed.3 결제 시 최대 15% 포인트 적립 가능</div>
+          </div>
+
+          <dl class="ship-rows">
+            <dt>택배배송</dt><dd><b>3,500원</b> (주문시 결제) · 150,000원 이상 무료배송</dd>
+            <dt>출고기준</dt><dd>평일 오후 2시 마감 · 결제 완료 후 순차 출고</dd>
+          </dl>
+
+          <div class="opt-area">
+            <label class="opt-label" for="grind-select">분쇄도 선택</label>
+            <select id="grind-select" class="opt-select">
+              <option value="">분쇄도 선택</option>
+              <option value="01. 홀빈 (갈지 않은 원두)">01. 홀빈 (갈지 않은 원두)</option>
+              <option value="02. 에스프레소">02. 에스프레소</option>
+              <option value="03. 모카포트">03. 모카포트</option>
+              <option value="04. 더치 · 콜드브루">04. 더치 · 콜드브루</option>
+              <option value="05. 핸드드립 · 커피메이커">05. 핸드드립 · 커피메이커</option>
+              <option value="06. 에어로프레스">06. 에어로프레스</option>
+              <option value="07. 프렌치프레스">07. 프렌치프레스</option>
+            </select>
+            <div id="selected-options"></div>
+          </div>
+
+          <div class="sum-row">
+            <span>총 상품 금액</span>
+            <div class="sum-right">
+              <small id="pd-sum-qty">총 0개</small>
+              <b id="pd-sum-price">0원</b>
+            </div>
+          </div>
+
+          <button type="button" class="btn-npay" data-toast="미리보기 화면에서는 실제 결제가 진행되지 않습니다.">
+            <span class="npay-n">N</span> pay 구매하기
+          </button>
+          <div class="btn-sub-row">
+            <button type="button" data-toast="네이버 톡톡은 실제 스마트스토어에서 연결됩니다.">톡톡문의</button>
+            <button type="button" data-toast="찜하기는 실제 스마트스토어에서 저장됩니다.">찜하기</button>
+            <button type="button" data-toast="장바구니 담기는 실제 스마트스토어에서 가능합니다.">장바구니</button>
+          </div>
+        </div>
+      </section>
+
+      <p class="safe-note">판매자가 타 사이트 안내 및 현금 결제, 개인정보 유도 시 결제/입력하지 마시고 즉시 고객센터로 신고해주세요.</p>
+
+      <h2 class="sec-h">상품정보</h2>
+      <table class="meta-tbl">
+        <tr><th>상품번호</th><td id="mt-id">13811037751</td><th>상품상태</th><td>신상품</td></tr>
+        <tr><th>제조사</th><td>블링크로스터스</td><th>브랜드</th><td>블링크로스터스(자체제작 상품)</td></tr>
+        <tr><th>모델명</th><td id="mt-model">데일리 캔버스 블렌드 1kg</td><th>원산지</th><td>상세설명에 표시</td></tr>
+        <tr><th>타입</th><td>로스팅 원두</td><th>중량</th><td>1kg (1개입)</td></tr>
+        <tr><th>카페인 유무</th><td>카페인</td><th>소비기한</th><td>제조일로부터 1년</td></tr>
+      </table>
+
+      <div class="pd-tabs-wrap">
+        <div class="pd-tabs">
+          <button type="button" class="on" data-scroll="sec-detail">상세정보</button>
+          <button type="button" data-scroll="sec-review">리뷰 0</button>
+          <button type="button" data-scroll="sec-qna">Q&amp;A 0</button>
+          <button type="button" data-scroll="sec-return">반품/교환정보</button>
+        </div>
+      </div>
+
+      <section id="sec-detail" class="detail-stream"></section>
+
+      <section class="rel-sec">
+        <h3>같이 둘러볼 만한 스토어 상품</h3>
+        <div class="grid-4" id="related-grid"></div>
+      </section>
+
+      <section id="sec-review" class="info-sec">
+        <h3>리뷰 <span style="color:#888;font-weight:400">0</span></h3>
+        <div class="empty-box">아직 등록된 리뷰가 없습니다.</div>
+      </section>
+
+      <section id="sec-qna" class="info-sec">
+        <h3>Q&amp;A <span style="color:#888;font-weight:400">0</span></h3>
+        <div class="empty-box">등록된 문의가 없습니다. 궁금한 점은 네이버 톡톡 또는 Q&amp;A로 남겨 주세요.</div>
+      </section>
+
+      <section id="sec-return" class="info-sec">
+        <h3>상품정보 제공고시</h3>
+        <table class="meta-tbl" style="margin-bottom:28px">
+          <tr><th>식품의 유형</th><td>볶은커피</td><th>포장단위별 내용량</th><td>1kg</td></tr>
+          <tr><th>제조원 · 소재지</th><td>블링크 로스터스 · 충북 청주시 청원구 대성로 258-2, 2층</td><th>제조연월일 · 소비기한</th><td>제품 포장 별도 표기 / 제조일로부터 1년</td></tr>
+          <tr><th>원재료명 및 함량</th><td id="mt-origin">커피원두 100% (브라질, 콜롬비아 외)</td><th>포장재질</th><td>폴리에틸렌(내면)</td></tr>
+        </table>
+        <h3>반품/교환 안내</h3>
+        <table class="meta-tbl">
+          <tr><th>반품/교환 배송비</th><td>단순 변심 시 구매자 부담 · 오배송/파손 시 판매자 부담</td><th>택배사 · 마감</th><td>택배 3,500원 (평일 오후 2시 마감)</td></tr>
+          <tr><th>반품/교환 접수</th><td>주문 내역에서 신청 후 안내받은 지정 반송지로 발송</td><th>상호명 · 대표자</th><td>블링크로스터스(BLINK ROASTERS) · 김세진</td></tr>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <!-- Official Naver SmartStore Footer -->
+  <footer class="ss-footer">
+    <div class="inner-wide">
+      <div class="ft-escrow">
+        <b>네이버파이낸셜결제대금예치업 등록번호 : 02-006-00056</b><br />
+        네이버파이낸셜㈜은 전자금융거래법에 따라 결제대금예치업을 운영할 수 있는 전자금융업자로 금융위원회에 등록되었으며, 본 판매자는 구매금액·결제수단에 관계없이 모든 거래에 대해 네이버파이낸셜㈜의 구매안전서비스를 적용하고 있습니다.
+      </div>
+      <div class="ft-links">
+        <span>네이버 이용약관</span><span>네이버페이 이용약관</span><span>개인정보처리방침</span><span>법적고지 및 주의사항</span><span>전자금융거래약관</span><span>쇼핑&amp;페이 고객센터</span>
+      </div>
+      <p>상호명 : 블링크로스터스(BLINK ROASTERS) (개인 사업자) · 대표자 : 김세진 · 소재지 : 충북 청주시 청원구 대성로 258-2, 2층</p>
+      <p>네이버㈜는 통신판매중개자이며 통신판매의 당사자가 아닙니다. 상품, 상품정보, 거래에 관한 의무와 책임은 판매자에게 있습니다.</p>
+      <p class="ft-copy">NAVER · Copyright © NAVER Corp. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Buy Bar -->
+  <div class="mob-buy-bar">
+    <button type="button" class="mb-ico" data-toast="찜하기는 실제 스마트스토어에서 저장됩니다.">찜</button>
+    <button type="button" class="mb-ico" data-toast="장바구니 담기는 실제 스마트스토어에서 가능합니다.">담기</button>
+    <button type="button" class="mb-pay" data-toast="미리보기 화면에서는 실제 결제가 진행되지 않습니다.">N pay 구매하기</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const PRODUCTS = {"daily-canvas": {"id": "13811037751", "slug": "daily-canvas", "name": "데일리 캔버스", "full": "[블링크로스터스] 데일리 캔버스 블렌드 원두 1kg", "model": "데일리 캔버스 블렌드 1kg", "price": 28900, "price_str": "28,900", "pts_max": "4,770", "pts_base": "1,301", "meta": "블렌딩 · 볶은 견과류 · 다크 초콜릿", "meta_long": "중강배전 · 볶은 견과류 · 다크 초콜릿 · 묵직한 바디", "origin_full": "커피원두 100% (브라질, 콜롬비아 외)", "roast": "중강배전", "main": "upload-store/main-daily-canvas-1kg.jpg", "folder": "upload-final-daily-canvas"}, "weekend-breeze": {"id": "13811037753", "slug": "weekend-breeze", "name": "위크엔드 브리즈", "full": "[블링크로스터스] 위크엔드 브리즈 블렌드 원두 1kg", "model": "위크엔드 브리즈 블렌드 1kg", "price": 34900, "price_str": "34,900", "pts_max": "5,759", "pts_base": "1,571", "meta": "블렌딩 · 구운 아몬드 · 브라운 슈가", "meta_long": "중배전 · 구운 아몬드 · 브라운 슈가 · 은은한 산미", "origin_full": "커피원두 100% (콜롬비아, 에티오피아 외)", "roast": "중배전", "main": "upload-store/main-weekend-breeze-1kg.jpg", "folder": "upload-final-weekend-breeze"}, "normal-special": {"id": "13811037755", "slug": "normal-special", "name": "노멀 스페셜", "full": "[블링크로스터스] 노멀 스페셜 블렌드 원두 1kg", "model": "노멀 스페셜 블렌드 1kg", "price": 42900, "price_str": "42,900", "pts_max": "7,079", "pts_base": "1,931", "meta": "블렌딩 · 자스민 · 베리 · 클린컵", "meta_long": "중약배전 · 자스민 · 베리 · 복합적인 단맛 · 클린컵", "origin_full": "커피원두 100% (에티오피아 또는 케냐 외)", "roast": "중약배전", "main": "upload-store/main-normal-special-1kg.jpg", "folder": "upload-final-normal-special"}};
+    const SINGLES = [
+      { name: '[블링크로스터스] 모닝 릿지 에티오피아 200g', price: '17,000원', tag: '예시', meta: '싱글 오리진 · 백도 · 플로럴', img: 'upload-store/main-morning-ridge-200g.jpg' },
+      { name: '[블링크로스터스] 선릿 크레스트 케냐 200g', price: '18,000원', tag: '예시', meta: '싱글 오리진 · 자몽 · 사탕수수', img: 'upload-store/main-sunlit-crest-200g.jpg' },
+    ];
+
+    let curProduct = null;
+    let selected = []; // [{label, qty}]
+    let toastTimer = null;
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+    }
+
+    function fmt(n) { return n.toLocaleString('ko-KR') + '원'; }
+
+    function renderCatalog(cat) {
+      const grid = document.getElementById('catalog-grid');
+      const heading = document.getElementById('cat-heading');
+      heading.textContent = cat === 'blend' ? '블렌딩' : cat === 'single' ? '싱글 오리진' : '전체상품';
+      document.querySelectorAll('.ss-cats button').forEach(b => b.classList.toggle('on', b.dataset.nav === cat));
+      let html = '';
+      if (cat === 'all' || cat === 'blend') {
+        for (const p of Object.values(PRODUCTS)) {
+          const m = cat === 'blend' ? p.meta_long : p.meta;
+          html += `<button type="button" class="p-card link" data-open="${p.slug}">
+            <div class="p-thumb"><img src="${p.main}" alt="${p.name} 1kg" /></div>
+            <div class="p-name">${p.full}</div>
+            <div class="p-price">${p.price_str}원</div>
+            <div class="p-meta">${m}</div>
+          </button>`;
+        }
+      }
+      if (cat === 'all' || cat === 'single') {
+        for (const s of SINGLES) {
+          html += `<div class="p-card">
+            <div class="p-thumb"><img src="${s.img}" alt="${s.name}" /></div>
+            <div class="p-name">${s.name}</div>
+            <div class="p-price">${s.price}<small>${s.tag}</small></div>
+            <div class="p-meta">${s.meta}</div>
+          </div>`;
+        }
+      }
+      grid.innerHTML = html;
+      grid.querySelectorAll('[data-open]').forEach(el => el.addEventListener('click', () => {
+        location.hash = 'product/' + el.dataset.open;
+      }));
+    }
+
+    function renderSelected() {
+      const wrap = document.getElementById('selected-options');
+      wrap.innerHTML = selected.map((item, idx) => `
+        <div class="sel-item">
+          <div class="sel-top"><span>${item.label}</span><button type="button" class="sel-del" data-del="${idx}" aria-label="옵션 삭제">×</button></div>
+          <div class="sel-bot">
+            <div class="qty-box">
+              <button type="button" data-dec="${idx}" aria-label="수량 감소">−</button>
+              <span>${item.qty}</span>
+              <button type="button" data-inc="${idx}" aria-label="수량 증가">+</button>
+            </div>
+            <span class="sel-price">${fmt(curProduct.price * item.qty)}</span>
+          </div>
+        </div>
+      `).join('');
+      const totalQty = selected.reduce((s, x) => s + x.qty, 0);
+      document.getElementById('pd-sum-qty').textContent = `총 ${totalQty}개`;
+      document.getElementById('pd-sum-price').textContent = fmt(curProduct.price * totalQty);
+      wrap.querySelectorAll('[data-del]').forEach(b => b.addEventListener('click', () => { selected.splice(+b.dataset.del, 1); renderSelected(); }));
+      wrap.querySelectorAll('[data-dec]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.dec; if (selected[i].qty > 1) { selected[i].qty--; renderSelected(); } }));
+      wrap.querySelectorAll('[data-inc]').forEach(b => b.addEventListener('click', () => { selected[+b.dataset.inc].qty++; renderSelected(); }));
+    }
+
+    function renderProduct(slug) {
+      const p = PRODUCTS[slug] || PRODUCTS['daily-canvas'];
+      curProduct = p;
+      selected = [];
+      document.getElementById('grind-select').value = '';
+      document.title = p.name + ' 1kg : 커피플랫폼 블링크로스터스';
+      document.getElementById('pd-crumb-name').textContent = p.full;
+      document.getElementById('pd-main-img').src = p.main;
+      document.getElementById('th-1-img').src = p.main;
+      document.getElementById('th-1').classList.add('on');
+      document.getElementById('th-2').classList.remove('on');
+      document.getElementById('pd-title-txt').textContent = p.full;
+      document.getElementById('pd-price-txt').innerHTML = `${p.price_str}<span>원</span>`;
+      document.getElementById('pd-pts-max').textContent = `최대 ${p.pts_max}원`;
+      document.getElementById('pd-pts-base').textContent = `최대 ${p.pts_base}원`;
+      document.getElementById('mt-id').textContent = p.id;
+      document.getElementById('mt-model').textContent = p.model;
+      document.getElementById('mt-origin').textContent = p.origin_full;
+      document.getElementById('sec-detail').innerHTML = Array.from({ length: 8 }, (_, i) => {
+        const n = String(i + 1).padStart(2, '0');
+        return `<img src="${p.folder}/detail-${n}.jpg" alt="${p.name} 상세정보 ${i + 1}" />`;
+      }).join('');
+      const rel = document.getElementById('related-grid');
+      let rhtml = '';
+      for (const o of Object.values(PRODUCTS)) {
+        if (o.slug === p.slug) continue;
+        rhtml += `<button type="button" class="p-card link" data-open="${o.slug}">
+          <div class="p-thumb"><img src="${o.main}" alt="${o.name}" /></div>
+          <div class="p-name">${o.full}</div>
+          <div class="p-price">${o.price_str}원</div>
+          <div class="p-meta">${o.meta}</div>
+        </button>`;
+      }
+      for (const s of SINGLES) {
+        rhtml += `<div class="p-card">
+          <div class="p-thumb"><img src="${s.img}" alt="${s.name}" /></div>
+          <div class="p-name">${s.name}</div>
+          <div class="p-price">${s.price}<small>${s.tag}</small></div>
+          <div class="p-meta">${s.meta}</div>
+        </div>`;
+      }
+      rel.innerHTML = rhtml;
+      rel.querySelectorAll('[data-open]').forEach(el => el.addEventListener('click', () => {
+        location.hash = 'product/' + el.dataset.open;
+      }));
+      document.querySelectorAll('.ss-cats button').forEach(b => b.classList.toggle('on', b.dataset.nav === 'blend'));
+      renderSelected();
+    }
+
+    function route() {
+      const h = (location.hash || '#all').slice(1);
+      if (h.startsWith('product/')) {
+        document.body.classList.add('is-product');
+        renderProduct(h.split('/')[1]);
+      } else {
+        document.body.classList.remove('is-product');
+        document.title = '커피플랫폼 블링크로스터스';
+        const cat = (h === 'blend' || h === 'single') ? h : 'all';
+        renderCatalog(cat);
+      }
+      window.scrollTo(0, 0);
+    }
+
+    document.querySelectorAll('[data-nav]').forEach(el => el.addEventListener('click', () => {
+      const dest = el.dataset.nav;
+      if (location.hash === '#' + dest) route();
+      else location.hash = dest;
+    }));
+    document.querySelectorAll('[data-toast]').forEach(el => el.addEventListener('click', () => showToast(el.dataset.toast)));
+    document.getElementById('th-1').addEventListener('click', () => {
+      document.getElementById('pd-main-img').src = curProduct.main;
+      document.getElementById('th-1').classList.add('on');
+      document.getElementById('th-2').classList.remove('on');
+    });
+    document.getElementById('th-2').addEventListener('click', () => {
+      document.getElementById('pd-main-img').src = 'banner-wide-1kg.jpg';
+      document.getElementById('th-2').classList.add('on');
+      document.getElementById('th-1').classList.remove('on');
+    });
+    document.getElementById('grind-select').addEventListener('change', (e) => {
+      const v = e.target.value;
+      if (!v) return;
+      const existing = selected.find(x => x.label === v);
+      if (existing) existing.qty++;
+      else selected.push({ label: v, qty: 1 });
+      e.target.value = '';
+      renderSelected();
+    });
+    document.querySelectorAll('.pd-tabs button').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.pd-tabs button').forEach(b => b.classList.toggle('on', b === btn));
+      const target = document.getElementById(btn.dataset.scroll);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }));
+
+    window.addEventListener('hashchange', route);
+    route();
+  </script>
+</body>
+</html>
