@@ -720,7 +720,7 @@
       gSel.innerHTML = '<option value="">분쇄도 선택</option>' + gOpts.map(o => `<option value="${o}">${o}</option>`).join('');
       document.getElementById('sec-detail').innerHTML = Array.from({ length: 8 }, (_, i) => {
         const n = String(i + 1).padStart(2, '0');
-        return `<img src="${p.folder}/detail-${n}.jpg?v=4" alt="${p.name} 상세정보 ${i + 1}" />`;
+        return `<img src="${p.folder}/detail-${n}.jpg?v=5" alt="${p.name} 상세정보 ${i + 1}" />`;
       }).join('');
       const rel = document.getElementById('related-grid');
       let rhtml = '';
