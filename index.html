@@ -454,7 +454,7 @@
     <div class="inner-prod">
       <div class="crumb">
         <button type="button" data-nav="all">홈</button><span>&gt;</span>
-        <button type="button" data-nav="blend">블렌딩</button><span>&gt;</span>
+        <button type="button" id="pd-crumb-cat" data-nav="blend">블렌딩</button><span>&gt;</span>
         <span class="cur" id="pd-crumb-name">상품명</span>
       </div>
 
@@ -529,8 +529,8 @@
       <table class="meta-tbl">
         <tr><th>상품번호</th><td id="mt-id">13811037751</td><th>상품상태</th><td>신상품</td></tr>
         <tr><th>제조사</th><td>블링크로스터스</td><th>브랜드</th><td>블링크로스터스(자체제작 상품)</td></tr>
-        <tr><th>모델명</th><td id="mt-model">데일리 캔버스 블렌드 1kg</td><th>원산지</th><td>상세설명에 표시</td></tr>
-        <tr><th>타입</th><td>로스팅 원두</td><th>중량</th><td>1kg (1개입)</td></tr>
+        <tr><th>모델명</th><td id="mt-model">데일리 캔버스 블렌드 1kg</td><th>원산지</th><td id="mt-country">상세설명에 표시</td></tr>
+        <tr><th>타입</th><td>로스팅 원두</td><th>중량</th><td id="mt-weight">1kg (1개입)</td></tr>
         <tr><th>카페인 유무</th><td>카페인</td><th>소비기한</th><td>제조일로부터 1년</td></tr>
       </table>
 
@@ -563,7 +563,7 @@
       <section id="sec-return" class="info-sec">
         <h3>상품정보 제공고시</h3>
         <table class="meta-tbl" style="margin-bottom:28px">
-          <tr><th>식품의 유형</th><td>볶은커피</td><th>포장단위별 내용량</th><td>1kg</td></tr>
+          <tr><th>식품의 유형</th><td>볶은커피</td><th>포장단위별 내용량</th><td id="mt-netwt">1kg</td></tr>
           <tr><th>제조원 · 소재지</th><td>블링크 로스터스 · 충북 청주시 청원구 대성로 258-2, 2층</td><th>제조연월일 · 소비기한</th><td>제품 포장 별도 표기 / 제조일로부터 1년</td></tr>
           <tr><th>원재료명 및 함량</th><td id="mt-origin">커피원두 100% (브라질, 콜롬비아 외)</td><th>포장재질</th><td>폴리에틸렌(내면)</td></tr>
         </table>
@@ -602,9 +602,13 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
-    const PRODUCTS = {"daily-canvas": {"id": "13811037751", "slug": "daily-canvas", "name": "데일리 캔버스", "full": "[블링크로스터스] 데일리 캔버스 블렌드 원두 1kg", "model": "데일리 캔버스 블렌드 1kg", "price": 28900, "price_str": "28,900", "pts_max": "4,770", "pts_base": "1,301", "meta": "블렌딩 · 볶은 견과류 · 다크 초콜릿", "meta_long": "중강배전 · 볶은 견과류 · 다크 초콜릿 · 묵직한 바디", "origin_full": "커피원두 100% (브라질, 콜롬비아 외)", "roast": "중강배전", "main": "upload-store/main-daily-canvas-1kg.jpg", "folder": "upload-final-daily-canvas"}, "weekend-breeze": {"id": "13811037753", "slug": "weekend-breeze", "name": "위크엔드 브리즈", "full": "[블링크로스터스] 위크엔드 브리즈 블렌드 원두 1kg", "model": "위크엔드 브리즈 블렌드 1kg", "price": 34900, "price_str": "34,900", "pts_max": "5,759", "pts_base": "1,571", "meta": "블렌딩 · 구운 아몬드 · 브라운 슈가", "meta_long": "중배전 · 구운 아몬드 · 브라운 슈가 · 은은한 산미", "origin_full": "커피원두 100% (콜롬비아, 에티오피아 외)", "roast": "중배전", "main": "upload-store/main-weekend-breeze-1kg.jpg", "folder": "upload-final-weekend-breeze"}, "normal-special": {"id": "13811037755", "slug": "normal-special", "name": "노멀 스페셜", "full": "[블링크로스터스] 노멀 스페셜 블렌드 원두 1kg", "model": "노멀 스페셜 블렌드 1kg", "price": 42900, "price_str": "42,900", "pts_max": "7,079", "pts_base": "1,931", "meta": "블렌딩 · 자스민 · 베리 · 클린컵", "meta_long": "중약배전 · 자스민 · 베리 · 복합적인 단맛 · 클린컵", "origin_full": "커피원두 100% (에티오피아 또는 케냐 외)", "roast": "중약배전", "main": "upload-store/main-normal-special-1kg.jpg", "folder": "upload-final-normal-special"}};
+    const PRODUCTS = {
+      "daily-canvas": {"cat": "blend", "id": "13811037751", "slug": "daily-canvas", "name": "데일리 캔버스", "full": "[블링크로스터스] 데일리 캔버스 블렌드 원두 1kg", "model": "데일리 캔버스 블렌드 1kg", "weight": "1kg", "weight_meta": "1kg (1개입)", "country_meta": "상세설명에 표시", "has_lineup_thumb": true, "price": 28900, "price_str": "28,900", "pts_max": "4,770", "pts_base": "1,301", "meta": "블렌딩 · 볶은 견과류 · 다크 초콜릿", "meta_long": "중강배전 · 볶은 견과류 · 다크 초콜릿 · 묵직한 바디", "origin_full": "커피원두 100% (브라질, 콜롬비아 외)", "roast": "중강배전", "main": "upload-store/main-daily-canvas-1kg.jpg", "folder": "upload-final-daily-canvas"},
+      "weekend-breeze": {"cat": "blend", "id": "13811037753", "slug": "weekend-breeze", "name": "위크엔드 브리즈", "full": "[블링크로스터스] 위크엔드 브리즈 블렌드 원두 1kg", "model": "위크엔드 브리즈 블렌드 1kg", "weight": "1kg", "weight_meta": "1kg (1개입)", "country_meta": "상세설명에 표시", "has_lineup_thumb": true, "price": 34900, "price_str": "34,900", "pts_max": "5,759", "pts_base": "1,571", "meta": "블렌딩 · 구운 아몬드 · 브라운 슈가", "meta_long": "중배전 · 구운 아몬드 · 브라운 슈가 · 은은한 산미", "origin_full": "커피원두 100% (콜롬비아, 에티오피아 외)", "roast": "중배전", "main": "upload-store/main-weekend-breeze-1kg.jpg", "folder": "upload-final-weekend-breeze"},
+      "normal-special": {"cat": "blend", "id": "13811037755", "slug": "normal-special", "name": "노멀 스페셜", "full": "[블링크로스터스] 노멀 스페셜 블렌드 원두 1kg", "model": "노멀 스페셜 블렌드 1kg", "weight": "1kg", "weight_meta": "1kg (1개입)", "country_meta": "상세설명에 표시", "has_lineup_thumb": true, "price": 42900, "price_str": "42,900", "pts_max": "7,079", "pts_base": "1,931", "meta": "블렌딩 · 자스민 · 베리 · 클린컵", "meta_long": "중약배전 · 자스민 · 베리 · 복합적인 단맛 · 클린컵", "origin_full": "커피원두 100% (에티오피아 또는 케냐 외)", "roast": "중약배전", "main": "upload-store/main-normal-special-1kg.jpg", "folder": "upload-final-normal-special"},
+      "rwanda": {"cat": "single", "id": "13811037761", "slug": "rwanda", "name": "르완다 레드 버번", "full": "[블링크로스터스] 르완다 냐마셰케 레드 버번 싱글 오리진 원두 200g", "model": "르완다 레드 버번 싱글 오리진 200g", "weight": "200g", "weight_meta": "200g (1개입)", "country_meta": "르완다", "has_lineup_thumb": false, "price": 16000, "price_str": "16,000", "pts_max": "2,640", "pts_base": "720", "meta": "싱글 오리진 · 오렌지 · 홍차 · 사탕수수", "meta_long": "중약배전 · 오렌지 · 홍차 · 사탕수수 · 클린컵", "origin_full": "커피원두 100% (르완다 100%)", "roast": "중약배전", "main": "upload-store/main-rwanda-200g.jpg", "folder": "upload-final-rwanda"}
+    };
     const SINGLES = [
-      { name: '[블링크로스터스] 모닝 릿지 에티오피아 200g', price: '17,000원', tag: '예시', meta: '싱글 오리진 · 백도 · 플로럴', img: 'upload-store/main-morning-ridge-200g.jpg' },
       { name: '[블링크로스터스] 선릿 크레스트 케냐 200g', price: '18,000원', tag: '예시', meta: '싱글 오리진 · 자몽 · 사탕수수', img: 'upload-store/main-sunlit-crest-200g.jpg' },
     ];
 
@@ -628,16 +632,15 @@
       heading.textContent = cat === 'blend' ? '블렌딩' : cat === 'single' ? '싱글 오리진' : '전체상품';
       document.querySelectorAll('.ss-cats button').forEach(b => b.classList.toggle('on', b.dataset.nav === cat));
       let html = '';
-      if (cat === 'all' || cat === 'blend') {
-        for (const p of Object.values(PRODUCTS)) {
-          const m = cat === 'blend' ? p.meta_long : p.meta;
-          html += `<button type="button" class="p-card link" data-open="${p.slug}">
-            <div class="p-thumb"><img src="${p.main}" alt="${p.name} 1kg" /></div>
-            <div class="p-name">${p.full}</div>
-            <div class="p-price">${p.price_str}원</div>
-            <div class="p-meta">${m}</div>
-          </button>`;
-        }
+      for (const p of Object.values(PRODUCTS)) {
+        if (cat !== 'all' && p.cat !== cat) continue;
+        const m = cat === 'all' ? p.meta : p.meta_long;
+        html += `<button type="button" class="p-card link" data-open="${p.slug}">
+          <div class="p-thumb"><img src="${p.main}" alt="${p.name} ${p.weight}" /></div>
+          <div class="p-name">${p.full}</div>
+          <div class="p-price">${p.price_str}원</div>
+          <div class="p-meta">${m}</div>
+        </button>`;
       }
       if (cat === 'all' || cat === 'single') {
         for (const s of SINGLES) {
@@ -683,18 +686,27 @@
       curProduct = p;
       selected = [];
       document.getElementById('grind-select').value = '';
-      document.title = p.name + ' 1kg : 커피플랫폼 블링크로스터스';
+      document.title = p.name + ' ' + p.weight + ' : 커피플랫폼 블링크로스터스';
+      const crumbCat = document.getElementById('pd-crumb-cat');
+      crumbCat.dataset.nav = p.cat;
+      crumbCat.textContent = p.cat === 'single' ? '싱글 오리진' : '블렌딩';
       document.getElementById('pd-crumb-name').textContent = p.full;
       document.getElementById('pd-main-img').src = p.main;
       document.getElementById('th-1-img').src = p.main;
+      document.getElementById('th-1-img').alt = p.weight + ' 봉투';
       document.getElementById('th-1').classList.add('on');
-      document.getElementById('th-2').classList.remove('on');
+      const th2 = document.getElementById('th-2');
+      th2.classList.remove('on');
+      th2.style.display = p.has_lineup_thumb ? '' : 'none';
       document.getElementById('pd-title-txt').textContent = p.full;
       document.getElementById('pd-price-txt').innerHTML = `${p.price_str}<span>원</span>`;
       document.getElementById('pd-pts-max').textContent = `최대 ${p.pts_max}원`;
       document.getElementById('pd-pts-base').textContent = `최대 ${p.pts_base}원`;
       document.getElementById('mt-id').textContent = p.id;
       document.getElementById('mt-model').textContent = p.model;
+      document.getElementById('mt-country').textContent = p.country_meta;
+      document.getElementById('mt-weight').textContent = p.weight_meta;
+      document.getElementById('mt-netwt').textContent = p.weight;
       document.getElementById('mt-origin').textContent = p.origin_full;
       document.getElementById('sec-detail').innerHTML = Array.from({ length: 8 }, (_, i) => {
         const n = String(i + 1).padStart(2, '0');
@@ -723,7 +735,7 @@
       rel.querySelectorAll('[data-open]').forEach(el => el.addEventListener('click', () => {
         location.hash = 'product/' + el.dataset.open;
       }));
-      document.querySelectorAll('.ss-cats button').forEach(b => b.classList.toggle('on', b.dataset.nav === 'blend'));
+      document.querySelectorAll('.ss-cats button').forEach(b => b.classList.toggle('on', b.dataset.nav === p.cat));
       renderSelected();
     }
 
