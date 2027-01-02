@@ -8,27 +8,27 @@
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="블링크로스터스 · 로스터리 크래프트 로고 초안 4종" />
-  <meta property="og:description" content="점검창·드럼 로스터기·커피 체리 아치·푸어오버 추출 엠블럼 4종 및 실제 적용 비교" />
+  <meta property="og:title" content="블링크로스터스 · 기존 로고 선 굵기 세선 로고 10종" />
+  <meta property="og:description" content="기존 로고와 같은 가는 선(~1.2px)으로 그린 로스터리 로고 10종 및 실시간 적용 비교" />
   <meta property="og:image" content="https://coke2019411-cpu.github.io/blink-smartstore-preview/upload-store/main-daily-canvas-1kg.jpg" />
   <meta property="og:url" content="https://coke2019411-cpu.github.io/blink-smartstore-preview/logos.html" />
-  <title>블링크로스터스 · 로스터리 크래프트 로고 초안 4종</title>
+  <title>블링크로스터스 · 기존 로고 선 굵기 세선 로스터리 로고 10종</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:wght@600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Outfit:wght@300;400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-      background: var(--background, #eae4db);
-      color: var(--foreground, #2b241f);
-      padding: 22px 18px 34px;
+      background: var(--background, #eae5dd);
+      color: var(--foreground, #2f2925);
+      padding: 22px 18px 36px;
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
       word-break: keep-all;
     }
 
-    .shell { max-width: 1080px; margin: 0 auto; }
+    .shell { max-width: 1120px; margin: 0 auto; }
 
     .page-head {
       display: flex;
@@ -43,12 +43,12 @@
       font-size: 19px;
       font-weight: 500;
       letter-spacing: -0.02em;
-      color: var(--foreground, #2b241f);
+      color: var(--foreground, #2f2925);
       line-height: 1.25;
     }
     .page-head p {
       font-size: 12px;
-      color: var(--muted-foreground, #6d6359);
+      color: var(--muted-foreground, #6f665d);
       margin-top: 4px;
     }
     .head-pills { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -61,31 +61,35 @@
       font-size: 11px;
       font-weight: 500;
       background: var(--card, rgba(252, 250, 246, 0.86));
-      color: var(--foreground, #3a322c);
-      border: 1px solid var(--border, rgba(43, 36, 31, 0.11));
+      color: var(--foreground, #3a332d);
+      border: 1px solid var(--border, rgba(47, 41, 37, 0.11));
       white-space: nowrap;
     }
     .meta-pill svg { width: 12px; height: 12px; flex-shrink: 0; }
-    .meta-pill-link:hover { background: #fffdfb; border-color: rgba(176, 120, 95, 0.55); color: #2b241f; }
+    .meta-pill-link:hover { background: #fffdfb; border-color: rgba(176, 120, 95, 0.55); color: #322b26; }
 
     /* Scoped Fixed-Light Frosted Glass Board */
     .glass-board {
-      --gb-ink: #2b241f;
-      --gb-sub: #6b6056;
-      --gb-muted: #908478;
+      --gb-ink: #322b26;
+      --gb-sub: #6f655c;
+      --gb-muted: #93887d;
       --gb-accent: #b0785f;
-      --gb-accent-soft: rgba(176, 120, 95, 0.13);
-      --gb-line: rgba(43, 36, 31, 0.09);
-      --gb-line-strong: rgba(43, 36, 31, 0.16);
+      --gb-accent-soft: rgba(176, 120, 95, 0.12);
+      --gb-line: rgba(47, 41, 37, 0.09);
+      --gb-line-strong: rgba(47, 41, 37, 0.16);
       --gb-glass: rgba(252, 250, 246, 0.80);
-      --gb-glass-strong: rgba(255, 253, 250, 0.92);
-      --gb-shadow: 0 14px 38px rgba(43, 36, 31, 0.065);
+      --gb-glass-strong: rgba(255, 253, 250, 0.94);
+      --gb-shadow: 0 14px 38px rgba(47, 41, 37, 0.06);
+
+      /* Dynamic calibration vars */
+      --sw: 1.2;
+      --sw-sub: 0.85;
 
       color-scheme: light;
-      background: radial-gradient(circle at 10% 0%, #f7f3ec 0%, #eee8de 52%, #e5ddd1 100%);
+      background: radial-gradient(circle at 10% 0%, #f8f4ee 0%, #efe9e0 52%, #e6dfd4 100%);
       color: var(--gb-ink);
       border-radius: var(--radius, 22px);
-      border: 1px solid rgba(255, 255, 255, 0.80);
+      border: 1px solid rgba(255, 255, 255, 0.82);
       box-shadow: var(--gb-shadow);
       padding: 20px;
       display: flex;
@@ -93,45 +97,120 @@
       gap: 18px;
     }
 
-    /* Feedback / Direction Shift Banner */
-    .shift-strip {
+    /* Fine-line SVG base stroke rules */
+    .ln {
+      fill: none;
+      stroke: var(--lk-ink);
+      stroke-width: var(--sw);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .ln-s {
+      fill: none;
+      stroke: var(--lk-ink);
+      stroke-width: var(--sw-sub);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .ln-a {
+      fill: none;
+      stroke: var(--lk-accent);
+      stroke-width: var(--sw);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .ln-as {
+      fill: none;
+      stroke: var(--lk-accent);
+      stroke-width: var(--sw-sub);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Top Calibration Bar */
+    .cal-bar {
       background: var(--gb-glass);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border: 1px solid var(--gb-line);
       border-radius: 16px;
-      padding: 13px 18px;
-      display: grid;
-      grid-template-columns: auto 1px 1fr auto;
+      padding: 13px 16px;
+      display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 16px;
-      --lk-ink: #2b241f;
-      --lk-sub: #6b6056;
+      justify-content: space-between;
+      gap: 14px;
+      --lk-ink: #322b26;
+      --lk-sub: #6f655c;
       --lk-accent: #b0785f;
     }
-    .before-wrap { display: flex; align-items: center; gap: 10px; min-width: 170px; }
+    .ref-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
     .tiny-tag {
       font-size: 10px;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
       color: var(--gb-muted);
       border: 1px solid var(--gb-line-strong);
       border-radius: 999px;
-      padding: 2px 8px;
-      background: rgba(255, 255, 255, 0.6);
+      padding: 2px 9px;
+      background: rgba(255, 255, 255, 0.66);
       white-space: nowrap;
     }
-    .v-div { width: 1px; height: 34px; background: var(--gb-line); }
-    .shift-copy { font-size: 12px; color: var(--gb-sub); line-height: 1.5; }
-    .shift-copy b { color: var(--gb-ink); font-weight: 500; }
-    .shift-tags { display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end; }
-    .shift-tags span {
-      font-size: 10.5px;
+    .ref-note {
+      font-size: 11.5px;
       color: var(--gb-sub);
-      background: rgba(255, 255, 255, 0.62);
-      border: 1px solid var(--gb-line);
-      padding: 3px 9px;
-      border-radius: 999px;
+      padding-left: 12px;
+      border-left: 1px solid var(--gb-line);
+    }
+    .ref-note b { color: var(--gb-ink); font-weight: 500; }
+
+    .cal-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .ctrl-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .ctrl-lbl {
+      font-size: 10.5px;
+      color: var(--gb-muted);
       white-space: nowrap;
+    }
+    .seg-pills {
+      display: inline-flex;
+      gap: 4px;
+      padding: 3px;
+      border-radius: 999px;
+      background: rgba(47, 41, 37, 0.05);
+      border: 1px solid var(--gb-line);
+    }
+    .seg-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--gb-sub);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 400;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.14s ease;
+    }
+    .seg-btn:hover { color: var(--gb-ink); }
+    .seg-btn.on {
+      background: #fffdfb;
+      color: var(--gb-ink);
+      font-weight: 500;
+      box-shadow: 0 2px 6px rgba(47, 41, 37, 0.07);
     }
 
     .sec-head {
@@ -144,40 +223,35 @@
     }
     .sec-head .kicker {
       font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 11px;
+      font-size: 11.5px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--gb-accent);
-      font-weight: 700;
+      font-weight: 500;
       margin-right: 8px;
     }
-    .sec-head h2 {
-      font-size: 14.5px;
-      font-weight: 500;
-      color: var(--gb-ink);
-      letter-spacing: -0.015em;
-    }
+    .sec-head h2 { font-size: 14.5px; font-weight: 500; color: var(--gb-ink); letter-spacing: -0.015em; }
     .sec-head span { font-size: 11.5px; color: var(--gb-muted); }
 
-    /* 2x2 Concept Cards */
+    /* 2x5 Fine-Line Concepts Grid */
     .concept-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
+      gap: 12px;
     }
     .c-card {
       background: var(--gb-glass);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(255, 255, 255, 0.72);
-      box-shadow: 0 8px 24px rgba(43, 36, 31, 0.045), inset 0 1px 0 rgba(255, 255, 255, 0.75);
-      border-radius: 18px;
-      padding: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.74);
+      box-shadow: 0 6px 20px rgba(47, 41, 37, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.78);
+      border-radius: 16px;
+      padding: 13px 14px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
       cursor: pointer;
-      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
       text-align: left;
       width: 100%;
       font-family: inherit;
@@ -185,88 +259,70 @@
     }
     .c-card:hover {
       transform: translateY(-1px);
-      box-shadow: 0 12px 28px rgba(43, 36, 31, 0.075);
-      border-color: rgba(176, 120, 95, 0.36);
+      border-color: rgba(176, 120, 95, 0.35);
+      box-shadow: 0 10px 24px rgba(47, 41, 37, 0.065);
     }
     .c-card.active {
       background: var(--gb-glass-strong);
-      border-color: rgba(176, 120, 95, 0.68);
-      box-shadow: 0 12px 30px rgba(176, 120, 95, 0.13), inset 0 0 0 1px rgba(176, 120, 95, 0.22);
+      border-color: rgba(176, 120, 95, 0.65);
+      box-shadow: 0 10px 26px rgba(176, 120, 95, 0.12), inset 0 0 0 1px rgba(176, 120, 95, 0.22);
     }
     .c-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-    .c-label { display: inline-flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 500; color: var(--gb-ink); }
+    .c-label { display: inline-flex; align-items: center; gap: 7px; font-size: 12.2px; font-weight: 500; color: var(--gb-ink); }
     .c-code {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       padding: 0 8px;
-      height: 22px;
+      height: 20px;
       border-radius: 999px;
-      font-size: 10.5px;
-      font-weight: 600;
-      background: rgba(43, 36, 31, 0.065);
+      font-size: 10px;
+      font-weight: 500;
+      background: rgba(47, 41, 37, 0.06);
       color: var(--gb-ink);
       white-space: nowrap;
     }
     .c-card.active .c-code { background: var(--gb-accent); color: #fcfaf7; }
     .c-badge {
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 500;
-      padding: 2px 9px;
+      padding: 2px 8px;
       border-radius: 999px;
       color: var(--gb-accent);
       background: var(--gb-accent-soft);
       white-space: nowrap;
     }
-    .c-badge.sub { color: var(--gb-sub); background: rgba(43, 36, 31, 0.055); }
+    .c-badge.sub { color: var(--gb-sub); background: rgba(47, 41, 37, 0.05); }
 
-    /* Dual Preview Stage: Horizontal Header + Stacked Crest */
     .c-stage-dual {
       display: grid;
-      grid-template-columns: 1.38fr 0.72fr;
-      gap: 10px;
-      --lk-ink: #2b241f;
-      --lk-sub: #6b6056;
+      grid-template-columns: 1.42fr 0.72fr;
+      gap: 8px;
+      --lk-ink: #322b26;
+      --lk-sub: #6f655c;
       --lk-accent: #b0785f;
     }
     .stage-pane {
-      height: 128px;
-      border-radius: 13px;
-      background: linear-gradient(180deg, #faf7f2 0%, #f3ede4 100%);
-      border: 1px solid rgba(43, 36, 31, 0.075);
+      height: 112px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #faf8f4 0%, #f4efe7 100%);
+      border: 1px solid rgba(47, 41, 37, 0.07);
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 20px 14px 10px;
+      padding: 18px 12px 8px;
       position: relative;
       overflow: hidden;
     }
     .stage-lbl {
       position: absolute;
-      left: 9px;
-      top: 7px;
-      font-size: 9px;
-      letter-spacing: 0.03em;
+      left: 8px;
+      top: 6px;
+      font-size: 8.8px;
+      letter-spacing: 0.02em;
       color: var(--gb-muted);
     }
-
-    .c-desc { font-size: 12px; color: var(--gb-sub); line-height: 1.52; }
-    .c-points {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      padding-top: 7px;
-      border-top: 1px solid var(--gb-line);
-    }
-    .c-pt {
-      font-size: 10.5px;
-      color: var(--gb-sub);
-      background: rgba(255, 255, 255, 0.62);
-      border: 1px solid var(--gb-line);
-      border-radius: 999px;
-      padding: 2px 8px;
-    }
+    .c-desc { font-size: 11.4px; color: var(--gb-sub); line-height: 1.48; }
 
     /* Interactive Touchpoint Simulator */
     .sim-panel {
@@ -278,7 +334,7 @@
       padding: 18px;
       display: flex;
       flex-direction: column;
-      gap: 15px;
+      gap: 14px;
     }
     .controls-bar {
       display: flex;
@@ -286,26 +342,27 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding-bottom: 13px;
+      padding-bottom: 12px;
       border-bottom: 1px solid var(--gb-line);
     }
-    .pill-group { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pill-group { display: flex; flex-wrap: wrap; gap: 5px; }
     .sw-pill {
       appearance: none;
       border: 1px solid var(--gb-line-strong);
       background: rgba(255, 255, 255, 0.62);
       color: var(--gb-sub);
       font-family: inherit;
-      font-size: 11.5px;
-      font-weight: 500;
-      padding: 6px 12px;
+      font-size: 11px;
+      font-weight: 400;
+      padding: 5px 10px;
       border-radius: 999px;
       cursor: pointer;
-      transition: all 0.14s ease;
       white-space: nowrap;
+      transition: all 0.13s ease;
     }
     .sw-pill:hover { background: rgba(255, 255, 255, 0.94); color: var(--gb-ink); }
-    .sw-pill.on { background: var(--gb-ink); color: #faf7f2; border-color: var(--gb-ink); }
+    .sw-pill.on { background: var(--gb-ink); color: #faf7f2; border-color: var(--gb-ink); font-weight: 500; }
+
     .tone-pill {
       appearance: none;
       border: 1px solid var(--gb-line);
@@ -313,7 +370,7 @@
       color: var(--gb-sub);
       font-family: inherit;
       font-size: 11px;
-      padding: 5px 10px;
+      padding: 4px 10px;
       border-radius: 999px;
       cursor: pointer;
       display: inline-flex;
@@ -322,40 +379,39 @@
       white-space: nowrap;
     }
     .tone-pill i {
-      width: 10px;
-      height: 10px;
+      width: 9px;
+      height: 9px;
       border-radius: 50%;
-      border: 1px solid rgba(43, 36, 31, 0.2);
+      border: 1px solid rgba(47, 41, 37, 0.2);
       display: inline-block;
     }
     .tone-pill.on {
       background: #fffdfb;
       color: var(--gb-ink);
       border-color: var(--gb-line-strong);
-      box-shadow: 0 2px 6px rgba(43, 36, 31, 0.06);
       font-weight: 500;
+      box-shadow: 0 2px 6px rgba(47, 41, 37, 0.06);
     }
 
-    /* Surface Tones */
     .sim-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 14px;
-      --lk-ink: #2b241f;
-      --lk-sub: #6b6056;
+      --lk-ink: #322b26;
+      --lk-sub: #6f655c;
       --lk-accent: #b0785f;
       --surf-bg: #f6f3ed;
       --surf-card: #fffdfa;
-      --surf-line: rgba(43, 36, 31, 0.11);
-      --surf-muted: #7a7066;
+      --surf-line: rgba(47, 41, 37, 0.10);
+      --surf-muted: #7e746a;
     }
     .sim-grid.tone-kraft {
-      --lk-ink: #342920;
+      --lk-ink: #362b22;
       --lk-sub: #695748;
       --lk-accent: #9c6248;
-      --surf-bg: #e2d2bc;
-      --surf-card: #ecdfc9;
-      --surf-line: rgba(52, 41, 32, 0.15);
+      --surf-bg: #e3d4bf;
+      --surf-card: #ede0cb;
+      --surf-line: rgba(54, 43, 34, 0.14);
       --surf-muted: #6c5b4b;
     }
     .sim-grid.tone-dark {
@@ -379,7 +435,7 @@
     }
     .mock-title-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
     .mock-title-row h3 {
-      font-size: 12.5px;
+      font-size: 12.2px;
       font-weight: 500;
       color: var(--gb-ink);
       display: inline-flex;
@@ -391,13 +447,13 @@
 
     /* Mock 1: SmartStore Header */
     .ss-mock {
-      border: 1px solid rgba(43, 36, 31, 0.11);
+      border: 1px solid rgba(47, 41, 37, 0.11);
       border-radius: 10px;
       overflow: hidden;
       background: #fff;
-      color: #2b241f;
-      --lk-ink: #2b241f;
-      --lk-sub: #6b6056;
+      color: #322b26;
+      --lk-ink: #322b26;
+      --lk-sub: #6f655c;
       --lk-accent: #b0785f;
     }
     .ss-top-bar {
@@ -409,7 +465,7 @@
       font-size: 10.5px;
       color: #4a433d;
     }
-    .ss-top-bar b { font-weight: 700; color: #2f2a26; margin-right: 6px; }
+    .ss-top-bar b { font-weight: 600; color: #2f2a26; margin-right: 6px; }
     .ss-search-fake {
       background: #fff;
       border-radius: 999px;
@@ -422,7 +478,7 @@
       justify-content: space-between;
     }
     .ss-logo-bar {
-      height: 94px;
+      height: 92px;
       padding: 0 22px;
       display: grid;
       grid-template-columns: 1fr auto 1fr;
@@ -442,7 +498,7 @@
       gap: 4px;
     }
     .ss-alarm svg { width: 11px; height: 11px; }
-    .ss-center-logo { display: flex; align-items: center; justify-content: center; height: 64px; }
+    .ss-center-logo { display: flex; align-items: center; justify-content: center; height: 60px; }
     .ss-visit {
       justify-self: end;
       background: #f5f3ef;
@@ -451,7 +507,7 @@
       padding: 3px 10px;
       border-radius: 999px;
     }
-    .ss-visit b { color: #2b241f; font-weight: 600; }
+    .ss-visit b { color: #322b26; font-weight: 600; }
     .ss-nav-bar {
       height: 36px;
       border-top: 1px solid #eceae6;
@@ -475,13 +531,8 @@
     .ss-nav-bar .on::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: #222; }
 
     /* Bottom Trio */
-    .mock-trio {
-      display: grid;
-      grid-template-columns: 1.26fr 0.86fr 1fr;
-      gap: 14px;
-    }
+    .mock-trio { display: grid; grid-template-columns: 1.26fr 0.86fr 1fr; gap: 14px; }
 
-    /* Mock 2: Bag Stickers with Stacked Crest */
     .sticker-pair {
       display: flex;
       align-items: center;
@@ -490,16 +541,16 @@
       padding: 12px 6px;
       background: linear-gradient(180deg, #eae4db 0%, #ddd6ca 100%);
       border-radius: 12px;
-      min-height: 244px;
+      min-height: 238px;
     }
     .bag-unit {
       position: relative;
       width: 134px;
-      height: 202px;
+      height: 200px;
       border-radius: 3px 3px 6px 6px;
       background: var(--surf-bg);
       border: 1px solid var(--surf-line);
-      box-shadow: 0 10px 22px rgba(43, 36, 31, 0.14);
+      box-shadow: 0 10px 22px rgba(47, 41, 37, 0.13);
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -520,16 +571,10 @@
       padding-bottom: 3px;
     }
     .bag-seal svg { width: 13px; height: 13px; }
-    .bag-kind { font-size: 5.8px; letter-spacing: 0.14em; color: var(--surf-muted); margin-top: 15px; margin-bottom: 4px; }
+    .bag-kind { font-size: 5.8px; letter-spacing: 0.14em; color: var(--surf-muted); margin-top: 15px; margin-bottom: 3px; }
     .bag-crest-slot { width: 100%; height: 68px; display: flex; align-items: center; justify-content: center; }
-    .bag-blend {
-      font-family: "Plus Jakarta Sans", Pretendard, sans-serif;
-      font-size: 8.2px;
-      font-weight: 600;
-      letter-spacing: 0.11em;
-      margin-top: 3px;
-    }
-    .bag-notes { font-size: 5.5px; color: var(--surf-muted); margin-top: 2px; text-align: center; }
+    .bag-blend { font-family: "Plus Jakarta Sans", sans-serif; font-size: 8px; font-weight: 500; letter-spacing: 0.11em; margin-top: 2px; }
+    .bag-notes { font-size: 5.4px; color: var(--surf-muted); margin-top: 2px; text-align: center; }
     .bag-mtn { width: 100%; height: 34px; margin-top: auto; opacity: 0.72; }
     .bag-specs {
       width: 100%;
@@ -542,12 +587,11 @@
       margin-top: 2px;
     }
 
-    /* Mock 3: Circular Profile Icons */
     .avatar-stage {
       background: var(--surf-bg);
       border: 1px solid var(--surf-line);
       border-radius: 12px;
-      min-height: 244px;
+      min-height: 238px;
       padding: 18px 14px;
       display: flex;
       flex-direction: column;
@@ -561,17 +605,17 @@
       border-radius: 50%;
       background: var(--surf-card);
       border: 1px solid var(--surf-line);
-      box-shadow: 0 4px 12px rgba(43, 36, 31, 0.08);
+      box-shadow: 0 4px 12px rgba(47, 41, 37, 0.07);
       display: flex;
       align-items: center;
       justify-content: center;
     }
-    .av-64 { width: 68px; height: 68px; }
-    .av-64 svg { width: 48px; height: 48px; }
-    .av-42 { width: 44px; height: 44px; }
-    .av-42 svg { width: 31px; height: 31px; }
-    .av-28 { width: 30px; height: 30px; }
-    .av-28 svg { width: 21px; height: 21px; }
+    .av-68 { width: 68px; height: 68px; }
+    .av-68 svg { width: 48px; height: 48px; }
+    .av-44 { width: 44px; height: 44px; }
+    .av-44 svg { width: 31px; height: 31px; }
+    .av-30 { width: 30px; height: 30px; }
+    .av-30 svg { width: 21px; height: 21px; }
     .av-cap { font-size: 10px; color: var(--surf-muted); white-space: nowrap; }
     .av-note {
       font-size: 10.5px;
@@ -583,12 +627,11 @@
       width: 100%;
     }
 
-    /* Mock 4: Kraft Box Stamp & Card (Stacked 1-color) */
     .stamp-stage {
       background: var(--surf-bg);
       border: 1px solid var(--surf-line);
       border-radius: 12px;
-      min-height: 244px;
+      min-height: 238px;
       padding: 16px;
       display: flex;
       flex-direction: column;
@@ -599,55 +642,23 @@
     .stamp-box {
       width: 100%;
       max-width: 244px;
-      height: 144px;
+      height: 142px;
       background: var(--surf-card);
       border: 1px dashed var(--surf-line);
       border-radius: 8px;
-      box-shadow: 0 8px 18px rgba(43, 36, 31, 0.08);
-      padding: 20px 14px 10px;
+      box-shadow: 0 8px 18px rgba(47, 41, 37, 0.07);
+      padding: 16px 14px 12px;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 6px;
       --lk-accent: var(--lk-ink);
     }
     .stamp-cap { font-size: 10.5px; color: var(--surf-muted); text-align: center; line-height: 1.45; }
 
-    /* Comparison Table */
-    .cmp-tbl {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 11.5px;
-      background: rgba(255, 253, 250, 0.68);
-      border: 1px solid var(--gb-line);
-      border-radius: 14px;
-      overflow: hidden;
-    }
-    .cmp-tbl th, .cmp-tbl td {
-      padding: 9px 12px;
-      border-bottom: 1px solid var(--gb-line);
-      text-align: left;
-      vertical-align: middle;
-    }
-    .cmp-tbl tr:last-child td { border-bottom: none; }
-    .cmp-tbl th {
-      font-size: 10.5px;
-      font-weight: 500;
-      color: var(--gb-muted);
-      background: rgba(244, 239, 231, 0.65);
-    }
-    .cmp-tbl td b { font-weight: 600; color: var(--gb-ink); }
-    .score-dots { display: inline-flex; gap: 3px; vertical-align: middle; }
-    .score-dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(43, 36, 31, 0.14); display: inline-block; }
-    .score-dots i.f { background: var(--gb-accent); }
-
     @media (max-width: 900px) {
-      .shift-strip { grid-template-columns: 1fr; gap: 10px; }
-      .v-div { display: none; }
-      .shift-tags { justify-content: flex-start; }
       .concept-grid { grid-template-columns: 1fr; }
       .mock-trio { grid-template-columns: 1fr; }
+      .ref-note { border-left: none; padding-left: 0; }
     }
     @media (max-width: 560px) {
       body { padding: 14px 10px 24px; }
@@ -663,39 +674,51 @@
   <div class="shell">
     <header class="page-head">
       <div>
-        <h1>블링크로스터스 · 로스터리 크래프트 로고 초안 4종</h1>
-        <p>직접 원두를 볶고 내리는 로스터리 정체성이 단번에 드러나도록 엠블럼 · 판화 선화 · 서체 · 봉투 문장 조판을 전면 재설계</p>
+        <h1>블링크로스터스 · 기존 로고 선 굵기 세선 로고 10종</h1>
+        <p>채움과 굵은 서체를 모두 덜어내고, 기존 로고의 가느다란 선(~1.2px)과 슬림한 글자 무게로 다시 그린 로스터리 시안</p>
       </div>
       <div class="head-pills">
         <span class="meta-pill">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 3l2.2 4.5L19 8.2l-3.5 3.4.8 4.8L12 14.1 7.7 16.4l.8-4.8L5 8.2l4.8-.7L12 3z"/></svg>
-          가로형 · 상하 문장형 이원 설계
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><path d="M4 17l6-6 4 4 6-8"/></svg>
+          선 굵기 · 글자체 실시간 비교
         </span>
-        <a class="meta-pill meta-pill-link" href="./?v=7" style="text-decoration:none;cursor:pointer">스마트스토어 전체 시안 →</a>
-        <a class="meta-pill meta-pill-link" href="./stickers.html?v=7" style="text-decoration:none;cursor:pointer">스티커 부착 예시 →</a>
+        <a class="meta-pill meta-pill-link" href="./?v=8" style="text-decoration:none;cursor:pointer">스마트스토어 전체 시안 →</a>
+        <a class="meta-pill meta-pill-link" href="./stickers.html?v=8" style="text-decoration:none;cursor:pointer">스티커 부착 예시 →</a>
       </div>
     </header>
 
-    <main class="glass-board">
-      <!-- Feedback Shift Strip -->
-      <section class="shift-strip" aria-label="개선 방향">
-        <div class="before-wrap">
-          <span class="tiny-tag">기존 로고</span>
+    <main class="glass-board" id="glass-board">
+      <!-- Calibration Bar -->
+      <section class="cal-bar" aria-label="선 굵기 기준 및 실시간 조절">
+        <div class="ref-group">
+          <span class="tiny-tag">기준 · 기존 로고</span>
           <div id="before-logo-slot"></div>
+          <span class="ref-note"><b>선 굵기 ~1.2px</b> · 채움 없는 열린 선화</span>
         </div>
-        <div class="v-div"></div>
-        <p class="shift-copy"><b>재설계 기준:</b> 지난 1차(추상 눈매·얇은 타입)에서 빠졌던 <b>‘로스터리의 불꽃 · 기계 · 커피나무 · 추출 공방’</b> 도상을 판화 선화로 직접 그리고, 웹 헤더용(가로형)과 원두 봉투용(상하 문장형)을 따로 조판했습니다.</p>
-        <div class="shift-tags">
-          <span>점검창·불꽃</span>
-          <span>드럼 로스터기</span>
-          <span>커피 체리 가지</span>
-          <span>푸어오버 추출</span>
+
+        <div class="cal-controls">
+          <div class="ctrl-wrap">
+            <span class="ctrl-lbl">선 굵기</span>
+            <div class="seg-pills" id="sw-pills">
+              <button type="button" class="seg-btn" data-sw="0.95" data-sws="0.7">극세선 0.95</button>
+              <button type="button" class="seg-btn on" data-sw="1.2" data-sws="0.85">기존 굵기 1.2</button>
+              <button type="button" class="seg-btn" data-sw="1.45" data-sws="1.0">또렷 1.45</button>
+            </div>
+          </div>
+          <div class="ctrl-wrap">
+            <span class="ctrl-lbl">서체</span>
+            <div class="seg-pills" id="font-pills">
+              <button type="button" class="seg-btn on" data-fm="auto">시안별 맞춤</button>
+              <button type="button" class="seg-btn" data-fm="gothic">슬림 고딕</button>
+              <button type="button" class="seg-btn" data-fm="serif">가는 세리프</button>
+            </div>
+          </div>
         </div>
       </section>
 
       <div class="sec-head">
-        <h2><span class="kicker">01 · Roastery Concepts</span>정통 로스터리 엠블럼 4종</h2>
-        <span>카드를 누르면 아래 헤더 · 원두 봉투 · 프로필 · 스탬프가 동시에 바뀝니다</span>
+        <h2><span class="kicker">01 · Fine-Line Roastery</span>세선 로스터리 초안 10종 (01안 ~ 10안)</h2>
+        <span>카드를 누르면 아래 스토어 헤더 · 원두 봉투 · 프로필 · 스탬프에 바로 적용됩니다</span>
       </div>
 
       <section class="concept-grid" id="concept-grid"></section>
@@ -704,36 +727,35 @@
       <section class="sim-panel">
         <div class="sec-head" style="padding:0">
           <h2><span class="kicker">02 · Live Preview</span>실제 적용 미리보기</h2>
-          <span>스토어 헤더(가로형) · 원두 스티커(상하 문장형) · 원형 프로필 · 1도 고무인 스탬프</span>
+          <span id="active-caption">01안 · 원두 한 알 &amp; 크랙 반짝임</span>
         </div>
 
         <div class="controls-bar">
           <div class="pill-group" id="concept-pills"></div>
           <div class="pill-group" id="tone-pills">
             <button type="button" class="tone-pill on" data-tone="cream"><i style="background:#f6f3ed"></i>스톤 크림</button>
-            <button type="button" class="tone-pill" data-tone="kraft"><i style="background:#e2d2bc"></i>크라프트 샌드</button>
+            <button type="button" class="tone-pill" data-tone="kraft"><i style="background:#e3d4bf"></i>크라프트 샌드</button>
             <button type="button" class="tone-pill" data-tone="dark"><i style="background:#2c2520"></i>에스프레소 반전</button>
           </div>
         </div>
 
         <div class="sim-grid" id="sim-grid">
-          <!-- Mock 1: SmartStore Header -->
           <div class="mock-box">
             <div class="mock-title-row">
               <h3>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>
                 스마트스토어 상단 헤더 (가로형 · 217×90 비율)
               </h3>
-              <span id="active-caption">1안 · 사이트글라스 &amp; 불꽃 크레스트</span>
+              <span>실제 스토어 테마</span>
             </div>
             <div class="ss-mock">
               <div class="ss-top-bar">
                 <span><b>NAVER N+</b> 쉽고 담백하게 이야기 하는 커피와 원두. 보편과 고급의 사이.</span>
-                <span class="ss-search-fake">원두명·향미 검색 <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></span>
+                <span class="ss-search-fake">원두명·향미 검색 <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></span>
               </div>
               <div class="ss-logo-bar">
                 <span class="ss-alarm">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
                   알림받기
                 </span>
                 <div class="ss-center-logo" id="mock-ss-logo"></div>
@@ -746,12 +768,11 @@
           </div>
 
           <div class="mock-trio">
-            <!-- Mock 2: Bag Stickers -->
             <div class="mock-box">
               <div class="mock-title-row">
                 <h3>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 3h12l1 5v12a1 1 0 01-1 1H6a1 1 0 01-1-1V8l1-5z"/><path d="M5 8h14"/></svg>
-                  원두 봉투 스티커 (상하 문장형 · 100×150 비례)
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><path d="M6 3h12l1 5v12a1 1 0 01-1 1H6a1 1 0 01-1-1V8l1-5z"/><path d="M5 8h14"/></svg>
+                  원두 봉투 스티커 (상하형 · 100×150 비례)
                 </h3>
                 <span>블렌드 · 싱글</span>
               </div>
@@ -762,9 +783,9 @@
                   <div class="bag-crest-slot" id="bag-logo-1"></div>
                   <div class="bag-blend" style="color:#b0785f">DAILY CANVAS</div>
                   <div class="bag-notes">Roasted Nuts / Dark Chocolate</div>
-                  <svg class="bag-mtn" viewBox="0 0 120 38" fill="none" stroke="#b0785f" stroke-width="0.9">
+                  <svg class="bag-mtn" viewBox="0 0 120 38" fill="none" stroke="#b0785f" stroke-width="0.85">
                     <path d="M0 30 L18 17 L34 25 L56 8 L78 22 L98 14 L120 28"/>
-                    <path d="M0 35 L26 23 L48 31 L70 17 L92 27 L120 21" opacity="0.52"/>
+                    <path d="M0 35 L26 23 L48 31 L70 17 L92 27 L120 21" opacity="0.5"/>
                   </svg>
                   <div class="bag-specs"><span>Brazil · Colombia</span><span>NET WT. 1kg</span></div>
                 </div>
@@ -774,320 +795,269 @@
                   <div class="bag-crest-slot" id="bag-logo-2"></div>
                   <div class="bag-blend" style="color:#6b7865">RWANDA BOURBON</div>
                   <div class="bag-notes">Orange / Black Tea / Sugar</div>
-                  <svg class="bag-mtn" viewBox="0 0 120 38" fill="none" stroke="#6b7865" stroke-width="0.9">
+                  <svg class="bag-mtn" viewBox="0 0 120 38" fill="none" stroke="#6b7865" stroke-width="0.85">
                     <path d="M0 28 Q24 14 48 23 T96 16 T120 24"/>
-                    <path d="M0 34 Q30 22 62 29 T120 28" opacity="0.52"/>
+                    <path d="M0 34 Q30 22 62 29 T120 28" opacity="0.5"/>
                   </svg>
                   <div class="bag-specs"><span>Nyamasheke · Washed</span><span>200g</span></div>
                 </div>
               </div>
             </div>
 
-            <!-- Mock 3: Circular Profile Icons -->
             <div class="mock-box">
               <div class="mock-title-row">
                 <h3>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.8 18.5a6.5 6.5 0 0110.4 0"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.8 18.5a6.5 6.5 0 0110.4 0"/></svg>
                   원형 프로필 아이콘
                 </h3>
                 <span>실측 축소</span>
               </div>
               <div class="avatar-stage">
                 <div class="av-row">
-                  <div class="av-item"><div class="av-circle av-64" id="av-64"></div><span class="av-cap">68px</span></div>
-                  <div class="av-item"><div class="av-circle av-42" id="av-42"></div><span class="av-cap">44px</span></div>
-                  <div class="av-item"><div class="av-circle av-28" id="av-28"></div><span class="av-cap">30px</span></div>
+                  <div class="av-item"><div class="av-circle av-68" id="av-68"></div><span class="av-cap">68px</span></div>
+                  <div class="av-item"><div class="av-circle av-44" id="av-44"></div><span class="av-cap">44px</span></div>
+                  <div class="av-item"><div class="av-circle av-30" id="av-30"></div><span class="av-cap">30px</span></div>
                 </div>
-                <p class="av-note">스토어 아이콘 · 인스타 · 톡톡처럼 원형으로 작게 줄였을 때도 로스터리 엠블럼이 또렷하게 읽히는지 확인합니다.</p>
+                <p class="av-note">톡톡 · 인스타그램 · 파비콘처럼 작게 줄였을 때도 세선이 깨끗하게 보이는지 확인합니다.</p>
               </div>
             </div>
 
-            <!-- Mock 4: Kraft Stamp -->
             <div class="mock-box">
               <div class="mock-title-row">
                 <h3>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 10h8M8 14h5"/></svg>
-                  택배 박스 1도 스탬프 · 명판
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 10h8M8 14h5"/></svg>
+                  박스 1도 스탬프 · 카드
                 </h3>
                 <span>단색 검증</span>
               </div>
               <div class="stamp-stage">
                 <div class="stamp-box" id="stamp-logo-slot"></div>
-                <p class="stamp-cap">포인트 색 없이 단색 먹(1도) 고무인으로 원두 납품 박스·크라프트 봉투에 찍었을 때의 인상입니다.</p>
+                <p class="stamp-cap">포인트 색 없이 단색 1도 선화로 찍었을 때의 여백과 균형입니다.</p>
               </div>
             </div>
           </div>
         </div>
       </section>
-
-      <!-- Compact Summary Table -->
-      <table class="cmp-tbl" aria-label="로스터리 로고 4종 비교">
-        <thead>
-          <tr>
-            <th>시안</th>
-            <th>핵심 로스터리 상징</th>
-            <th>‘로스터리’ 직관성</th>
-            <th>봉투·스티커 궁합</th>
-            <th>추천 쓰임새</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><b>1안 · 사이트글라스 크레스트 (추천)</b></td>
-            <td>로스터기 점검창 + 볶은 원두 + 버너 불꽃</td>
-            <td><span class="score-dots"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span></td>
-            <td><span class="score-dots"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span></td>
-            <td>스토어 메인 · 1kg/200g 봉투 · 씰 전천후</td>
-          </tr>
-          <tr>
-            <td><b>2안 · 드럼 로스터기 명판</b></td>
-            <td>호퍼 · 배기 연통 · 드럼 · 쿨링 트레이 · 불꽃</td>
-            <td><span class="score-dots"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span></td>
-            <td><span class="score-dots"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></td>
-            <td>B2B 납품 · 제조 공방 신뢰감 강조</td>
-          </tr>
-          <tr>
-            <td><b>3안 · 커피 체리 보태니컬 아치</b></td>
-            <td>간판 아치 + 커피나무 잎사귀 + 체리 2알</td>
-            <td><span class="score-dots"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></td>
-            <td><span class="score-dots"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span></td>
-            <td>산맥 선화 스티커와 한 세트 · 감성 스페셜티</td>
-          </tr>
-          <tr>
-            <td><b>4안 · 드리퍼 · 서버 &amp; 첫 방울</b></td>
-            <td>V60 드리퍼 + 유리 서버 + 첫 커피 방울</td>
-            <td><span class="score-dots"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></td>
-            <td><span class="score-dots"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span></td>
-            <td>홈바리스타 브루잉 싱글 · 깔끔한 모던 바</td>
-          </tr>
-        </tbody>
-      </table>
     </main>
   </div>
 
   <script>
-    const SYMBOLS = {
-      old: (c = 'var(--lk-ink)') => `<svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="rotate(-14 28 42)">
-          <ellipse cx="28" cy="42" rx="11.5" ry="17.5" stroke="${c}" stroke-width="2.4"/>
-          <path d="M28 25.5 C32 35, 24 48, 28 58.5" stroke="${c}" stroke-width="2" stroke-linecap="round"/>
+    /* 10 Open Monoline Roastery Marks (viewBox 0 0 72 72, stroke-width controlled by --sw / --sw-sub) */
+    const MARKS = {
+      old: (cls = 'ln') => `
+        <g transform="rotate(-14 25 38)">
+          <ellipse cx="25" cy="38" rx="10" ry="15" class="${cls}"/>
+          <path d="M25 23.8 C28.5 32, 21.5 43, 25 52.2" class="${cls}"/>
         </g>
-        <g transform="rotate(14 52 38)">
-          <ellipse cx="52" cy="38" rx="12.5" ry="19" stroke="${c}" stroke-width="2.4"/>
-          <path d="M52 20 C48 30, 56 44, 52 56" stroke="${c}" stroke-width="2" stroke-linecap="round"/>
+        <g transform="rotate(14 47 34)">
+          <ellipse cx="47" cy="34" rx="11" ry="16.5" class="${cls}"/>
+          <path d="M47 18.4 C43.5 27, 50.5 39, 47 49.6" class="${cls}"/>
+        </g>`,
+
+      /* 01: 원두 한 알 & 크랙 반짝임 */
+      c01: (mono) => `
+        <g transform="rotate(-17 34 38)">
+          <ellipse cx="34" cy="38" rx="12.5" ry="19" class="ln"/>
+          <path d="M34 19.6 C38 29, 30 46, 34 56.4" class="ln"/>
         </g>
-      </svg>`,
+        <path d="M51 14 Q51 20 57 20 Q51 20 51 26 Q51 20 45 20 Q51 20 51 14 Z" class="${mono ? 'ln' : 'ln-a'}"/>
+        <path d="M59 27 L61.5 27 M60.25 25.75 L60.25 28.25" class="${mono ? 'ln-s' : 'ln-as'}"/>`,
 
-      /* 1안: 로스터 점검창(Sightglass) + 해칭 원두 + 1차 크랙 스파크 + 하단 버너 불꽃 */
-      r1: (c = 'var(--lk-ink)', a = 'var(--lk-accent)') => `<svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="40" cy="34" r="24" stroke="${c}" stroke-width="2.1"/>
-        <circle cx="40" cy="34" r="19" stroke="${c}" stroke-width="1.0" opacity="0.52"/>
-        <!-- Rivets -->
-        <circle cx="18.6" cy="34" r="1.25" fill="${c}" opacity="0.72"/>
-        <circle cx="61.4" cy="34" r="1.25" fill="${c}" opacity="0.72"/>
-        <circle cx="24.9" cy="18.9" r="1.25" fill="${c}" opacity="0.72"/>
-        <circle cx="55.1" cy="18.9" r="1.25" fill="${c}" opacity="0.72"/>
-        <circle cx="40" cy="12.6" r="1.25" fill="${c}" opacity="0.72"/>
-        <!-- Roasted Bean inside sightglass with engraving hatch -->
-        <g transform="rotate(-18 40 34)">
-          <ellipse cx="40" cy="34" rx="8.8" ry="12.4" stroke="${c}" stroke-width="1.85" fill="none"/>
-          <path d="M40 22.3 C42.8 29, 37.2 38, 40 45.7" stroke="${c}" stroke-width="1.55" stroke-linecap="round"/>
-          <path d="M33.2 30.2 L36.4 28.4 M32.8 34.4 L36.8 32.1 M33.6 38.6 L36.9 36.7" stroke="${c}" stroke-width="0.9" stroke-linecap="round" opacity="0.55"/>
+      /* 02: 트윈 빈 세선 컨투어 (기존 두 알 리파인) */
+      c02: (mono) => `
+        <g transform="rotate(-16 25 39)">
+          <ellipse cx="25" cy="39" rx="10.2" ry="15.8" class="ln"/>
+          <path d="M25 23.8 C28.2 31.8, 21.8 45.2, 25 54.2" class="ln-s"/>
         </g>
-        <!-- First crack blink spark -->
-        <path d="M51 22.5 L53.2 20.5 M52.5 26.2 L55 25.4" stroke="${a}" stroke-width="1.35" stroke-linecap="round"/>
-        <!-- Roaster burner flame trio underneath sightglass -->
-        <path d="M40 59.5 C43.2 64, 44.2 66.8, 44.2 69 A4.2 4.2 0 0 1 35.8 69 C35.8 66.8, 36.8 64, 40 59.5 Z" fill="${a}"/>
-        <path d="M31.6 62.8 C33.5 65.5, 34 67.3, 34 68.7 A2.4 2.4 0 0 1 29.2 68.7 C29.2 67.3, 29.8 65.5, 31.6 62.8 Z" fill="${a}" opacity="0.72"/>
-        <path d="M48.4 62.8 C50.2 65.5, 50.8 67.3, 50.8 68.7 A2.4 2.4 0 0 1 46 68.7 C46 67.3, 46.5 65.5, 48.4 62.8 Z" fill="${a}" opacity="0.72"/>
-        <path d="M23 73.5 L57 73.5" stroke="${c}" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
-      </svg>`,
+        <g transform="rotate(14 47 36)">
+          <ellipse cx="47" cy="36" rx="10.8" ry="16.8" class="ln"/>
+          <path d="M47 19.8 C43.6 28.2, 50.4 42.8, 47 52.2" class="ln-s"/>
+        </g>
+        <path d="M35.5 11.5 L35.5 18.5 M32 15 L39 15" class="${mono ? 'ln-s' : 'ln-a'}"/>`,
 
-      /* 2안: 클래식 드럼 로스터기 공방 명판 실루엣 */
-      r2: (c = 'var(--lk-ink)', a = 'var(--lk-accent)') => `<svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Exhaust chimney -->
-        <path d="M18 39 L18 14 L24 14 L24 31" stroke="${c}" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M15.5 14 L26.5 14" stroke="${c}" stroke-width="1.85" stroke-linecap="round"/>
-        <!-- Bean hopper cone -->
-        <path d="M28 16 L46 16 L40.5 30 L33.5 30 Z" stroke="${c}" stroke-width="1.85" stroke-linejoin="round"/>
-        <path d="M26 16 L48 16" stroke="${c}" stroke-width="1.85" stroke-linecap="round"/>
-        <path d="M32 16 Q37 11.5 42 16" stroke="${a}" stroke-width="1.5" stroke-linecap="round"/>
-        <!-- Roasting drum body -->
-        <rect x="24" y="30" width="29" height="19" rx="3" stroke="${c}" stroke-width="2.0"/>
-        <line x1="29" y1="30" x2="29" y2="49" stroke="${c}" stroke-width="1.0" opacity="0.45"/>
-        <!-- Front face sightglass & handle -->
-        <circle cx="43.5" cy="39.5" r="5" stroke="${c}" stroke-width="1.45"/>
-        <circle cx="43.5" cy="39.5" r="1.7" fill="${a}"/>
-        <path d="M33.5 37.5 L33.5 41.5" stroke="${c}" stroke-width="1.4" stroke-linecap="round"/>
-        <!-- Cooling tray & agitator -->
-        <path d="M53 45 L67 45 L65 55.5 L49 55.5 L49 49" stroke="${c}" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M58 45 L58 55.5" stroke="${c}" stroke-width="1.35"/>
-        <path d="M52.5 50.5 L63.5 50.5" stroke="${c}" stroke-width="1.2" opacity="0.65"/>
-        <!-- Pedestal & gas burner flame window -->
-        <path d="M24 49 L24 64 L50 64 L50 55.5" stroke="${c}" stroke-width="1.9" stroke-linejoin="round"/>
-        <path d="M31.5 64 L31.5 58 A5.5 5.5 0 0 1 42.5 58 L42.5 64" stroke="${c}" stroke-width="1.4"/>
-        <path d="M37 56 C39 58.6, 39.6 60.2, 39.6 61.4 A2.6 2.6 0 0 1 34.4 61.4 C34.4 60.2, 35 58.6, 37 56 Z" fill="${a}"/>
-        <!-- Ground line -->
-        <path d="M12 64.5 L69 64.5" stroke="${c}" stroke-width="1.75" stroke-linecap="round"/>
-      </svg>`,
+      /* 03: 세선 사이트글라스 & 선화 불꽃 */
+      c03: (mono) => `
+        <circle cx="36" cy="32" r="19" class="ln"/>
+        <path d="M22.5 24 A15.5 15.5 0 0 1 35 16.5" class="ln-s" opacity="0.55"/>
+        <g transform="rotate(-16 36 32)">
+          <ellipse cx="36" cy="32" rx="7.6" ry="11.2" class="ln"/>
+          <path d="M36 21.4 C38.5 27.5, 33.5 36.2, 36 42.6" class="ln-s"/>
+        </g>
+        <path d="M36 54.5 C38.8 58, 39.5 60.2, 39.5 62 A3.5 3.5 0 0 1 32.5 62 C32.5 60.2, 33.2 58, 36 54.5 Z" class="${mono ? 'ln' : 'ln-a'}"/>
+        <path d="M25.5 65.5 L46.5 65.5" class="ln-s" opacity="0.55"/>`,
 
-      /* 3안: 커피 체리 보태니컬 아치 */
-      r3: (c = 'var(--lk-ink)', a = 'var(--lk-accent)') => `<svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Roastery Arch Frame -->
-        <path d="M16 69 L16 36 A24 24 0 0 1 64 36 L64 69 Z" stroke="${c}" stroke-width="1.95" stroke-linejoin="round"/>
-        <path d="M20.2 65 L20.2 36 A19.8 19.8 0 0 1 59.8 36 L59.8 65" stroke="${c}" stroke-width="0.9" opacity="0.45"/>
-        <!-- Curved Coffee Branch -->
-        <path d="M27 64 C32 51, 38 39, 49 23" stroke="${c}" stroke-width="1.55" stroke-linecap="round"/>
-        <!-- Top Leaf -->
-        <path d="M46.5 26 C44 17, 50.5 14.5, 53.5 16.5 C54.5 22, 50.5 25.5, 46.5 26 Z" stroke="${c}" stroke-width="1.45" stroke-linejoin="round"/>
-        <path d="M47.3 25 L52 17.8" stroke="${c}" stroke-width="0.8" opacity="0.6"/>
-        <!-- Left Leaf -->
-        <path d="M35.5 40 C26 39, 23 32, 26.5 28 C32.5 28.5, 36.5 33.5, 35.5 40 Z" stroke="${c}" stroke-width="1.5" stroke-linejoin="round"/>
-        <path d="M34.8 39.2 L27.6 29.8" stroke="${c}" stroke-width="0.85" opacity="0.6"/>
-        <path d="M31.8 35.2 L27.5 35.6 M30.2 33.2 L30.8 29.6" stroke="${c}" stroke-width="0.7" opacity="0.5"/>
-        <!-- Right Lower Leaf -->
-        <path d="M38.5 52 C46.5 51, 53 47.5, 54 42 C48.5 40.5, 42.5 44, 38.5 52 Z" stroke="${c}" stroke-width="1.5" stroke-linejoin="round"/>
-        <path d="M39.5 51 L52.2 43.2" stroke="${c}" stroke-width="0.85" opacity="0.6"/>
-        <!-- Twin Terracotta Coffee Cherries -->
-        <circle cx="38.5" cy="40.5" r="4.6" fill="${a}"/>
-        <circle cx="45.8" cy="44.2" r="4.0" fill="${a}"/>
-        <path d="M37 38.6 A2.4 2.4 0 0 1 39.4 37.8" stroke="#faf7f2" stroke-width="0.95" stroke-linecap="round" opacity="0.7"/>
-        <path d="M44.6 42.5 A2 2 0 0 1 46.6 41.9" stroke="#faf7f2" stroke-width="0.9" stroke-linecap="round" opacity="0.7"/>
-      </svg>`,
+      /* 04: 세선 드럼 로스터기 (외곽 틀 없음) */
+      c04: (mono) => `
+        <path d="M16 37 L16 14 L21 14 L21 30" class="ln"/>
+        <path d="M14 14 L23 14" class="ln"/>
+        <path d="M25 16 L41 16 L36.2 29 L29.8 29 Z" class="ln"/>
+        <path d="M23.5 16 L42.5 16" class="ln"/>
+        <rect x="21" y="29" width="26.5" height="17" rx="2.5" class="ln"/>
+        <circle cx="38.5" cy="37.5" r="4.5" class="${mono ? 'ln-s' : 'ln-a'}"/>
+        <path d="M47.5 42 L61 42 L59 51.5 L45.5 51.5 L45.5 46" class="ln"/>
+        <path d="M53.5 42 L53.5 51.5" class="ln-s"/>
+        <path d="M21 46 L21 59 L45.5 59 L45.5 51.5" class="ln"/>
+        <path d="M33 52 C34.8 54.5, 35.2 55.8, 35.2 56.8 A2.2 2.2 0 0 1 30.8 56.8 C30.8 55.8, 31.2 54.5, 33 52 Z" class="${mono ? 'ln-s' : 'ln-a'}"/>
+        <path d="M11 59.5 L62 59.5" class="ln-s" opacity="0.6"/>`,
 
-      /* 4안: 푸어오버 드리퍼 · 유리 서버 & 첫 방울 */
-      r4: (c = 'var(--lk-ink)', a = 'var(--lk-accent)') => `<svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Aroma wisps -->
-        <path d="M34 15 C32 11.5, 36.2 9.5, 34 6" stroke="${c}" stroke-width="1.25" stroke-linecap="round" opacity="0.48"/>
-        <path d="M44.5 16 C42.5 12.2, 46.8 10.2, 44.5 6.8" stroke="${c}" stroke-width="1.25" stroke-linecap="round" opacity="0.48"/>
-        <!-- V60 Conical Dripper -->
-        <path d="M22 20 L56 20 L43.5 39.5 L34.5 39.5 Z" stroke="${c}" stroke-width="1.95" stroke-linejoin="round"/>
-        <path d="M52.5 22.5 C61 22.5, 61.5 33, 47.5 33.5" stroke="${c}" stroke-width="1.65" stroke-linecap="round"/>
-        <!-- Spiral dripper ribs -->
-        <path d="M29.5 20.5 Q34 29 37 38.5 M39 20.5 Q40 29 39 38.5 M48.5 20.5 Q44 29 41 38.5" stroke="${c}" stroke-width="0.9" opacity="0.45"/>
-        <!-- Dripper collar flange -->
-        <path d="M28.5 39.5 L49.5 39.5" stroke="${c}" stroke-width="2.1" stroke-linecap="round"/>
-        <!-- Glass range server carafe -->
-        <path d="M31.5 41.5 L46.5 41.5 L54.5 64 C55.6 67.2, 53 70.5, 48.2 70.5 L29.8 70.5 C25 70.5, 22.4 67.2, 23.5 64 Z" stroke="${c}" stroke-width="1.95" stroke-linejoin="round"/>
-        <path d="M49 46.5 C59.5 46.5, 60.5 60.5, 52.8 62.5" stroke="${c}" stroke-width="1.65" stroke-linecap="round"/>
-        <!-- Coffee pool fill inside server -->
-        <path d="M26 58 Q39 55 52 58 L53 64 C53.7 66.2, 51.8 68.4, 48.2 68.4 L29.8 68.4 C26.2 68.4, 24.3 66.2, 25 64 Z" fill="${c}" opacity="0.14"/>
-        <!-- Terracotta first drop (Blink moment) -->
-        <path d="M39 44 C41.4 47.6, 42.6 49.4, 42.6 51.2 A3.6 3.6 0 0 1 35.4 51.2 C35.4 49.4, 36.6 47.6, 39 44 Z" fill="${a}"/>
-      </svg>`
-    };
+      /* 05: 로스터 트라이어(샘플 스쿱) & 원두 */
+      c05: (mono) => `
+        <g transform="rotate(-34 36 36)">
+          <rect x="10" y="32.5" width="16" height="7" rx="3.2" class="ln"/>
+          <path d="M26 36 L44 36" class="ln"/>
+          <path d="M44 31.5 L62 31.5 C64 31.5, 65 33.5, 63 35.8 C60 39.2, 54 40.5, 44 40.5 Z" class="ln"/>
+        </g>
+        <g transform="rotate(-14 48 25)">
+          <ellipse cx="48" cy="24.5" rx="6.2" ry="9" class="${mono ? 'ln' : 'ln-a'}"/>
+          <path d="M48 16 C49.8 21, 46.2 28, 48 33" class="${mono ? 'ln-s' : 'ln-as'}"/>
+        </g>
+        <path d="M34 15 Q32.5 11.5 34.5 9 M40 13 Q38.8 10 40.5 7.5" class="ln-s" opacity="0.5"/>`,
 
-    /* Horizontal Header Lockups (for 217x90 SmartStore Header) */
-    const HORIZ = {
-      old: (h = 34) => `<svg viewBox="0 0 218 72" style="height:${h}px;width:auto;display:block" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(2,-2) scale(0.92)">${SYMBOLS.old('var(--lk-ink)').replace(/<\/?svg[^>]*>/g,'')}</g>
-        <text x="74" y="36" fill="var(--lk-ink)" font-family="'Plus Jakarta Sans', Pretendard, sans-serif" font-size="28" font-weight="500" letter-spacing="0.06em">BLINK</text>
-        <text x="75" y="54" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', Pretendard, sans-serif" font-size="14" font-weight="400" letter-spacing="0.16em">ROASTERS</text>
-      </svg>`,
+      /* 06: 커피 체리 잔가지 (자유 보태니컬 세선) */
+      c06: (mono) => `
+        <path d="M20 59 C27 46, 36 33, 49 17" class="ln"/>
+        <path d="M45 22 C43 13.5, 49.5 11, 52.5 13 C53.5 18.5, 49.2 21.5, 45 22 Z" class="ln"/>
+        <path d="M45.8 21.2 L51 14.5" class="ln-s" opacity="0.55"/>
+        <path d="M33 35 C22 34, 18.5 26.5, 22.5 22 C29 22.5, 34 28, 33 35 Z" class="ln"/>
+        <path d="M32.2 34.2 L24 24.2" class="ln-s" opacity="0.55"/>
+        <path d="M37 47.5 C46 46.5, 53.5 42.5, 54.5 36.5 C48.2 35, 41.5 39, 37 47.5 Z" class="ln"/>
+        <path d="M38 46.5 L52.5 38" class="ln-s" opacity="0.55"/>
+        <circle cx="37" cy="36.5" r="4.2" class="${mono ? 'ln' : 'ln-a'}"/>
+        <circle cx="44.8" cy="40.2" r="3.6" class="${mono ? 'ln' : 'ln-a'}"/>`,
 
-      r1: (h = 60) => `<svg viewBox="0 0 250 84" style="height:${h}px;width:auto;display:block" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(4,4) scale(0.95)">${SYMBOLS.r1('var(--lk-ink)','var(--lk-accent)').replace(/<\/?svg[^>]*>/g,'')}</g>
-        <line x1="88" y1="22" x2="88" y2="62" stroke="var(--lk-ink)" stroke-width="0.7" opacity="0.2"/>
-        <text x="102" y="45" fill="var(--lk-ink)" font-family="'Fraunces', Georgia, serif" font-size="32" font-weight="600" letter-spacing="0.07em">BLINK</text>
-        <line x1="103" y1="53" x2="115" y2="53" stroke="var(--lk-accent)" stroke-width="1.1"/>
-        <text x="120" y="56.5" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', Pretendard, sans-serif" font-size="8.2" font-weight="600" letter-spacing="0.26em">COFFEE ROASTERS</text>
-      </svg>`,
+      /* 07: 세선 V60 드리퍼 & 첫 방울 */
+      c07: (mono) => `
+        <path d="M32.5 14.5 C30.8 11, 34.5 9, 32.5 5.5" class="ln-s" opacity="0.48"/>
+        <path d="M41.5 15 C39.8 11.5, 43.5 9.5, 41.5 6" class="ln-s" opacity="0.48"/>
+        <path d="M18 20 L54 20 L40.5 41.5 L31.5 41.5 Z" class="ln"/>
+        <path d="M51 22.5 C60 22.5, 60.5 33.5, 45.5 34" class="ln"/>
+        <path d="M27.5 20.5 Q32 30 34.5 40.5 M44.5 20.5 Q40 30 37.5 40.5" class="ln-s" opacity="0.5"/>
+        <path d="M25.5 41.5 L46.5 41.5" class="ln"/>
+        <path d="M36 47 C38.8 51.5, 40 53.5, 40 55.6 A4 4 0 0 1 32 55.6 C32 53.5, 33.2 51.5, 36 47 Z" class="${mono ? 'ln' : 'ln-a'}"/>
+        <path d="M25 63.5 Q36 60.8 47 63.5" class="ln-s" opacity="0.45"/>`,
 
-      r2: (h = 60) => `<svg viewBox="0 0 256 84" style="height:${h}px;width:auto;display:block" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(4,4) scale(0.96)">${SYMBOLS.r2('var(--lk-ink)','var(--lk-accent)').replace(/<\/?svg[^>]*>/g,'')}</g>
-        <path d="M98 16 L244 16 L248 20 L248 64 L244 68 L98 68 L94 64 L94 20 Z" stroke="var(--lk-ink)" stroke-width="1.35" opacity="0.28"/>
-        <text x="171" y="43" text-anchor="middle" fill="var(--lk-ink)" font-family="'Cinzel', Georgia, serif" font-size="29" font-weight="700" letter-spacing="0.16em">BLINK</text>
-        <line x1="112" y1="49.5" x2="230" y2="49.5" stroke="var(--lk-accent)" stroke-width="1" opacity="0.75"/>
-        <text x="171" y="60.5" text-anchor="middle" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', Pretendard, sans-serif" font-size="7.6" font-weight="600" letter-spacing="0.24em">ROASTERY &amp; COFFEE</text>
-      </svg>`,
+      /* 08: 구스넥 드립 포트 & 물줄기 */
+      c08: (mono) => `
+        <path d="M24 27 L42 27 L46 53 L20 53 Z" class="ln"/>
+        <path d="M26 27 Q33 21.5 40 27" class="ln"/>
+        <circle cx="33" cy="21" r="2.2" class="ln"/>
+        <path d="M22.5 31 L13 31 L11 47 L20.5 47" class="ln"/>
+        <path d="M44.5 46 C50 45, 51 34, 55.5 29 C57 27.3, 59 27.3, 60.5 28" class="ln"/>
+        <path d="M59.5 32.5 C60.5 41, 59 48, 59.5 55.5" class="${mono ? 'ln-s' : 'ln-a'}"/>
+        <ellipse cx="59.5" cy="58" rx="6.5" ry="2.0" class="${mono ? 'ln-s' : 'ln-as'}" opacity="0.72"/>`,
 
-      r3: (h = 60) => `<svg viewBox="0 0 252 84" style="height:${h}px;width:auto;display:block" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(4,4) scale(0.94)">${SYMBOLS.r3('var(--lk-ink)','var(--lk-accent)').replace(/<\/?svg[^>]*>/g,'')}</g>
-        <text x="93" y="44" fill="var(--lk-ink)" font-family="'Cormorant Garamond', Georgia, serif" font-size="37" font-weight="700" letter-spacing="0.14em">BLINK</text>
-        <line x1="94" y1="50.5" x2="234" y2="50.5" stroke="var(--lk-ink)" stroke-width="0.65" opacity="0.22"/>
-        <text x="94" y="62.5" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', Pretendard, sans-serif" font-size="7.6" font-weight="600" letter-spacing="0.22em">SPECIALTY COFFEE ROASTERS</text>
-      </svg>`,
+      /* 09: 커핑 컵 & 아로마 글린트 */
+      c09: (mono) => `
+        <path d="M26 27 C24 22.5, 28.2 19.5, 26 15" class="ln-s" opacity="0.55"/>
+        <path d="M46 27 C44 22.5, 48.2 19.5, 46 15" class="ln-s" opacity="0.55"/>
+        <path d="M36 14 Q36 18.8 40.8 18.8 Q36 18.8 36 23.6 Q36 18.8 31.2 18.8 Q36 18.8 36 14 Z" class="${mono ? 'ln-s' : 'ln-a'}"/>
+        <path d="M18 32 L50 32 L48 45 C47 51.5, 42 56, 34 56 C26 56, 21 51.5, 20 45 Z" class="ln"/>
+        <path d="M49.5 35.5 C57.5 35.5, 57.5 46, 48 46.5" class="ln"/>
+        <path d="M14 59.5 L54 59.5" class="ln-s" opacity="0.65"/>`,
 
-      r4: (h = 60) => `<svg viewBox="0 0 248 84" style="height:${h}px;width:auto;display:block" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(6,4) scale(0.94)">${SYMBOLS.r4('var(--lk-ink)','var(--lk-accent)').replace(/<\/?svg[^>]*>/g,'')}</g>
-        <text x="94" y="43" fill="var(--lk-ink)" font-family="'Plus Jakarta Sans', Pretendard, sans-serif" font-size="29" font-weight="600" letter-spacing="0.20em">BLINK</text>
-        <text x="96" y="59" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', Pretendard, sans-serif" font-size="8.6" font-weight="500" letter-spacing="0.30em">COFFEE ROASTERS</text>
-        <line x1="96" y1="66" x2="128" y2="66" stroke="var(--lk-accent)" stroke-width="1.35" stroke-linecap="round"/>
-      </svg>`
-    };
-
-    /* Centered Stacked Crest Lockups (for vertical Coffee Bags & Stamps) */
-    const STACKED = {
-      old: (h = 56) => `<svg viewBox="0 0 150 112" style="height:${h}px;width:auto;display:block" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(47,2) scale(0.70)">${SYMBOLS.old('var(--lk-ink)').replace(/<\/?svg[^>]*>/g,'')}</g>
-        <text x="75" y="79" text-anchor="middle" fill="var(--lk-ink)" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="500" letter-spacing="0.08em">BLINK</text>
-        <text x="75" y="96" text-anchor="middle" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" letter-spacing="0.2em">ROASTERS</text>
-      </svg>`,
-
-      r1: (h = 90) => `<svg viewBox="0 0 172 120" style="height:${h}px;width:auto;display:block" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(52,3) scale(0.84)">${SYMBOLS.r1('var(--lk-ink)','var(--lk-accent)').replace(/<\/?svg[^>]*>/g,'')}</g>
-        <text x="86" y="93" text-anchor="middle" fill="var(--lk-ink)" font-family="'Fraunces', Georgia, serif" font-size="23" font-weight="600" letter-spacing="0.11em">BLINK</text>
-        <line x1="16" y1="104.5" x2="29" y2="104.5" stroke="var(--lk-accent)" stroke-width="1"/>
-        <text x="86" y="107.2" text-anchor="middle" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.8" font-weight="600" letter-spacing="0.21em">COFFEE ROASTERS</text>
-        <line x1="143" y1="104.5" x2="156" y2="104.5" stroke="var(--lk-accent)" stroke-width="1"/>
-      </svg>`,
-
-      r2: (h = 90) => `<svg viewBox="0 0 164 120" style="height:${h}px;width:auto;display:block" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M18 6 L146 6 L152 12 L152 108 L146 114 L18 114 L12 108 L12 12 Z" stroke="var(--lk-ink)" stroke-width="1.3" opacity="0.34"/>
-        <g transform="translate(51,14) scale(0.77)">${SYMBOLS.r2('var(--lk-ink)','var(--lk-accent)').replace(/<\/?svg[^>]*>/g,'')}</g>
-        <text x="82" y="93" text-anchor="middle" fill="var(--lk-ink)" font-family="'Cinzel', Georgia, serif" font-size="21" font-weight="700" letter-spacing="0.18em">BLINK</text>
-        <text x="82" y="105.5" text-anchor="middle" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.4" font-weight="600" letter-spacing="0.24em">ROASTERY &amp; COFFEE</text>
-      </svg>`,
-
-      r3: (h = 90) => `<svg viewBox="0 0 164 120" style="height:${h}px;width:auto;display:block" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(48,3) scale(0.85)">${SYMBOLS.r3('var(--lk-ink)','var(--lk-accent)').replace(/<\/?svg[^>]*>/g,'')}</g>
-        <text x="82" y="93" text-anchor="middle" fill="var(--lk-ink)" font-family="'Cormorant Garamond', Georgia, serif" font-size="26" font-weight="700" letter-spacing="0.18em">BLINK</text>
-        <text x="82" y="107" text-anchor="middle" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.3" font-weight="600" letter-spacing="0.20em">SPECIALTY COFFEE ROASTERS</text>
-      </svg>`,
-
-      r4: (h = 90) => `<svg viewBox="0 0 160 120" style="height:${h}px;width:auto;display:block" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(48.5,7) scale(0.79)">${SYMBOLS.r4('var(--lk-ink)','var(--lk-accent)').replace(/<\/?svg[^>]*>/g,'')}</g>
-        <text x="80" y="93" text-anchor="middle" fill="var(--lk-ink)" font-family="'Plus Jakarta Sans', sans-serif" font-size="21" font-weight="600" letter-spacing="0.22em">BLINK</text>
-        <line x1="58" y1="99" x2="102" y2="99" stroke="var(--lk-accent)" stroke-width="1.1"/>
-        <text x="80" y="110" text-anchor="middle" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.9" font-weight="600" letter-spacing="0.26em">COFFEE ROASTERS</text>
-      </svg>`
+      /* 10: 산지 능선 & 라이징 빈 (스티커 산맥 일체형) */
+      c10: (mono) => `
+        <path d="M23.5 39 A12.5 12.5 0 0 1 48.5 39" class="ln"/>
+        <path d="M36 27 C38 31, 34.5 35.5, 36 39.5" class="ln-s"/>
+        <path d="M36 16.5 L36 21.5 M24 21.5 L27 24.5 M48 21.5 L45 24.5" class="${mono ? 'ln-s' : 'ln-a'}"/>
+        <path d="M10 51 L22 39 L32 46 L44 35.5 L62 51" class="ln"/>
+        <path d="M12 56.5 L28 45 L41 52 L53 43.5 L61 50.5" class="ln-s" opacity="0.58"/>`
     };
 
     const CONCEPTS = [
-      {
-        id: 'r1', code: '1안', name: '사이트글라스 & 불꽃 크레스트', short: '1안 · 점검창 & 불꽃', badge: '추천 1순위', sub: false,
-        desc: '로스터기 정면 점검창(Sightglass) 너머로 배출 타이밍의 찰나(Blink)를 보는 로스터의 시선을 담았습니다. 판화 음영 원두와 하단 3갈래 테라코타 불꽃이 정통 로스터리 신뢰감을 만듭니다.',
-        points: ['로스팅 불꽃·원두 직관적', '1차 크랙 찰나(Blink)', '스토어·봉투 전천후']
-      },
-      {
-        id: 'r2', code: '2안', name: '드럼 로스터기 공방 명판', short: '2안 · 드럼 로스터기', badge: '제조 공방형', sub: true,
-        desc: '호퍼·배기 연통·회전 드럼·쿨링 트레이·하단 버너 불꽃까지 클래식 로스터기 실루엣을 공방 명판(Cinzel)과 묶었습니다. 0.1초 만에 직접 볶는 커피 제조 로스터리로 읽힙니다.',
-        points: ['로스터기 정면 직관', 'B2B 납품 신뢰감', '단색 스탬프 강점']
-      },
-      {
-        id: 'r3', code: '3안', name: '커피 체리 보태니컬 아치', short: '3안 · 커피 체리 아치', badge: '산지 · 크래프트', sub: true,
-        desc: '아치형 간판 테두리 안에 잎맥이 살아 있는 커피나무 잎과 테라코타 커피 체리 두 알을 펜 선화로 담았습니다. 기존 봉투 스티커의 산맥 라인 드로잉과 가장 한 세트처럼 어우러집니다.',
-        points: ['스티커 선화 100% 통일', '따뜻한 스페셜티 감성', '아치 간판 상징성']
-      },
-      {
-        id: 'r4', code: '4안', name: '드리퍼 · 서버 & 첫 방울', short: '4안 · 드리퍼 & 첫 방울', badge: '브루잉 스페셜티', sub: true,
-        desc: '아로마 스팀·V60 드리퍼·유리 서버 한가운데로 반짝(Blink) 떨어지는 테라코타 첫 방울을 그렸습니다. 브루잉 싱글 200g과 데일리 블렌드 스토어 정체성을 가장 깔끔하게 보여줍니다.',
-        points: ['핸드드립 정체성 직결', '모던 산세리프 조합', '축소 시인성 우수']
-      }
+      { id: 'c01', code: '01안', name: '원두 한 알 & 크랙 반짝임', short: '01 · 원두&반짝임', font: 'gothic', badge: '추천 1순위', sub: false,
+        desc: '기존 로고의 가벼운 원두 선화를 한 알로 정돈하고, 1차 크랙 위치에 가느다란 테라코타 세선 별빛(Blink)을 얹었습니다.' },
+      { id: 'c02', code: '02안', name: '트윈 빈 세선 컨투어', short: '02 · 트윈 빈', font: 'gothic', badge: '기존 직계 개선', sub: true,
+        desc: '기존 두 알 원두 구도를 균형 잡힌 세선으로 정리하고, 두 원두 사이 상단에 작은 십자 반짝임(+)만 담백하게 더했습니다.' },
+      { id: 'c03', code: '03안', name: '세선 사이트글라스 & 불꽃', short: '03 · 점검창&불꽃', font: 'serif', badge: '로스터리 상징', sub: true,
+        desc: '굵은 테두리를 빼고 얇은 원형 점검창과 유리 반사 호, 채움 없는 테라코타 선화 불꽃으로 가볍게 다듬은 크레스트입니다.' },
+      { id: 'c04', code: '04안', name: '세선 드럼 로스터기', short: '04 · 드럼 로스터기', font: 'gothic', badge: '미니멀 공방', sub: true,
+        desc: '명판 틀 없이 허공에 그린 클래식 드럼 로스터기 세선 실루엣. 호퍼·드럼·쿨링 트레이·불꽃이 깔끔하게 한눈에 읽힙니다.' },
+      { id: 'c05', code: '05안', name: '로스터 트라이어 & 원두', short: '05 · 트라이어', font: 'serif', badge: '장인 도구', sub: true,
+        desc: '드럼 속 배전도의 찰나(Blink)를 확인하는 샘플 스쿱(트라이어)과 테라코타 세선 원두 한 알을 그린 차별화된 로스터리 마크입니다.' },
+      { id: 'c06', code: '06안', name: '커피 체리 잔가지', short: '06 · 커피 체리', font: 'serif', badge: '보태니컬 세선', sub: true,
+        desc: '아치 틀을 덜어내고 가벼운 커피나무 가지와 잎맥, 빈 원으로 그린 체리 두 알만 남겨 스티커와 조화가 뛰어납니다.' },
+      { id: 'c07', code: '07안', name: '세선 V60 드리퍼 & 방울', short: '07 · 드리퍼&방울', font: 'gothic', badge: '브루잉 세선', sub: true,
+        desc: '나선 리브 두 줄의 V60 드리퍼와 아로마, 끝에서 떨어지는 테라코타 선화 물방울 하나로 홈바리스타 무드를 담았습니다.' },
+      { id: 'c08', code: '08안', name: '구스넥 포트 & 물줄기', short: '08 · 구스넥 포트', font: 'gothic', badge: '핸드드립', sub: true,
+        desc: '얇은 백조목 드립 포트에서 떨어지는 테라코타 물줄기와 수면 파장을 그려 핸드드립·로스터리 감성을 부드럽게 전달합니다.' },
+      { id: 'c09', code: '09안', name: '커핑 컵 & 아로마 글린트', short: '09 · 커핑 컵', font: 'serif', badge: '따뜻한 한 잔', sub: true,
+        desc: '받침 달린 로스터리 컵과 두 줄기 아로마 사이에 작은 테라코타 세선 반짝임을 띄워 편안한 일상 커피를 표현합니다.' },
+      { id: 'c10', code: '10안', name: '산지 능선 & 라이징 빈', short: '10 · 능선&원두', font: 'serif', badge: '스티커 일체형', sub: true,
+        desc: '봉투 스티커의 산맥 능선과 같은 선화로 산 너머 떠오르는 원두와 짧은 햇살 세선을 그려 패키지 통일감이 최고입니다.' }
     ];
 
-    const PILL_OPTIONS = [
-      ...CONCEPTS.map(c => ({ id: c.id, label: c.short + (c.id === 'r1' ? ' (추천)' : '') })),
-      { id: 'old', label: '기존 로고 비교' }
-    ];
+    let activeId = 'c01';
+    let fontMode = 'auto'; // 'auto' | 'gothic' | 'serif'
 
-    let activeId = 'r1';
-
-    function renderBefore() {
-      document.getElementById('before-logo-slot').innerHTML = HORIZ.old(32);
+    function fontFor(id) {
+      if (fontMode === 'gothic') return 'gothic';
+      if (fontMode === 'serif') return 'serif';
+      const f = CONCEPTS.find(c => c.id === id);
+      return f ? f.font : 'gothic';
     }
 
-    function renderConcepts() {
+    function wordmarkHoriz(id, x, yMain, ySub, isMono) {
+      const fm = fontFor(id);
+      if (fm === 'serif') {
+        return `<text x="${x}" y="${yMain}" fill="var(--lk-ink)" font-family="'Cormorant Garamond', Georgia, serif" font-size="33" font-weight="400" letter-spacing="0.16em">BLINK</text>
+                <text x="${x + 1}" y="${ySub}" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.0" font-weight="400" letter-spacing="0.39em">ROASTERS</text>`;
+      }
+      return `<text x="${x}" y="${yMain}" fill="var(--lk-ink)" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-size="29.5" font-weight="300" letter-spacing="0.17em">BLINK</text>
+              <text x="${x + 1}" y="${ySub}" fill="var(--lk-sub)" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-size="9.0" font-weight="400" letter-spacing="0.36em">ROASTERS</text>`;
+    }
+
+    function wordmarkStacked(id, cx, yMain, ySub) {
+      const fm = fontFor(id);
+      if (fm === 'serif') {
+        return `<text x="${cx}" y="${yMain}" text-anchor="middle" fill="var(--lk-ink)" font-family="'Cormorant Garamond', Georgia, serif" font-size="25" font-weight="400" letter-spacing="0.18em">BLINK</text>
+                <text x="${cx}" y="${ySub}" text-anchor="middle" fill="var(--lk-sub)" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.6" font-weight="400" letter-spacing="0.36em">ROASTERS</text>`;
+      }
+      return `<text x="${cx}" y="${yMain}" text-anchor="middle" fill="var(--lk-ink)" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-size="21.5" font-weight="300" letter-spacing="0.20em">BLINK</text>
+              <text x="${cx}" y="${ySub}" text-anchor="middle" fill="var(--lk-sub)" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-size="7.2" font-weight="400" letter-spacing="0.34em">ROASTERS</text>`;
+    }
+
+    function svgSym(id, h, strokeColor, accentColor) {
+      const body = MARKS[id](id === 'old');
+      if (strokeColor) {
+        return `<svg viewBox="0 0 72 72" style="height:${h}px;width:${h}px;display:block;--lk-ink:${strokeColor};--lk-accent:${accentColor || strokeColor}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+      }
+      return `<svg viewBox="0 0 72 72" style="height:${h}px;width:${h}px;display:block" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+    }
+
+    function svgHoriz(id, h, mono) {
+      if (id === 'old') {
+        return `<svg viewBox="0 0 212 72" style="height:${h}px;width:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(2,0)">${MARKS.old('ln')}</g>
+          <text x="74" y="36" fill="var(--lk-ink)" font-family="'Outfit', sans-serif" font-size="28" font-weight="300" letter-spacing="0.08em">BLINK</text>
+          <text x="75" y="53" fill="var(--lk-sub)" font-family="'Outfit', sans-serif" font-size="13.5" font-weight="300" letter-spacing="0.16em">ROASTERS</text>
+        </svg>`;
+      }
+      return `<svg viewBox="0 0 226 76" style="height:${h}px;width:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(2,2)">${MARKS[id](mono)}</g>
+        ${wordmarkHoriz(id, 84, 38, 54, mono)}
+      </svg>`;
+    }
+
+    function svgStacked(id, h, mono) {
+      if (id === 'old') {
+        return `<svg viewBox="0 0 140 108" style="height:${h}px;width:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(38,2) scale(0.88)">${MARKS.old('ln')}</g>
+          <text x="70" y="79" text-anchor="middle" fill="var(--lk-ink)" font-family="'Outfit', sans-serif" font-size="21" font-weight="300" letter-spacing="0.12em">BLINK</text>
+          <text x="70" y="93" text-anchor="middle" fill="var(--lk-sub)" font-family="'Outfit', sans-serif" font-size="9.5" font-weight="300" letter-spacing="0.22em">ROASTERS</text>
+        </svg>`;
+      }
+      return `<svg viewBox="0 0 146 112" style="height:${h}px;width:auto;display:block" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(41,2) scale(0.88)">${MARKS[id](mono)}</g>
+        ${wordmarkStacked(id, 73, 86, 100)}
+      </svg>`;
+    }
+
+    function renderAll() {
+      // Top reference
+      document.getElementById('before-logo-slot').innerHTML = svgHoriz('old', 32, true);
+
+      // 2x5 Concept Grid
       const grid = document.getElementById('concept-grid');
       grid.innerHTML = CONCEPTS.map(c => `
         <button type="button" class="c-card ${c.id === activeId ? 'active' : ''}" data-pick="${c.id}">
@@ -1097,48 +1067,68 @@
           </div>
           <div class="c-stage-dual">
             <div class="stage-pane">
-              <span class="stage-lbl">스토어 헤더 · 가로형</span>
-              ${HORIZ[c.id](66)}
+              <span class="stage-lbl">가로형 · 스토어 헤더</span>
+              ${svgHoriz(c.id, 62, false)}
             </div>
             <div class="stage-pane">
-              <span class="stage-lbl">원두 봉투 · 문장형</span>
-              ${STACKED[c.id](92)}
+              <span class="stage-lbl">상하형 · 봉투</span>
+              ${svgStacked(c.id, 80, false)}
             </div>
           </div>
           <p class="c-desc">${c.desc}</p>
-          <div class="c-points">${c.points.map(p => `<span class="c-pt">${p}</span>`).join('')}</div>
         </button>
       `).join('');
-      grid.querySelectorAll('[data-pick]').forEach(btn => btn.addEventListener('click', () => selectConcept(btn.dataset.pick)));
-    }
+      grid.querySelectorAll('[data-pick]').forEach(btn => btn.addEventListener('click', () => {
+        activeId = btn.dataset.pick;
+        renderAll();
+      }));
 
-    function renderPills() {
-      const wrap = document.getElementById('concept-pills');
-      wrap.innerHTML = PILL_OPTIONS.map(p => `<button type="button" class="sw-pill ${p.id === activeId ? 'on' : ''}" data-pick="${p.id}">${p.label}</button>`).join('');
-      wrap.querySelectorAll('[data-pick]').forEach(btn => btn.addEventListener('click', () => selectConcept(btn.dataset.pick)));
-    }
+      // Pills
+      const pillsWrap = document.getElementById('concept-pills');
+      const opts = [
+        ...CONCEPTS.map(c => ({ id: c.id, label: c.short })),
+        { id: 'old', label: '기존 로고 비교' }
+      ];
+      pillsWrap.innerHTML = opts.map(o => `<button type="button" class="sw-pill ${o.id === activeId ? 'on' : ''}" data-pick="${o.id}">${o.label}</button>`).join('');
+      pillsWrap.querySelectorAll('[data-pick]').forEach(btn => btn.addEventListener('click', () => {
+        activeId = btn.dataset.pick;
+        renderAll();
+      }));
 
-    function renderTouchpoints() {
+      // Touchpoints
       const found = CONCEPTS.find(c => c.id === activeId);
-      document.getElementById('active-caption').textContent = found ? `${found.code} · ${found.name}` : '기존 로고 (비교용)';
-      document.getElementById('mock-ss-logo').innerHTML = HORIZ[activeId](activeId === 'old' ? 40 : 58);
-      document.getElementById('bag-logo-1').innerHTML = STACKED[activeId](activeId === 'old' ? 50 : 66);
-      document.getElementById('bag-logo-2').innerHTML = STACKED[activeId](activeId === 'old' ? 50 : 66);
-      document.getElementById('seal-slot-a').innerHTML = SYMBOLS[activeId]('#fdfaf5', '#fdfaf5');
-      document.getElementById('seal-slot-b').innerHTML = SYMBOLS[activeId]('#fdfaf5', '#fdfaf5');
-      document.getElementById('av-64').innerHTML = SYMBOLS[activeId]();
-      document.getElementById('av-42').innerHTML = SYMBOLS[activeId]();
-      document.getElementById('av-28').innerHTML = SYMBOLS[activeId]();
-      document.getElementById('stamp-logo-slot').innerHTML = STACKED[activeId](activeId === 'old' ? 84 : 108);
+      document.getElementById('active-caption').textContent = found ? `${found.code} · ${found.name}` : '기존 로고 (굵기 기준 비교용)';
+      document.getElementById('mock-ss-logo').innerHTML = svgHoriz(activeId, activeId === 'old' ? 40 : 54, false);
+      document.getElementById('bag-logo-1').innerHTML = svgStacked(activeId, activeId === 'old' ? 48 : 64, false);
+      document.getElementById('bag-logo-2').innerHTML = svgStacked(activeId, activeId === 'old' ? 48 : 64, false);
+      document.getElementById('seal-slot-a').innerHTML = svgSym(activeId, 13, '#fdfaf5', '#fdfaf5');
+      document.getElementById('seal-slot-b').innerHTML = svgSym(activeId, 13, '#fdfaf5', '#fdfaf5');
+      document.getElementById('av-68').innerHTML = svgSym(activeId, 48);
+      document.getElementById('av-44').innerHTML = svgSym(activeId, 31);
+      document.getElementById('av-30').innerHTML = svgSym(activeId, 21);
+      document.getElementById('stamp-logo-slot').innerHTML = svgStacked(activeId, activeId === 'old' ? 84 : 104, true);
     }
 
-    function selectConcept(id) {
-      activeId = id;
-      renderConcepts();
-      renderPills();
-      renderTouchpoints();
-    }
+    // Stroke-weight toggle
+    document.querySelectorAll('#sw-pills button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#sw-pills button').forEach(b => b.classList.toggle('on', b === btn));
+        const board = document.getElementById('glass-board');
+        board.style.setProperty('--sw', btn.dataset.sw);
+        board.style.setProperty('--sw-sub', btn.dataset.sws);
+      });
+    });
 
+    // Font-mode toggle
+    document.querySelectorAll('#font-pills button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#font-pills button').forEach(b => b.classList.toggle('on', b === btn));
+        fontMode = btn.dataset.fm;
+        renderAll();
+      });
+    });
+
+    // Surface-tone toggle
     document.querySelectorAll('#tone-pills button').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('#tone-pills button').forEach(b => b.classList.toggle('on', b === btn));
@@ -1149,8 +1139,7 @@
       });
     });
 
-    renderBefore();
-    selectConcept('r1');
+    renderAll();
   </script>
   <script>
     if (location.protocol.startsWith('http')) {
