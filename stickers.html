@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="블링크로스터스 · 100×150 vs 150×100 원두 봉투 스티커 부착 예시" />
+  <meta property="og:description" content="실제 원두 봉투 치수(mm) 비례로 비교한 스티커 부착 방식 예시 5가지와 1:1 도안" />
+  <meta property="og:url" content="https://coke2019411-cpu.github.io/blink-smartstore-preview/stickers.html" />
+  <title>블링크로스터스 · 100×150 vs 150×100 스티커 부착 예시</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: var(--background, #eae5dd);
+      color: var(--foreground, #2f2a26);
+      padding: 20px 18px 28px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+    }
+
+    .shell {
+      max-width: 1024px;
+      margin: 0 auto;
+    }
+
+    /* Outer header (uses Orca tokens with light fallbacks) */
+    .page-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding: 0 2px;
+    }
+    .page-head h1 {
+      font-size: 19px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: var(--foreground, #2f2a26);
+      line-height: 1.25;
+    }
+    .page-head p {
+      font-size: 12px;
+      color: var(--muted-foreground, #6e665f);
+      margin-top: 3px;
+    }
+    .head-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      background: var(--card, rgba(250, 248, 244, 0.82));
+      color: var(--foreground, #3a342f);
+      border: 1px solid var(--border, rgba(53, 47, 43, 0.11));
+      white-space: nowrap;
+    }
+    .pill svg {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+    }
+
+    /* Scoped light-mode frosted glass board (Ray design taste) */
+    .glass-board {
+      --bg-a: #f3f0ea;
+      --bg-b: #e6e0d6;
+      --glass: rgba(251, 249, 245, 0.78);
+      --glass-soft: rgba(247, 243, 237, 0.62);
+      --ink: #322c27;
+      --ink-mid: #5d554e;
+      --ink-soft: #877e75;
+      --line: rgba(53, 47, 43, 0.09);
+      --line-strong: rgba(53, 47, 43, 0.16);
+      --clay: #b0785f;
+      --clay-soft: rgba(176, 120, 95, 0.12);
+      --stone: #8f7864;
+      --slate: #64798a;
+      --slate-soft: rgba(100, 121, 138, 0.12);
+
+      color-scheme: light;
+      background:
+        radial-gradient(ellipse 80% 45% at 12% 0%, rgba(255, 253, 249, 0.72), transparent 65%),
+        radial-gradient(ellipse 65% 40% at 92% 10%, rgba(214, 224, 232, 0.28), transparent 60%),
+        linear-gradient(165deg, var(--bg-a) 0%, var(--bg-b) 100%);
+      color: var(--ink);
+      border-radius: var(--radius, 20px);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      box-shadow:
+        0 14px 36px rgba(53, 47, 43, 0.07),
+        0 1px 0 rgba(255, 255, 255, 0.85) inset;
+      padding: 26px 28px 28px;
+    }
+
+    .serif {
+      font-family: Georgia, "Times New Roman", "Apple Myungjo", serif;
+    }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .sec-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+    .sec-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 10.5px;
+      color: var(--ink-soft);
+      letter-spacing: 0.04em;
+    }
+    .sec-sub {
+      font-size: 11px;
+      color: var(--ink-soft);
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--line);
+      margin: 26px 0;
+    }
+
+    /* Section 01: Bags grid */
+    .bags-row-1 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    .bags-row-2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.78fr);
+      gap: 18px;
+    }
+
+    .example-panel {
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      box-shadow: 0 6px 20px rgba(53, 47, 43, 0.045);
+      padding: 16px 16px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .ex-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .ex-kicker {
+      font-size: 10.5px;
+      color: var(--ink-soft);
+      letter-spacing: 0.02em;
+    }
+    .ex-name {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+      margin-top: 1px;
+      line-height: 1.3;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 500;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .badge svg {
+      width: 11px;
+      height: 11px;
+    }
+    .badge-clay {
+      background: var(--clay-soft);
+      color: #8f573f;
+    }
+    .badge-slate {
+      background: var(--slate-soft);
+      color: #465d70;
+    }
+    .badge-neutral {
+      background: rgba(53, 47, 43, 0.06);
+      color: var(--ink-mid);
+    }
+
+    .stage {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      background: linear-gradient(180deg, rgba(235, 229, 220, 0.35) 0%, rgba(226, 219, 209, 0.52) 86%, rgba(210, 202, 191, 0.62) 100%);
+      border-radius: 12px;
+      padding: 10px 8px 6px;
+      border: 1px solid rgba(53, 47, 43, 0.045);
+    }
+    .stage svg {
+      width: auto;
+      max-width: 100%;
+      height: 316px;
+      display: block;
+    }
+
+    .ex-meta {
+      margin-top: 10px;
+      padding-top: 9px;
+      border-top: 1px solid var(--line);
+      font-size: 11px;
+      color: var(--ink-mid);
+      line-height: 1.5;
+    }
+    .ex-meta-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      margin-top: 3px;
+    }
+    .ex-meta-row:first-child { margin-top: 0; }
+    .ex-meta-row svg {
+      width: 12px;
+      height: 12px;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+    .ex-meta strong {
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .meta-good { color: #465d70; }
+    .meta-note { color: #8f573f; }
+
+    /* Section 02: 1:1 artwork comparison */
+    .artwork-panel {
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      box-shadow: 0 6px 20px rgba(53, 47, 43, 0.045);
+      padding: 20px 22px;
+    }
+    .art-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+      gap: 28px;
+      align-items: center;
+    }
+    .art-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .art-svg-vert {
+      width: 100%;
+      max-width: 298px;
+      height: auto;
+      display: block;
+    }
+    .art-svg-horiz {
+      width: 100%;
+      max-width: 418px;
+      height: auto;
+      display: block;
+    }
+    .art-cap {
+      text-align: center;
+      font-size: 11px;
+      color: var(--ink-mid);
+      line-height: 1.48;
+      max-width: 390px;
+    }
+    .art-cap b {
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .art-vsep {
+      border-left: 1px solid var(--line);
+      padding-left: 28px;
+    }
+
+    /* Section 03: 200g compatibility & summary table */
+    .compat-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.25fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+    .compat-panel {
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      box-shadow: 0 6px 20px rgba(53, 47, 43, 0.045);
+      padding: 16px 18px;
+    }
+    .compat-panel-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .compat-panel-title span {
+      font-size: 10.5px;
+      font-weight: 400;
+      color: var(--ink-soft);
+    }
+    .compat-svg-wrap {
+      background: linear-gradient(180deg, rgba(235, 229, 220, 0.32) 0%, rgba(226, 219, 209, 0.48) 100%);
+      border-radius: 12px;
+      padding: 12px 10px 8px;
+      border: 1px solid rgba(53, 47, 43, 0.045);
+    }
+    .compat-svg-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .compat-note {
+      margin-top: 9px;
+      font-size: 11px;
+      color: var(--ink-mid);
+      line-height: 1.5;
+    }
+
+    /* Hairline summary table */
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+    }
+    .summary-table th {
+      text-align: left;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--ink-soft);
+      padding: 0 8px 8px 0;
+      border-bottom: 1px solid var(--line-strong);
+      white-space: nowrap;
+    }
+    .summary-table td {
+      padding: 11px 8px 11px 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink-mid);
+      vertical-align: top;
+      line-height: 1.48;
+    }
+    .summary-table tr:last-child td {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+    .summary-table td:last-child,
+    .summary-table th:last-child {
+      padding-right: 0;
+    }
+    .t-way {
+      font-weight: 500;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .t-size {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 10.5px;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .t-bag {
+      white-space: nowrap;
+      color: var(--ink-mid);
+    }
+    .t-tag {
+      display: inline-block;
+      margin-left: 4px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: 9.5px;
+      font-weight: 500;
+      vertical-align: 1px;
+    }
+    .tag-rec-a {
+      background: var(--clay-soft);
+      color: #8f573f;
+    }
+    .tag-rec-b {
+      background: var(--slate-soft);
+      color: #465d70;
+    }
+
+    .board-foot {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 10.5px;
+      color: var(--ink-soft);
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .sw-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      display: inline-block;
+    }
+    .sw-dash {
+      width: 14px;
+      height: 0;
+      border-top: 1.5px dashed var(--clay);
+      display: inline-block;
+    }
+
+    @media (max-width: 820px) {
+      .glass-board { padding: 18px 16px 20px; }
+      .bags-row-1 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .bags-row-2 { grid-template-columns: 1fr; gap: 12px; }
+      .stage svg { height: auto; width: 100%; max-width: 280px; }
+      .bags-row-2 .example-panel:last-child .stage svg { max-width: 510px; }
+      .art-grid { grid-template-columns: 1fr; gap: 22px; }
+      .art-vsep {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid var(--line);
+        padding-top: 22px;
+      }
+      .compat-grid { grid-template-columns: 1fr; gap: 14px; }
+      .t-bag { white-space: normal; }
+    }
+    @media (max-width: 560px) {
+      .bags-row-1 { grid-template-columns: 1fr; }
+      .summary-table { font-size: 10.5px; }
+      .summary-table th, .summary-table td { padding-right: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <!-- Top Page Header -->
+    <header class="page-head">
+      <div>
+        <h1>블링크로스터스 · 원두 봉투 스티커 부착 예시</h1>
+        <p>100×150mm(세로)와 150×100mm(가로)를 실제 한국 원두 봉투 치수(mm) 비례 그대로 올린 비교 시안</p>
+      </div>
+      <div class="head-pills">
+        <span class="pill">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><rect x="2" y="4" width="12" height="8" rx="1.2"/><path d="M5 4v2M8 4v3M11 4v2"/></svg>
+          1kg M방 145×390×50mm
+        </span>
+        <span class="pill">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M4 2.5h8l.8 11H3.2z"/><path d="M3.6 6h8.8"/></svg>
+          200g 박스파우치 130×200×65mm
+        </span>
+      </div>
+    </header>
+
+    <!-- Light-Mode Frosted Glass Board -->
+    <main class="glass-board">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+          <!-- Matte cream coffee bag gradients -->
+          <linearGradient id="bagFront" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#e9e4dc"/>
+            <stop offset="11%" stop-color="#f7f4ee"/>
+            <stop offset="48%" stop-color="#fbf9f5"/>
+            <stop offset="86%" stop-color="#f1ece3"/>
+            <stop offset="100%" stop-color="#ddd6cb"/>
+          </linearGradient>
+          <linearGradient id="bagFront34" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#e5dfd6"/>
+            <stop offset="16%" stop-color="#f6f3ed"/>
+            <stop offset="72%" stop-color="#f8f5ef"/>
+            <stop offset="100%" stop-color="#e7e0d6"/>
+          </linearGradient>
+          <linearGradient id="bagSide" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#d8d1c5"/>
+            <stop offset="52%" stop-color="#cbc3b6"/>
+            <stop offset="100%" stop-color="#bab1a3"/>
+          </linearGradient>
+          <linearGradient id="bagTopFold" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fbf9f5"/>
+            <stop offset="68%" stop-color="#ebe5dc"/>
+            <stop offset="100%" stop-color="#dcd5c9"/>
+          </linearGradient>
+          <linearGradient id="pouchFront" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#e6e0d7"/>
+            <stop offset="14%" stop-color="#f6f3ec"/>
+            <stop offset="52%" stop-color="#fbf9f4"/>
+            <stop offset="88%" stop-color="#efeae1"/>
+            <stop offset="100%" stop-color="#ded7cc"/>
+          </linearGradient>
+          <linearGradient id="stPaper" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fffdf9"/>
+            <stop offset="100%" stop-color="#f6f2ea"/>
+          </linearGradient>
+          <linearGradient id="stPaperSide" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#eae4da"/>
+            <stop offset="100%" stop-color="#ded7cb"/>
+          </linearGradient>
+          <linearGradient id="shelfFade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="rgba(53,47,43,0.12)"/>
+            <stop offset="100%" stop-color="rgba(53,47,43,0)"/>
+          </linearGradient>
+          <filter id="stShadow" x="-15%" y="-10%" width="130%" height="125%">
+            <feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#352f2b" flood-opacity="0.11"/>
+          </filter>
+          <filter id="bagShadow" x="-15%" y="-10%" width="130%" height="125%">
+            <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#352f2b" flood-opacity="0.11"/>
+          </filter>
+          <!-- Dimension arrow markers -->
+          <marker id="arr" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+            <path d="M0.8 1.2L3.5 3L0.8 4.8" fill="none" stroke="#877e75" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="arrClay" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+            <path d="M0.8 1.2L3.5 3L0.8 4.8" fill="none" stroke="#b0785f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+        </defs>
+      </svg>
+
+      <!-- SECTION 01 -->
+      <section aria-labelledby="sec01">
+        <div class="sec-head">
+          <div class="sec-title" id="sec01">
+            <span class="sec-num">01</span>
+            1kg 원두 봉투 실측 비례 부착 비교 (예시 A ~ E)
+          </div>
+          <div class="sec-sub">모든 도면 축척 동일 (1 SVG 단위 = 1mm) · 봉투 상단에서 80mm 아래 아로마 밸브 표시</div>
+        </div>
+
+        <!-- Row 1: A, B, C -->
+        <div class="bags-row-1">
+          <!-- EXAMPLE A -->
+          <article class="example-panel">
+            <div class="ex-top">
+              <div>
+                <div class="ex-kicker">예시 A · 100×150mm 세로형</div>
+                <h2 class="ex-name">정면 중앙·중하단 부착</h2>
+              </div>
+              <span class="badge badge-clay">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.2 6.3l2.4 2.4L9.8 3.5"/></svg>
+                기본 추천
+              </span>
+            </div>
+            <div class="stage stage-single">
+              <svg viewBox="0 -16 296 458" role="img" aria-label="예시 A: 145×390mm 1kg M방 봉투 정면 중앙에 100×150mm 세로 스티커 부착">
+                <!-- Shelf shadow -->
+                <ellipse cx="148" cy="409" rx="84" ry="8" fill="url(#shelfFade)"/>
+                <!-- 1kg M방 bag: 145x390 (x=75.5..220.5, y=18..408) -->
+                <g filter="url(#bagShadow)">
+                  <rect x="75.5" y="18" width="145" height="390" rx="2.5" fill="url(#bagFront)" stroke="#d6cfc4" stroke-width="1"/>
+                  <!-- Side seal seams -->
+                  <line x1="87" y1="36" x2="87" y2="405" stroke="rgba(120,110,98,0.22)" stroke-width="1.2"/>
+                  <line x1="209" y1="36" x2="209" y2="405" stroke="rgba(120,110,98,0.22)" stroke-width="1.2"/>
+                  <!-- Top fold crease -->
+                  <rect x="75.5" y="18" width="145" height="23" rx="2" fill="url(#bagTopFold)"/>
+                  <line x1="75.5" y1="41" x2="220.5" y2="41" stroke="rgba(120,110,98,0.24)" stroke-width="1"/>
+                  <!-- Bottom gusset line -->
+                  <path d="M76 400 Q148 407 220 400" fill="none" stroke="rgba(120,110,98,0.18)" stroke-width="1"/>
+                </g>
+                <!-- Aroma valve at 80mm below top (y=98) -->
+                <circle cx="148" cy="98" r="10.5" fill="#e9e3d9" stroke="#c9c0b3" stroke-width="1"/>
+                <circle cx="148" cy="98" r="3" fill="#cfc7ba"/>
+                <circle cx="148" cy="98" r="15" fill="none" stroke="#877e75" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+                <line x1="163" y1="98" x2="226" y2="98" stroke="#877e75" stroke-width="0.8"/>
+                <text x="230" y="96" font-size="11.5" fill="#6f675f">밸브</text>
+                <text x="230" y="110" font-size="10.5" fill="#877e75">(80mm)</text>
+
+                <!-- 100x150 Sticker: x=98..198, y=203..353 (bottom margin 55mm) -->
+                <g filter="url(#stShadow)">
+                  <rect x="98" y="203" width="100" height="150" rx="3" fill="url(#stPaper)" stroke="#e2dbd0" stroke-width="0.8"/>
+                  <rect x="142" y="203" width="12" height="15" fill="#b0785f"/>
+                  <text x="148" y="232" text-anchor="middle" font-size="5.6" letter-spacing="0.8" fill="#6f675f">BLEND · SPECIALTY</text>
+                  <text x="148" y="252" text-anchor="middle" font-family="Georgia,serif" font-size="16" letter-spacing="2" fill="#2f2a26">BLINK</text>
+                  <text x="148" y="261" text-anchor="middle" font-size="5.5" letter-spacing="1.6" fill="#6f675f">ROASTERS</text>
+                  <text x="148" y="278" text-anchor="middle" font-size="7.6" font-weight="600" letter-spacing="0.8" fill="#b0785f">DAILY CANVAS</text>
+                  <line x1="141" y1="284" x2="155" y2="284" stroke="rgba(47,42,38,0.28)" stroke-width="0.8"/>
+                  <text x="148" y="293" text-anchor="middle" font-size="5.1" fill="#6f675f">Nuts · Dark Choc · Heavy</text>
+                  <!-- Mountain line art -->
+                  <path d="M104 328 L122 308 L136 319 L153 302 L173 317 L184 310 L192 328" fill="none" stroke="#b0785f" stroke-width="0.9" stroke-opacity="0.8"/>
+                  <path d="M111 328 L130 315 L146 322 L162 311 L188 328" fill="none" stroke="#b0785f" stroke-width="0.7" stroke-opacity="0.45"/>
+                  <line x1="104" y1="335" x2="192" y2="335" stroke="rgba(53,47,43,0.12)" stroke-width="0.7"/>
+                  <text x="106" y="344" font-size="4.9" fill="#5d554e">Brazil · Colombia +</text>
+                  <text x="190" y="344" text-anchor="end" font-size="5.2" font-weight="600" fill="#2f2a26">1kg</text>
+                </g>
+
+                <!-- Dimension lines -->
+                <!-- Bag width 145mm top -->
+                <line x1="76" y1="6" x2="220" y2="6" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="148" y="-1" font-size="11.5" text-anchor="middle" fill="#6f675f">145mm</text>
+                <!-- Left margin 22.5mm -->
+                <line x1="76" y1="278" x2="97" y2="278" stroke="#b0785f" stroke-width="0.9"/>
+                <text x="71" y="275" text-anchor="end" font-size="11" fill="#8f573f">22.5</text>
+                <text x="71" y="288" text-anchor="end" font-size="10" fill="#877e75">여백</text>
+                <!-- Right sticker height 150mm -->
+                <line x1="234" y1="204" x2="234" y2="352" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="240" y="282" font-size="11.5" fill="#5d554e">150</text>
+                <!-- Bottom margin 55mm -->
+                <line x1="234" y1="354" x2="234" y2="407" stroke="#b0785f" stroke-width="0.9" marker-start="url(#arrClay)" marker-end="url(#arrClay)"/>
+                <text x="240" y="384" font-size="11.5" fill="#8f573f">55mm</text>
+                <!-- Sticker width 100mm bottom -->
+                <line x1="99" y1="422" x2="197" y2="422" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="148" y="435" font-size="11.5" text-anchor="middle" fill="#5d554e">스티커 100mm</text>
+              </svg>
+            </div>
+            <div class="ex-meta">
+              <div class="ex-meta-row meta-good">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><path d="M2.2 6.2l2.3 2.3L9.8 3.3"/></svg>
+                <span>좌우 <strong>22.5mm</strong> 여백, 스토어 시안과 동일</span>
+              </div>
+              <div class="ex-meta-row meta-note">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><circle cx="6" cy="6" r="4.5"/><path d="M6 4v2.3M6 8.2h.01"/></svg>
+                <span>한글표시사항은 뒷면 보조 라벨 분리 또는 하단 축약</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- EXAMPLE B -->
+          <article class="example-panel">
+            <div class="ex-top">
+              <div>
+                <div class="ex-kicker">예시 B · 150×100mm 가로형</div>
+                <h2 class="ex-name">정면+옆면 ㄱ자 감싸기</h2>
+              </div>
+              <span class="badge badge-slate">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h5.5v6.5M7.5 3L10 5v5.5"/></svg>
+                실무·공용 추천
+              </span>
+            </div>
+            <div class="stage stage-single">
+              <svg viewBox="0 -16 296 458" role="img" aria-label="예시 B: 1kg M방 봉투 오른쪽 모서리에 150×100mm 스티커를 정면 100mm 옆면 50mm ㄱ자 랩어라운드 부착">
+                <ellipse cx="146" cy="409" rx="92" ry="8.5" fill="url(#shelfFade)"/>
+                <!-- 3/4 view 1kg M방 bag: front width 134 (represents 145mm), right gusset side width 42 (represents 50mm) -->
+                <g filter="url(#bagShadow)">
+                  <!-- Side gusset panel -->
+                  <polygon points="172,22 214,10 214,394 172,408" fill="url(#bagSide)" stroke="#c2b9ac" stroke-width="0.9"/>
+                  <!-- Side gusset center crease -->
+                  <line x1="193" y1="16" x2="193" y2="401" stroke="rgba(95,86,76,0.22)" stroke-width="0.9"/>
+                  <!-- Front face -->
+                  <polygon points="38,22 172,22 172,408 38,408" fill="url(#bagFront34)" stroke="#d6cfc4" stroke-width="1"/>
+                  <!-- Top flat fold (3/4 perspective) -->
+                  <polygon points="38,22 80,10 214,10 172,22" fill="#f3efe8" stroke="#d4cdc2" stroke-width="0.9"/>
+                  <!-- Front crimp top strip -->
+                  <rect x="38" y="22" width="134" height="21" fill="url(#bagTopFold)"/>
+                  <line x1="38" y1="43" x2="172" y2="43" stroke="rgba(120,110,98,0.22)" stroke-width="1"/>
+                  <!-- Left edge vertical seam -->
+                  <line x1="48" y1="43" x2="48" y2="405" stroke="rgba(120,110,98,0.2)" stroke-width="1"/>
+                  <!-- Right corner highlight -->
+                  <line x1="172" y1="22" x2="172" y2="408" stroke="rgba(255,255,255,0.6)" stroke-width="1"/>
+                </g>
+
+                <!-- Aroma valve on front (80mm from top -> y=102) -->
+                <circle cx="105" cy="102" r="10" fill="#e9e3d9" stroke="#c9c0b3" stroke-width="1"/>
+                <circle cx="105" cy="102" r="2.8" fill="#cfc7ba"/>
+
+                <!-- Wrap-around Sticker: y=248..348 (100mm tall, 60mm bottom margin) -->
+                <!-- Front 100mm portion: 100/145*134 = 92.4px -> x=79.6..172 -->
+                <g filter="url(#stShadow)">
+                  <rect x="79.5" y="248" width="92.5" height="100" fill="url(#stPaper)" stroke="#dfd7cb" stroke-width="0.6"/>
+                  <!-- Side 50mm gusset portion wrapped onto 3/4 side face -->
+                  <polygon points="172,248 214,236 214,334 172,348" fill="url(#stPaperSide)" stroke="#cfc7ba" stroke-width="0.6"/>
+                </g>
+                <!-- Color band across corner -->
+                <rect x="79.5" y="248" width="92.5" height="6" fill="#8f7864"/>
+                <polygon points="172,248 214,236 214,242 172,254" fill="#776251"/>
+
+                <!-- Front sticker artwork (100x100mm) -->
+                <text x="125.5" y="269" text-anchor="middle" font-size="5" letter-spacing="0.9" fill="#6f675f">BLEND · SPECIALTY</text>
+                <text x="125.5" y="286" text-anchor="middle" font-family="Georgia,serif" font-size="14.2" letter-spacing="1.6" fill="#2f2a26">BLINK</text>
+                <text x="125.5" y="294.5" text-anchor="middle" font-size="5" letter-spacing="1.4" fill="#6f675f">ROASTERS</text>
+                <text x="125.5" y="309" text-anchor="middle" font-size="6.8" font-weight="600" letter-spacing="0.6" fill="#8f7864">WEEKEND BREEZE</text>
+                <text x="125.5" y="317" text-anchor="middle" font-size="4.6" fill="#6f675f">Almond · Brown Sugar</text>
+                <path d="M85 339 L102 325 L117 333 L134 321 L151 332 L166 326" fill="none" stroke="#8f7864" stroke-width="0.85" stroke-opacity="0.78"/>
+                <text x="166" y="343.5" text-anchor="end" font-size="4.9" font-weight="600" fill="#2f2a26">1kg</text>
+
+                <!-- Side sticker miniature Korean food label lines -->
+                <g transform="translate(172,248) skewY(-16)">
+                  <text x="4" y="16" font-size="5.2" font-weight="600" fill="#3a332d">식품표시사항</text>
+                  <line x1="4" y1="20" x2="38" y2="20" stroke="#776251" stroke-width="0.6" stroke-opacity="0.45"/>
+                  <line x1="4" y1="27" x2="36" y2="27" stroke="#5d554e" stroke-width="0.9" stroke-opacity="0.5"/>
+                  <line x1="4" y1="33" x2="31" y2="33" stroke="#5d554e" stroke-width="0.9" stroke-opacity="0.45"/>
+                  <line x1="4" y1="39" x2="37" y2="39" stroke="#5d554e" stroke-width="0.9" stroke-opacity="0.45"/>
+                  <line x1="4" y1="45" x2="29" y2="45" stroke="#5d554e" stroke-width="0.9" stroke-opacity="0.45"/>
+                  <line x1="4" y1="51" x2="35" y2="51" stroke="#5d554e" stroke-width="0.9" stroke-opacity="0.45"/>
+                  <line x1="4" y1="57" x2="33" y2="57" stroke="#5d554e" stroke-width="0.9" stroke-opacity="0.4"/>
+                  <text x="4" y="69" font-size="4.3" fill="#5d554e">ROAST DATE</text>
+                  <rect x="4" y="72" width="33" height="10" rx="1" fill="rgba(255,255,255,0.55)" stroke="#877e75" stroke-width="0.5"/>
+                  <text x="4" y="92" font-size="4.1" fill="#4f4842">□ 홀빈  □ 분쇄</text>
+                </g>
+
+                <!-- Fold guide dashed line along the 3/4 corner -->
+                <line x1="172" y1="242" x2="172" y2="356" stroke="#64798a" stroke-width="1.2" stroke-dasharray="3 2.2"/>
+                <text x="220" y="294" font-size="11" fill="#465d70">옆면</text>
+                <text x="220" y="307" font-size="11" fill="#465d70">50mm</text>
+                <text x="220" y="320" font-size="10" fill="#877e75">표시사항</text>
+
+                <!-- Callouts -->
+                <line x1="39" y1="298" x2="78" y2="298" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="33" y="294" text-anchor="end" font-size="10.5" fill="#6f675f">45</text>
+                <text x="33" y="307" text-anchor="end" font-size="10" fill="#877e75">여백</text>
+
+                <line x1="226" y1="335" x2="226" y2="392" stroke="#64798a" stroke-width="0.9"/>
+                <text x="232" y="368" font-size="11" fill="#465d70">60mm</text>
+
+                <line x1="80" y1="422" x2="171" y2="422" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="126" y="435" font-size="11" text-anchor="middle" fill="#5d554e">정면 100</text>
+                <line x1="173" y1="422" x2="213" y2="422" stroke="#64798a" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="193" y="435" font-size="11" text-anchor="middle" fill="#465d70">옆 50</text>
+                <text x="193" y="220" font-size="10.5" text-anchor="middle" fill="#465d70">접힘선</text>
+                <line x1="172" y1="225" x2="172" y2="241" stroke="#64798a" stroke-width="0.8"/>
+              </svg>
+            </div>
+            <div class="ex-meta">
+              <div class="ex-meta-row meta-good">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><path d="M2.2 6.2l2.3 2.3L9.8 3.3"/></svg>
+                <span><strong>1장</strong>으로 브랜딩 + 표시사항 해결, <strong>200g 공용</strong></span>
+              </div>
+              <div class="ex-meta-row meta-note">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><circle cx="6" cy="6" r="4.5"/><path d="M6 4v2.3M6 8.2h.01"/></svg>
+                <span>100mm 지점에 접힘 눈금 인쇄 권장 (수평 맞춰 부착)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- EXAMPLE C -->
+          <article class="example-panel">
+            <div class="ex-top">
+              <div>
+                <div class="ex-kicker">예시 C · 100×150mm 세로형</div>
+                <h2 class="ex-name">상단 접힘선 봉인 겸용</h2>
+              </div>
+              <span class="badge badge-neutral">조건부</span>
+            </div>
+            <div class="stage stage-single">
+              <svg viewBox="0 -16 296 458" role="img" aria-label="예시 C: 100×150mm 세로 스티커를 봉투 상단 접힘선 뒤로 35mm 넘겨 봉인 겸용 부착">
+                <ellipse cx="148" cy="409" rx="84" ry="8" fill="url(#shelfFade)"/>
+                <!-- Back-flap peek indicating 35mm wrapped over top -->
+                <rect x="98" y="8" width="100" height="12" rx="2" fill="none" stroke="#64798a" stroke-width="1" stroke-dasharray="3 2.2"/>
+                <text x="205" y="16" font-size="10.5" fill="#465d70">뒤로 35mm</text>
+
+                <!-- 1kg M방 bag: 145x390 (x=75.5..220.5, y=18..408) -->
+                <g filter="url(#bagShadow)">
+                  <rect x="75.5" y="18" width="145" height="390" rx="2.5" fill="url(#bagFront)" stroke="#d6cfc4" stroke-width="1"/>
+                  <line x1="87" y1="36" x2="87" y2="405" stroke="rgba(120,110,98,0.22)" stroke-width="1.2"/>
+                  <line x1="209" y1="36" x2="209" y2="405" stroke="rgba(120,110,98,0.22)" stroke-width="1.2"/>
+                  <rect x="75.5" y="18" width="145" height="23" rx="2" fill="url(#bagTopFold)"/>
+                  <line x1="75.5" y1="41" x2="220.5" y2="41" stroke="rgba(120,110,98,0.24)" stroke-width="1"/>
+                  <path d="M76 400 Q148 407 220 400" fill="none" stroke="rgba(120,110,98,0.18)" stroke-width="1"/>
+                </g>
+
+                <!-- Sticker folded over top edge: front drop 115mm (y=18..133) -->
+                <g filter="url(#stShadow)">
+                  <rect x="98" y="18" width="100" height="115" rx="2" fill="url(#stPaper)" stroke="#e2dbd0" stroke-width="0.8"/>
+                  <rect x="98" y="18" width="100" height="14" fill="#64798a"/>
+                  <text x="148" y="27.5" text-anchor="middle" font-size="5.5" letter-spacing="1.2" fill="#fbf9f5">BLINK ROASTERS · 1kg</text>
+                  <text x="148" y="54" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" letter-spacing="1.8" fill="#2f2a26">BLINK</text>
+                  <text x="148" y="69" text-anchor="middle" font-size="7" font-weight="600" letter-spacing="0.7" fill="#64798a">NORMAL SPECIAL</text>
+                  <text x="148" y="79" text-anchor="middle" font-size="4.8" fill="#6f675f">Jasmine · Berry · Clean Cup</text>
+                  <path d="M105 113 L126 95 L142 106 L160 91 L178 106 L191 113" fill="none" stroke="#64798a" stroke-width="0.85" stroke-opacity="0.8"/>
+                  <text x="148" y="125" text-anchor="middle" font-size="4.7" fill="#5d554e">Ethiopia / Kenya · Medium Light</text>
+                </g>
+
+                <!-- Dotted valve-blocked warning zone under sticker -->
+                <circle cx="148" cy="98" r="10.5" fill="none" stroke="#b0785f" stroke-width="1" stroke-dasharray="2.5 2"/>
+                <line x1="200" y1="98" x2="226" y2="98" stroke="#b0785f" stroke-width="0.8"/>
+                <text x="230" y="96" font-size="10.5" fill="#8f573f">전면 밸브</text>
+                <text x="230" y="109" font-size="10" fill="#8f573f">가림 주의</text>
+
+                <!-- Calm blank space indicator -->
+                <line x1="234" y1="134" x2="234" y2="407" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="240" y="274" font-size="11" fill="#6f675f">여백</text>
+                <text x="240" y="287" font-size="10.5" fill="#877e75">275mm</text>
+
+                <!-- Front drop dim -->
+                <line x1="62" y1="19" x2="62" y2="132" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="57" y="79" text-anchor="end" font-size="11" fill="#5d554e">115</text>
+
+                <text x="148" y="270" text-anchor="middle" font-size="11" fill="#877e75">무지 여백 극대화</text>
+                <text x="148" y="286" text-anchor="middle" font-size="10" fill="#9a9086">(뒷면 밸브 봉투 전용)</text>
+
+                <line x1="99" y1="422" x2="197" y2="422" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="148" y="435" font-size="11" text-anchor="middle" fill="#5d554e">100mm (앞 115 + 뒤 35)</text>
+              </svg>
+            </div>
+            <div class="ex-meta">
+              <div class="ex-meta-row meta-good">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><path d="M2.2 6.2l2.3 2.3L9.8 3.3"/></svg>
+                <span>별도 봉인 테이프 없이 <strong>1장으로 봉인 + 라벨</strong></span>
+              </div>
+              <div class="ex-meta-row meta-note">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><circle cx="6" cy="6" r="4.5"/><path d="M6 4v2.3M6 8.2h.01"/></svg>
+                <span><strong>뒷면 밸브 + 접이식 무지퍼 M방</strong> 봉투일 때만 가능</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Row 2: D, E -->
+        <div class="bags-row-2">
+          <!-- EXAMPLE D -->
+          <article class="example-panel">
+            <div class="ex-top">
+              <div>
+                <div class="ex-kicker">예시 D · 100×150mm 세로형</div>
+                <h2 class="ex-name">하단 밀착 + 상단 미니 씰</h2>
+              </div>
+              <span class="badge badge-neutral">모던 대안</span>
+            </div>
+            <div class="stage stage-single">
+              <svg viewBox="0 -16 296 458" role="img" aria-label="예시 D: 1kg M방 봉투 바닥선에서 20mm 띄워 100×150mm 스티커를 낮게 부착하고 상단에 미니 봉인 씰 추가">
+                <ellipse cx="148" cy="409" rx="84" ry="8" fill="url(#shelfFade)"/>
+                <g filter="url(#bagShadow)">
+                  <rect x="75.5" y="18" width="145" height="390" rx="2.5" fill="url(#bagFront)" stroke="#d6cfc4" stroke-width="1"/>
+                  <line x1="87" y1="36" x2="87" y2="405" stroke="rgba(120,110,98,0.22)" stroke-width="1.2"/>
+                  <line x1="209" y1="36" x2="209" y2="405" stroke="rgba(120,110,98,0.22)" stroke-width="1.2"/>
+                  <rect x="75.5" y="18" width="145" height="23" rx="2" fill="url(#bagTopFold)"/>
+                  <line x1="75.5" y1="41" x2="220.5" y2="41" stroke="rgba(120,110,98,0.24)" stroke-width="1"/>
+                  <!-- Top mini seal tape -->
+                  <rect x="139" y="18" width="18" height="44" rx="1" fill="#b0785f"/>
+                  <path d="M76 400 Q148 407 220 400" fill="none" stroke="rgba(120,110,98,0.18)" stroke-width="1"/>
+                </g>
+
+                <!-- Aroma valve far above sticker -->
+                <circle cx="148" cy="98" r="10.5" fill="#e9e3d9" stroke="#c9c0b3" stroke-width="1"/>
+                <circle cx="148" cy="98" r="3" fill="#cfc7ba"/>
+                <text x="148" y="172" text-anchor="middle" font-size="10.5" fill="#877e75">상단 여백 140mm</text>
+                <line x1="148" y1="114" x2="148" y2="156" stroke="#c7bfb4" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+                <line x1="148" y1="181" x2="148" y2="232" stroke="#c7bfb4" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+
+                <!-- Sticker anchored 20mm above bottom: y=238..388 -->
+                <g filter="url(#stShadow)">
+                  <rect x="98" y="238" width="100" height="150" rx="3" fill="url(#stPaper)" stroke="#e2dbd0" stroke-width="0.8"/>
+                  <text x="148" y="264" text-anchor="middle" font-size="5.6" letter-spacing="0.8" fill="#6f675f">BLEND · SPECIALTY</text>
+                  <text x="148" y="285" text-anchor="middle" font-family="Georgia,serif" font-size="16" letter-spacing="2" fill="#2f2a26">BLINK</text>
+                  <text x="148" y="294" text-anchor="middle" font-size="5.5" letter-spacing="1.6" fill="#6f675f">ROASTERS</text>
+                  <text x="148" y="311" text-anchor="middle" font-size="7.6" font-weight="600" letter-spacing="0.8" fill="#b0785f">DAILY CANVAS</text>
+                  <line x1="141" y1="317" x2="155" y2="317" stroke="rgba(47,42,38,0.28)" stroke-width="0.8"/>
+                  <text x="148" y="326" text-anchor="middle" font-size="5.1" fill="#6f675f">Nuts · Dark Choc · Heavy</text>
+                  <path d="M104 362 L122 342 L136 353 L153 336 L173 351 L184 344 L192 362" fill="none" stroke="#b0785f" stroke-width="0.9" stroke-opacity="0.8"/>
+                  <line x1="104" y1="370" x2="192" y2="370" stroke="rgba(53,47,43,0.12)" stroke-width="0.7"/>
+                  <text x="106" y="379" font-size="4.9" fill="#5d554e">Brazil · Colombia +</text>
+                  <text x="190" y="379" text-anchor="end" font-size="5.2" font-weight="600" fill="#2f2a26">1kg</text>
+                </g>
+
+                <!-- Dimension lines -->
+                <text x="230" y="46" font-size="10.5" fill="#8f573f">미니 씰</text>
+                <line x1="159" y1="42" x2="225" y2="42" stroke="#b0785f" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+                <line x1="234" y1="388" x2="234" y2="407" stroke="#b0785f" stroke-width="0.9"/>
+                <text x="240" y="401" font-size="11" fill="#8f573f">20mm</text>
+
+                <line x1="99" y1="422" x2="197" y2="422" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="148" y="435" font-size="11" text-anchor="middle" fill="#5d554e">하단 수평 정렬 (100×150mm)</text>
+              </svg>
+            </div>
+            <div class="ex-meta">
+              <div class="ex-meta-row meta-good">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><path d="M2.2 6.2l2.3 2.3L9.8 3.3"/></svg>
+                <span>전면 밸브 간섭 <strong>0%</strong>, 선반 진열 시 하단선 깔끔 정렬</span>
+              </div>
+              <div class="ex-meta-row meta-note">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><circle cx="6" cy="6" r="4.5"/><path d="M6 4v2.3M6 8.2h.01"/></svg>
+                <span>미니 봉인 씰 추가 시 작업 1회 증가 (선택 사항)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- EXAMPLE E -->
+          <article class="example-panel">
+            <div class="ex-top">
+              <div>
+                <div class="ex-kicker">예시 E · 150×100mm 가로형 정면 평면 부착</div>
+                <h2 class="ex-name">봉투 폭별 가능 / 불가 실측 대조</h2>
+              </div>
+              <span class="badge badge-neutral">지퍼스탠드 전용</span>
+            </div>
+            <div class="stage stage-pair">
+              <svg viewBox="0 -16 536 458" role="img" aria-label="예시 E: 150×100mm 가로 스티커를 145mm M방 정면에 붙이면 좌우 2.5mm 초과 들뜸, 240mm 와이드 지퍼스탠드에는 좌우 45mm 여백으로 적합">
+                <!-- Left: 1kg M방 (145x390) - OVERFLOW -->
+                <ellipse cx="114" cy="409" rx="82" ry="8" fill="url(#shelfFade)"/>
+                <g filter="url(#bagShadow)">
+                  <rect x="41.5" y="18" width="145" height="390" rx="2.5" fill="url(#bagFront)" stroke="#d6cfc4" stroke-width="1"/>
+                  <line x1="53" y1="36" x2="53" y2="405" stroke="rgba(120,110,98,0.2)" stroke-width="1.2"/>
+                  <line x1="175" y1="36" x2="175" y2="405" stroke="rgba(120,110,98,0.2)" stroke-width="1.2"/>
+                  <rect x="41.5" y="18" width="145" height="23" rx="2" fill="url(#bagTopFold)"/>
+                  <line x1="41.5" y1="41" x2="186.5" y2="41" stroke="rgba(120,110,98,0.22)" stroke-width="1"/>
+                </g>
+                <circle cx="114" cy="98" r="10" fill="#e9e3d9" stroke="#c9c0b3" stroke-width="1"/>
+
+                <!-- 150x100 overflowing left/right by 2.5mm each (x=39..189 vs bag x=41.5..186.5) -->
+                <g filter="url(#stShadow)">
+                  <rect x="36" y="232" width="156" height="100" rx="2.5" fill="url(#stPaper)" stroke="#b0785f" stroke-width="1.3" stroke-dasharray="4 2.2"/>
+                </g>
+                <!-- Highlighted overhang bands -->
+                <rect x="36" y="232" width="5.5" height="100" fill="rgba(176,120,95,0.28)"/>
+                <rect x="186.5" y="232" width="5.5" height="100" fill="rgba(176,120,95,0.28)"/>
+                <text x="114" y="266" text-anchor="middle" font-family="Georgia,serif" font-size="14" letter-spacing="1.6" fill="#5d554e">BLINK</text>
+                <text x="114" y="283" text-anchor="middle" font-size="7" font-weight="600" letter-spacing="0.8" fill="#b0785f">150 × 100mm 평면</text>
+                <text x="114" y="298" text-anchor="middle" font-size="6.4" fill="#8f573f">좌우 모서리 초과 · 들뜸</text>
+
+                <!-- Callout pill above overflow -->
+                <rect x="35" y="182" width="158" height="26" rx="13" fill="rgba(176,120,95,0.14)" stroke="rgba(176,120,95,0.35)" stroke-width="0.9"/>
+                <text x="114" y="199" text-anchor="middle" font-size="10.8" font-weight="500" fill="#8f573f">좌우 2.5mm씩 삐져나감</text>
+                <line x1="39" y1="208" x2="39" y2="230" stroke="#b0785f" stroke-width="0.9" stroke-dasharray="2 2"/>
+                <line x1="189" y1="208" x2="189" y2="230" stroke="#b0785f" stroke-width="0.9" stroke-dasharray="2 2"/>
+
+                <text x="114" y="8" text-anchor="middle" font-size="11.5" fill="#8f573f">1kg M방 (폭 145mm) · 불가</text>
+                <line x1="37" y1="422" x2="191" y2="422" stroke="#b0785f" stroke-width="0.9" marker-start="url(#arrClay)" marker-end="url(#arrClay)"/>
+                <text x="114" y="435" font-size="11" text-anchor="middle" fill="#8f573f">스티커 150 &gt; 봉투 145mm</text>
+
+                <!-- Center vertical hairline divider -->
+                <line x1="230" y1="30" x2="230" y2="405" stroke="rgba(53,47,43,0.1)" stroke-width="1" stroke-dasharray="3 3"/>
+
+                <!-- Right: 1kg Wide Zipper Stand Pouch (240x345, x=264..504, y=63..408) - FIT -->
+                <ellipse cx="384" cy="409" rx="126" ry="8.5" fill="url(#shelfFade)"/>
+                <g filter="url(#bagShadow)">
+                  <path d="M268 63 H500 Q504 63 504 67 V395 Q504 408 486 408 H282 Q264 408 264 395 V67 Q264 63 268 63 Z" fill="url(#pouchFront)" stroke="#d6cfc4" stroke-width="1"/>
+                  <!-- Side sealing edges -->
+                  <line x1="276" y1="63" x2="276" y2="402" stroke="rgba(120,110,98,0.18)" stroke-width="1"/>
+                  <line x1="492" y1="63" x2="492" y2="402" stroke="rgba(120,110,98,0.18)" stroke-width="1"/>
+                  <!-- Tear notches -->
+                  <polygon points="264,79 270,82 264,85" fill="#e6e0d7"/>
+                  <polygon points="504,79 498,82 504,85" fill="#e6e0d7"/>
+                  <!-- Zipper track at 38mm below top (y=101) -->
+                  <line x1="265" y1="98" x2="503" y2="98" stroke="rgba(120,110,98,0.22)" stroke-width="0.9"/>
+                  <line x1="265" y1="103" x2="503" y2="103" stroke="rgba(120,110,98,0.22)" stroke-width="0.9"/>
+                  <text x="488" y="93" text-anchor="end" font-size="9.5" fill="#877e75">지퍼선</text>
+                  <!-- Stand gusset bottom curve -->
+                  <path d="M270 388 Q384 402 498 388" fill="none" stroke="rgba(120,110,98,0.16)" stroke-width="1"/>
+                </g>
+                <!-- Aroma valve -->
+                <circle cx="384" cy="144" r="10.5" fill="#e9e3d9" stroke="#c9c0b3" stroke-width="1"/>
+                <circle cx="384" cy="144" r="3" fill="#cfc7ba"/>
+
+                <!-- 150x100 horizontal sticker centered (x=309..459, y=206..306) -->
+                <g filter="url(#stShadow)">
+                  <rect x="309" y="206" width="150" height="100" rx="3" fill="url(#stPaper)" stroke="#e2dbd0" stroke-width="0.8"/>
+                  <rect x="309" y="206" width="150" height="7" fill="#64798a"/>
+                  <text x="320" y="232" font-family="Georgia,serif" font-size="14.5" letter-spacing="1.8" fill="#2f2a26">BLINK</text>
+                  <text x="320" y="241" font-size="5" letter-spacing="1.5" fill="#6f675f">ROASTERS</text>
+                  <text x="320" y="262" font-size="8.0" font-weight="600" letter-spacing="0.5" fill="#64798a">NORMAL SPECIAL</text>
+                  <text x="320" y="273" font-size="5.2" fill="#6f675f">Jasmine · Berry</text>
+                  <text x="320" y="280.5" font-size="5.0" fill="#877e75">Complex Sweetness</text>
+                  <text x="320" y="294" font-size="5" fill="#5d554e">Ethiopia / Kenya · Med Light</text>
+                  <line x1="402" y1="224" x2="402" y2="294" stroke="rgba(53,47,43,0.12)" stroke-width="0.7"/>
+                  <path d="M408 278 L421 258 L433 269 L444 252 L453 278" fill="none" stroke="#64798a" stroke-width="0.85" stroke-opacity="0.8"/>
+                  <text x="451" y="294" text-anchor="end" font-size="5.8" font-weight="600" fill="#2f2a26">1kg</text>
+                </g>
+
+                <!-- Side margins 45mm -->
+                <line x1="265" y1="256" x2="308" y2="256" stroke="#64798a" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="286.5" y="250" text-anchor="middle" font-size="10.5" fill="#465d70">45</text>
+                <line x1="460" y1="256" x2="503" y2="256" stroke="#64798a" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="481.5" y="250" text-anchor="middle" font-size="10.5" fill="#465d70">45</text>
+
+                <text x="384" y="51" text-anchor="middle" font-size="11.5" fill="#465d70">1kg 와이드 지퍼스탠드 (240×345mm) · 적합</text>
+                <line x1="310" y1="422" x2="458" y2="422" stroke="#64798a" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="384" y="435" font-size="11" text-anchor="middle" fill="#465d70">중앙 150×100mm (좌우 45mm 여백)</text>
+              </svg>
+            </div>
+            <div class="ex-meta">
+              <div class="ex-meta-row meta-note">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><path d="M3 3l6 6M9 3l-6 6"/></svg>
+                <span><strong>1kg M방(145mm)</strong> 정면 평면은 가로 150mm가 초과되어 부적합 (모서리 들뜸)</span>
+              </div>
+              <div class="ex-meta-row meta-good">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"><path d="M2.2 6.2l2.3 2.3L9.8 3.3"/></svg>
+                <span><strong>와이드 지퍼스탠드(240mm)</strong> 쓸 때만 가로 정면 중앙 부착 권장</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- SECTION 02 -->
+      <section aria-labelledby="sec02">
+        <div class="sec-head">
+          <div class="sec-title" id="sec02">
+            <span class="sec-num">02</span>
+            실제 스티커 1:1 비례 도안 확대 비교
+          </div>
+          <div class="sec-sub">두 도안 동일 축척(1:1 비례 · 1mm = 2.4px) · 확정된 블링크로스터스 실제 정보 반영</div>
+        </div>
+
+        <div class="artwork-panel">
+          <div class="art-grid">
+            <!-- Left: 100x150mm vertical -->
+            <div class="art-item">
+              <svg class="art-svg-vert" viewBox="0 0 248 336" role="img" aria-label="100×150mm 세로형 데일리 캔버스 스티커 1:1 비례 도안">
+                <!-- Dimension top: 100mm -->
+                <line x1="22" y1="12" x2="222" y2="12" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="122" y="8" text-anchor="middle" font-size="9.5" fill="#6f675f">100mm</text>
+                <!-- Dimension right: 150mm -->
+                <line x1="234" y1="24" x2="234" y2="324" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="242" y="176" text-anchor="middle" font-size="9.5" fill="#6f675f" transform="rotate(90 242 176)">150mm</text>
+
+                <!-- Sticker body: 200x300 (2 units = 1mm) -->
+                <g filter="url(#stShadow)">
+                  <rect x="22" y="24" width="200" height="300" rx="6" fill="url(#stPaper)" stroke="#e2dbd0" stroke-width="1"/>
+                </g>
+                <!-- Top clay tab -->
+                <rect x="110" y="24" width="24" height="28" fill="#b0785f"/>
+                <text x="122" y="72" text-anchor="middle" font-size="7.5" letter-spacing="1.8" fill="#776e66">BLEND</text>
+                <text x="122" y="83" text-anchor="middle" font-size="6.8" letter-spacing="1.5" fill="#877e75">SPECIALTY COFFEE</text>
+
+                <text x="122" y="122" text-anchor="middle" font-family="Georgia,serif" font-size="28" letter-spacing="4.2" fill="#2f2a26">BLINK</text>
+                <text x="122" y="136" text-anchor="middle" font-size="7.4" letter-spacing="3.4" fill="#6f675f">ROASTERS</text>
+
+                <text x="122" y="164" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="1.6" fill="#b0785f">DAILY CANVAS</text>
+                <line x1="112" y1="174" x2="132" y2="174" stroke="rgba(47,42,38,0.28)" stroke-width="0.9"/>
+                <text x="122" y="189" text-anchor="middle" font-size="7.4" fill="#5d554e">Roasted Nuts · Dark Chocolate</text>
+                <text x="122" y="200" text-anchor="middle" font-size="7.2" fill="#776e66">Heavy Body</text>
+
+                <!-- Mountain line art -->
+                <path d="M36 258 L66 226 L88 242 L117 214 L148 238 L168 224 L190 245 L208 258" fill="none" stroke="#b0785f" stroke-width="1.1" stroke-opacity="0.82"/>
+                <path d="M44 258 L76 237 L102 248 L131 230 L162 247 L196 258" fill="none" stroke="#b0785f" stroke-width="0.85" stroke-opacity="0.45"/>
+                <line x1="36" y1="258" x2="208" y2="258" stroke="#b0785f" stroke-width="0.6" stroke-opacity="0.25"/>
+
+                <!-- Bottom specs -->
+                <line x1="36" y1="272" x2="208" y2="272" stroke="rgba(53,47,43,0.12)" stroke-width="0.8"/>
+                <text x="36" y="284" font-size="5.6" letter-spacing="1" fill="#877e75">ORIGIN</text>
+                <text x="36" y="294" font-size="7.2" font-weight="500" fill="#2f2a26">Brazil · Colombia 외</text>
+                <text x="36" y="305" font-size="5.6" letter-spacing="1" fill="#877e75">ROAST</text>
+                <text x="36" y="314" font-size="6.8" fill="#4f4842">Medium Dark (홀빈 46~48)</text>
+
+                <text x="208" y="284" text-anchor="end" font-size="5.6" letter-spacing="1" fill="#877e75">BREW</text>
+                <text x="208" y="294" text-anchor="end" font-size="7.2" font-weight="500" fill="#2f2a26">Espresso · Latte</text>
+                <text x="208" y="313" text-anchor="end" font-size="8.2" font-weight="600" fill="#2f2a26">NET WT. 1kg</text>
+              </svg>
+              <div class="art-cap">
+                <b>100×150mm 세로형 (예시 A · D)</b><br/>
+                정면 브랜드 집중도가 가장 높습니다. 한글표시사항은 뒷면 보조 스티커를 따로 붙이거나, 하단 22mm 영역에 축약 배치하세요.
+              </div>
+            </div>
+
+            <!-- Right: 150x100mm wrap-around (100 front + 50 side) -->
+            <div class="art-item art-vsep">
+              <svg class="art-svg-horiz" viewBox="0 0 348 256" role="img" aria-label="150×100mm 가로형 ㄱ자 2분할 스티커 1:1 비례 도안: 정면 100×100mm 위크엔드 브리즈 브랜딩과 옆면 50×100mm 실제 블링크로스터스 한글표시사항">
+                <!-- Top dimensions: 100mm + 50mm -->
+                <line x1="20" y1="14" x2="218" y2="14" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="119" y="9.5" text-anchor="middle" font-size="9.5" fill="#5d554e">정면 100mm</text>
+                <line x1="222" y1="14" x2="318" y2="14" stroke="#64798a" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="270" y="9.5" text-anchor="middle" font-size="9.5" fill="#465d70">옆면 50mm</text>
+                <!-- Height dimension: 100mm -->
+                <line x1="331" y1="28" x2="331" y2="228" stroke="#877e75" stroke-width="0.9" marker-start="url(#arr)" marker-end="url(#arr)"/>
+                <text x="339" y="128" text-anchor="middle" font-size="9.5" fill="#6f675f" transform="rotate(90 339 128)">100mm</text>
+
+                <!-- Sticker body: 300x200 (2 units = 1mm) -->
+                <g filter="url(#stShadow)">
+                  <rect x="20" y="28" width="300" height="200" rx="5" fill="url(#stPaper)" stroke="#e2dbd0" stroke-width="1"/>
+                </g>
+                <!-- Top continuous accent bar -->
+                <path d="M25 28 H315 Q320 28 320 33 V39 H20 V33 Q20 28 25 28 Z" fill="#8f7864"/>
+                <!-- Subtle tinted side background -->
+                <rect x="220" y="39" width="99.5" height="188.5" rx="0" fill="rgba(235,230,221,0.38)"/>
+
+                <!-- Left front panel (100x100mm) -->
+                <text x="120" y="61" text-anchor="middle" font-size="6.8" letter-spacing="1.6" fill="#776e66">BLEND · SPECIALTY COFFEE</text>
+                <text x="120" y="98" text-anchor="middle" font-family="Georgia,serif" font-size="25" letter-spacing="3.5" fill="#2f2a26">BLINK</text>
+                <text x="120" y="111" text-anchor="middle" font-size="6.8" letter-spacing="3" fill="#6f675f">ROASTERS</text>
+                <text x="120" y="135" text-anchor="middle" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#8f7864">WEEKEND BREEZE</text>
+                <text x="120" y="150" text-anchor="middle" font-size="6.8" fill="#5d554e">Roasted Almond · Brown Sugar · Gentle Acidity</text>
+
+                <!-- Mountain graphic -->
+                <path d="M36 202 L68 176 L92 189 L121 168 L152 186 L174 176 L204 202" fill="none" stroke="#8f7864" stroke-width="1" stroke-opacity="0.78"/>
+                <path d="M48 202 L82 186 L112 194 L142 182 L192 202" fill="none" stroke="#8f7864" stroke-width="0.75" stroke-opacity="0.42"/>
+                <text x="36" y="216" font-size="6.4" fill="#6f675f">Colombia · Ethiopia 외 · Medium</text>
+                <text x="204" y="216" text-anchor="end" font-size="7.4" font-weight="600" fill="#2f2a26">NET WT. 1kg</text>
+
+                <!-- Fold guide line at x=220 (100mm mark) -->
+                <line x1="220" y1="22" x2="220" y2="235" stroke="#64798a" stroke-width="1.2" stroke-dasharray="4 3"/>
+                <text x="220" y="248" text-anchor="middle" font-size="9" fill="#465d70">모서리 접힘 가이드 (100mm 지점 · 미세 실선/점선)</text>
+
+                <!-- Right side gusset panel (50x100mm): Real Korean legal label -->
+                <text x="230" y="54" font-size="6.6" font-weight="600" fill="#2f2a26" letter-spacing="0.2">식품위생법 한글표시사항</text>
+                <line x1="230" y1="59" x2="310" y2="59" stroke="rgba(53,47,43,0.2)" stroke-width="0.7"/>
+
+                <text x="230" y="72" font-size="5.5" fill="#776e66">식품유형</text>
+                <text x="256" y="72" font-size="5.6" fill="#2f2a26">볶은커피</text>
+                <text x="230" y="84" font-size="5.5" fill="#776e66">제품명</text>
+                <text x="256" y="84" font-size="5.6" fill="#2f2a26">위크엔드 브리즈</text>
+                <text x="230" y="96" font-size="5.5" fill="#776e66">내용량</text>
+                <text x="256" y="96" font-size="5.6" fill="#2f2a26">1kg</text>
+                <text x="230" y="108" font-size="5.5" fill="#776e66">원재료</text>
+                <text x="256" y="108" font-size="5.4" fill="#2f2a26">커피원두 100%</text>
+                <text x="256" y="116" font-size="4.8" fill="#5d554e">(콜롬비아, 에티오피아 외)</text>
+                <text x="230" y="129" font-size="5.5" fill="#776e66">제조원</text>
+                <text x="256" y="129" font-size="5.4" fill="#2f2a26">블링크 로스터스</text>
+                <text x="230" y="140" font-size="5.1" fill="#5d554e">충북 청주시 청원구</text>
+                <text x="230" y="148" font-size="5.1" fill="#5d554e">대성로 258-2, 2층</text>
+                <text x="230" y="160" font-size="5.5" fill="#776e66">소비기한</text>
+                <text x="256" y="160" font-size="5.4" fill="#2f2a26">제조일로부터 1년</text>
+                <text x="230" y="171" font-size="5.5" fill="#776e66">포장재질</text>
+                <text x="256" y="171" font-size="5.4" fill="#2f2a26">폴리에틸렌(내면)</text>
+
+                <!-- Stamp & grind checkbox -->
+                <line x1="230" y1="180" x2="310" y2="180" stroke="rgba(53,47,43,0.14)" stroke-width="0.6"/>
+                <text x="230" y="191" font-size="5.3" letter-spacing="0.4" fill="#6f675f">ROAST DATE</text>
+                <rect x="230" y="194" width="80" height="14" rx="2" fill="rgba(255,255,255,0.65)" stroke="rgba(53,47,43,0.18)" stroke-width="0.6"/>
+                <text x="270" y="203.5" text-anchor="middle" font-size="5.8" fill="#877e75">2027 .    .    </text>
+                <text x="230" y="219" font-size="5.4" fill="#4f4842">□ 홀빈   □ 에스프레소   □ 드립</text>
+              </svg>
+              <div class="art-cap">
+                <b>150×100mm ㄱ자 2분할형 (예시 B)</b><br/>
+                정면(100×100)엔 브랜드만 담백하게 두고, 옆면(50×100)에 필수 한글표시사항·로스팅일 스탬프·분쇄도 체크칸을 모두 담습니다.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- SECTION 03 -->
+      <section aria-labelledby="sec03">
+        <div class="sec-head">
+          <div class="sec-title" id="sec03">
+            <span class="sec-num">03</span>
+            200g 싱글 봉투 호환성 &amp; 한눈에 고르기
+          </div>
+          <div class="sec-sub">싱글 오리진 200g도 같은 칼선(150×100)으로 통합할지 여부 확인</div>
+        </div>
+
+        <div class="compat-grid">
+          <!-- 200g box pouch comparison SVG -->
+          <div class="compat-panel">
+            <div class="compat-panel-title">
+              200g 박스파우치 실측 대조
+              <span>130 × 200 × 65mm · 지퍼 아래 평면 142mm</span>
+            </div>
+            <div class="compat-svg-wrap">
+              <svg viewBox="0 0 436 252" role="img" aria-label="200g 박스파우치(130×200×65mm)에 100×150mm 세로형은 지퍼선 침범, 150×100mm ㄱ자형은 정면 95mm 옆면 55mm로 깔끔 호환">
+                <!-- Left: 100x150 on 200g (overflows zipper) -->
+                <ellipse cx="92" cy="224" rx="68" ry="6" fill="url(#shelfFade)"/>
+                <g filter="url(#bagShadow)">
+                  <rect x="27" y="24" width="130" height="200" rx="3" fill="url(#pouchFront)" stroke="#d6cfc4" stroke-width="0.9"/>
+                  <!-- Tear notch & zipper line -->
+                  <polygon points="27,48 32,51 27,54" fill="#e6e0d7"/>
+                  <polygon points="157,48 152,51 157,54" fill="#e6e0d7"/>
+                  <line x1="27" y1="74" x2="157" y2="74" stroke="rgba(120,110,98,0.28)" stroke-width="0.9"/>
+                  <line x1="27" y1="79" x2="157" y2="79" stroke="rgba(120,110,98,0.28)" stroke-width="0.9"/>
+                </g>
+                <!-- 100x150 sticker colliding with zipper line -->
+                <g filter="url(#stShadow)">
+                  <rect x="42" y="59" width="100" height="150" rx="2.5" fill="url(#stPaper)" stroke="#b0785f" stroke-width="1.2" stroke-dasharray="3.5 2"/>
+                </g>
+                <!-- Overlap warning highlight -->
+                <rect x="42" y="59" width="100" height="20" fill="rgba(176,120,95,0.22)"/>
+                <line x1="42" y1="79" x2="142" y2="79" stroke="#b0785f" stroke-width="1"/>
+                <text x="92" y="72.5" text-anchor="middle" font-size="8.2" font-weight="500" fill="#8f573f">지퍼선 침범</text>
+                <text x="92" y="128" text-anchor="middle" font-family="Georgia,serif" font-size="14" letter-spacing="1.6" fill="#5d554e">BLINK</text>
+                <text x="92" y="144" text-anchor="middle" font-size="7.5" fill="#8f573f">100×150mm</text>
+                <text x="92" y="158" text-anchor="middle" font-size="7" fill="#877e75">별도 소형 규격 필요</text>
+                <text x="92" y="13" text-anchor="middle" font-size="10.2" fill="#8f573f">100×150 세로 · 부적합</text>
+                <text x="92" y="244" text-anchor="middle" font-size="9.5" fill="#877e75">가용 높이 142 &lt; 스티커 150mm</text>
+
+                <!-- Divider -->
+                <line x1="196" y1="28" x2="196" y2="225" stroke="rgba(53,47,43,0.1)" stroke-width="1" stroke-dasharray="3 3"/>
+
+                <!-- Right: 150x100 L-wrap on 200g box pouch (95 front + 55 side of 65 gusset) -->
+                <ellipse cx="316" cy="224" rx="88" ry="6.5" fill="url(#shelfFade)"/>
+                <g filter="url(#bagShadow)">
+                  <!-- Side gusset 65mm foreshortened to 48px -->
+                  <polygon points="348,26 396,12 396,210 348,224" fill="url(#bagSide)" stroke="#c2b9ac" stroke-width="0.9"/>
+                  <line x1="372" y1="19" x2="372" y2="217" stroke="rgba(95,86,76,0.22)" stroke-width="0.8"/>
+                  <!-- Front face 130mm foreshortened to 120px -->
+                  <rect x="228" y="26" width="120" height="198" rx="2" fill="url(#pouchFront)" stroke="#d6cfc4" stroke-width="0.9"/>
+                  <!-- Top rim -->
+                  <polygon points="228,26 276,12 396,12 348,26" fill="#f3efe8" stroke="#d4cdc2" stroke-width="0.8"/>
+                  <!-- Zipper line below top (y=80) -->
+                  <line x1="228" y1="77" x2="348" y2="77" stroke="rgba(120,110,98,0.26)" stroke-width="0.9"/>
+                  <line x1="228" y1="81" x2="348" y2="81" stroke="rgba(120,110,98,0.26)" stroke-width="0.9"/>
+                </g>
+
+                <!-- Wrap sticker: y=92..192 (100mm tall, clear below zipper y=81, 32mm bottom margin) -->
+                <g filter="url(#stShadow)">
+                  <rect x="260" y="92" width="88" height="100" fill="url(#stPaper)" stroke="#dfd7cb" stroke-width="0.6"/>
+                  <polygon points="348,92 389,80 389,180 348,192" fill="url(#stPaperSide)" stroke="#cfc7ba" stroke-width="0.6"/>
+                </g>
+                <rect x="260" y="92" width="88" height="6" fill="#64798a"/>
+                <polygon points="348,92 389,80 389,86 348,98" fill="#516575"/>
+                <text x="304" y="124" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="1.6" fill="#2f2a26">BLINK</text>
+                <text x="304" y="140" text-anchor="middle" font-size="6.4" font-weight="600" fill="#64798a">SINGLE ORIGIN</text>
+                <text x="304" y="151" text-anchor="middle" font-size="5.5" fill="#6f675f">Ethiopia · 200g</text>
+                <path d="M266 179 L284 166 L300 174 L318 162 L341 179" fill="none" stroke="#64798a" stroke-width="0.8" stroke-opacity="0.78"/>
+                <!-- Mini lines on side -->
+                <g transform="translate(348,92) skewY(-16)">
+                  <line x1="5" y1="18" x2="35" y2="18" stroke="#5d554e" stroke-width="0.9" stroke-opacity="0.5"/>
+                  <line x1="5" y1="26" x2="32" y2="26" stroke="#5d554e" stroke-width="0.9" stroke-opacity="0.45"/>
+                  <line x1="5" y1="34" x2="36" y2="34" stroke="#5d554e" stroke-width="0.9" stroke-opacity="0.45"/>
+                  <line x1="5" y1="42" x2="29" y2="42" stroke="#5d554e" stroke-width="0.9" stroke-opacity="0.4"/>
+                  <rect x="5" y="64" width="31" height="10" rx="1" fill="rgba(255,255,255,0.55)" stroke="#877e75" stroke-width="0.5"/>
+                  <text x="5" y="88" font-size="4.4" fill="#4f4842">표시사항</text>
+                </g>
+                <line x1="348" y1="88" x2="348" y2="196" stroke="#64798a" stroke-width="1.1" stroke-dasharray="3 2"/>
+
+                <text x="314" y="8" text-anchor="middle" font-size="10.2" fill="#465d70">150×100 ㄱ자 · 1kg·200g 공용</text>
+                <text x="314" y="244" text-anchor="middle" font-size="9.5" fill="#465d70">정면 95mm + 옆면 55mm (여유 10mm)</text>
+              </svg>
+            </div>
+            <p class="compat-note">
+              향후 싱글 오리진 200g까지 한 번에 운영하신다면, <strong>150×100mm ㄱ자 1종</strong>으로 1kg M방과 200g 박스파우치 칼선을 통일해 인쇄 단가를 줄일 수 있습니다.
+            </p>
+          </div>
+
+          <!-- Summary table -->
+          <div class="compat-panel">
+            <div class="compat-panel-title">
+              방식별 선택 요약
+              <span>현재 봉투·작업 기준</span>
+            </div>
+            <table class="summary-table">
+              <thead>
+                <tr>
+                  <th>방식</th>
+                  <th>규격</th>
+                  <th>적합 봉투</th>
+                  <th>핵심 특징</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="t-way">예시 A<span class="t-tag tag-rec-a">기본</span></td>
+                  <td class="t-size">100×150</td>
+                  <td class="t-bag">1kg M방</td>
+                  <td>가장 반듯하고 붙이기 쉬움. 현재 스토어 시안과 동일. 표시사항은 뒷면 보조 라벨 권장.</td>
+                </tr>
+                <tr>
+                  <td class="t-way">예시 B<span class="t-tag tag-rec-b">공용</span></td>
+                  <td class="t-size">150×100</td>
+                  <td class="t-bag">1kg M방<br/>200g 파우치</td>
+                  <td>스티커 1장으로 앞면 디자인 + 옆면 한글표시사항 해결. 1kg·200g 칼선 통일 가능.</td>
+                </tr>
+                <tr>
+                  <td class="t-way">예시 C / D</td>
+                  <td class="t-size">100×150</td>
+                  <td class="t-bag">1kg M방</td>
+                  <td><strong>C:</strong> 봉인 겸용(뒷면 밸브·무지퍼 전용)<br/><strong>D:</strong> 하단 밀착 + 미니 봉인 씰, 밸브 간섭 0%.</td>
+                </tr>
+                <tr>
+                  <td class="t-way">예시 E</td>
+                  <td class="t-size">150×100</td>
+                  <td class="t-bag">와이드 지퍼<br/>(폭 240mm)</td>
+                  <td>M방 정면(145mm)에는 가로 초과로 불가. 넓은 지퍼스탠드 봉투를 쓸 때만 권장.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer legend -->
+      <footer class="board-foot">
+        <div class="legend">
+          <span class="legend-item"><span class="sw-dot" style="background:#b0785f"></span>데일리 캔버스 · 주의/초과</span>
+          <span class="legend-item"><span class="sw-dot" style="background:#8f7864"></span>위크엔드 브리즈</span>
+          <span class="legend-item"><span class="sw-dot" style="background:#64798a"></span>노멀 스페셜 · 접힘/공용 추천</span>
+          <span class="legend-item"><span class="sw-dash"></span>침범·밸브 주의선</span>
+        </div>
+        <span>치수는 국내 일반 기성 원두 봉투 평균 규격 기준 · 실물 봉투 폭(±5mm) 확인 후 칼선 확정</span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
